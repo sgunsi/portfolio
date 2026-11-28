@@ -54,3 +54,44 @@ footer:not(.site-foot){display:none!important}
   .sf-inner{flex-direction:column;align-items:flex-start;gap:16px}
   .sf-links{padding-right:0;margin-left:0}
 }
+
+/* ===== Reskin: match the home page ===== */
+/* Display headings: Fraunces Soft, upright, light, like the home page */
+.section-title,.hero-title,.page-title,.ov-title,.phase-title,.display-title,.sol-title,
+.highlight-title,.card-title,.next-card-title,.framing-card-title,.approach-title,
+h1,h2{font-family:'Fraunces',serif!important;font-style:normal!important;font-weight:340!important;
+  font-variation-settings:'SOFT' 100,'WONK' 0!important;letter-spacing:-0.005em!important;color:#2B2937!important}
+.section-title em,.hero-title em,.page-title em,.display-title em,.next-card-title em{font-style:normal!important;color:#6B6A73}
+.section-title,.page-title{font-size:clamp(28px,3.2vw,40px)!important;line-height:1.15!important}
+.highlight-title,.card-title,.display-title{font-size:clamp(19px,2vw,24px)!important;line-height:1.25!important}
+
+/* Eyebrows and labels: one quiet uppercase style */
+.section-label,.what-label,.col-label,.next-label,.highlight-tag,.card-label,.hero-eyebrow,
+.ps-tag,.fc-tag,.clabel,.next-card-eyebrow,.footer-label{
+  font-family:Inter,system-ui,sans-serif!important;font-size:11px!important;font-weight:500!important;
+  letter-spacing:.1em!important;text-transform:uppercase!important;color:#7A7882!important}
+.meta-label{font-family:Inter,system-ui,sans-serif!important;font-size:11px!important;font-weight:500!important;
+  letter-spacing:.1em!important;text-transform:uppercase!important;color:#7A7882!important}
+.meta-value{font-size:15px!important;color:#2A2A30!important}
+
+/* Body: one size, comfortable measure */
+.body-text,.what-body,.display-body,.col-caption,.ps-body,.highlight-body,.card-body,.fc-body,.finding-body{
+  font-family:Inter,system-ui,sans-serif!important;color:#4A4A52!important;line-height:1.7!important}
+.body-text,.what-body,.display-body{font-size:16px!important;max-width:680px}
+.body-text strong,.what-body strong,.display-body strong,.ps-body strong,.highlight-body strong,.card-body strong,.fc-body strong{color:#1C1C1C!important}
+.img-caption,.ov-caption,.full-caption{font-style:normal!important;color:#7A7882!important;font-size:13px!important}
+
+/* Cards: white, hairline, crisp */
+.highlight,.ps-card,.feature-card,.approach-card,.framing-card,.card,.fc,.finding,.stat,.next-card{
+  background:#FFFFFF!important;border:1px solid #E7E4DC!important;border-radius:6px!important;box-shadow:none!important}
+.next-card{transition:border-color .2s,transform .2s}
+.next-card:hover{border-color:#CFCBC1!important;transform:translateY(-2px)}
+
+/* Images */
+.content img,#page-content img{border-radius:4px}
+.hero img{border-radius:0}
+.ov-sub,.tw-caption,.quote-bubble{font-style:normal!important}
+.ov-sub{font-family:Inter,system-ui,sans-serif!important;font-size:17px!important;color:#6B6A73!important}
+.eyebrow{font-family:Inter,system-ui,sans-serif!important;font-size:11px!important;font-weight:500!important;letter-spacing:.1em!important;text-transform:uppercase!important;color:#7A7882!important}
+.finding-num,.ti-num,.stat-number{color:#2B2937!important}
+.next-card-cta{color:#2B2937!important}
