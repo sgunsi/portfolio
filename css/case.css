@@ -98,7 +98,8 @@ h1,h2{font-family:'Fraunces',serif!important;font-style:normal!important;font-we
 
 /* White page + full-bleed hero */
 :root{--bg:#FFFFFF}
-html,body,#gate,#page-content{background:#FFFFFF!important}
+html,body,#page-content{background:#FFFFFF!important}
+html:has(#gate),body:has(#gate),#gate{background:#F5F4F0!important}
 .case-page .hero-image,#page-content .hero-image,
 .case-page > .hero:not(:has(.hero-image)){margin:0!important;width:100%!important;border-radius:0!important}
 @media (max-width:760px){
