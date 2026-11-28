@@ -129,6 +129,7 @@ a{color:#3B3BF5}a:hover{color:#2525C8}
 @media (max-width:760px){.pt-scan{flex-direction:column;gap:10px;padding:14px}.pt-vf{height:auto;width:150px;flex:none}.pt-est{width:88%;padding:9px 12px;flex-direction:row;align-items:center;gap:12px}.pt-est .pt-et{display:none}.pt-cal{flex:none}.pt-bars{flex:1;gap:4px}.pt-bars span{padding-bottom:5px}.pt-tag{font-size:9.5px}.pt-tag.t2{left:-14%}.pt-tag.t1{left:44%}}
 @media (max-width:760px){.pt-art{min-height:220px}}
 </style>
+<style>.gcard[aria-label^="Designing a freemium"]{cursor:pointer}.soon-nudge{animation:soonwig .45s ease}@keyframes soonwig{0%,100%{transform:none}25%{transform:translateX(-3px)}50%{transform:translateX(3px)}75%{transform:translateX(-2px)}}</style>
 </head>
 <body>
 <div id="app" hidden>
@@ -408,7 +409,7 @@ a{color:#3B3BF5}a:hover{color:#2525C8}
           </div>
           <p style="margin: 10px 6px 0; font-size: 13px; color: #5E5E5E">Mode Studio</p>
           <h3 style="margin: 0 6px; font-family: 'Fraunces', serif; font-weight: 340; font-variation-settings: 'SOFT' 100, 'WONK' 0; font-optical-sizing: auto; letter-spacing: -0.005em; color: #2B2937; font-size: 22px; line-height: 1.2">Designing a freemium upsell system</h3>
-          <span style="align-self: flex-start; margin: 4px 6px 0; padding: 4px 10px; border-radius: 999px; background: #EFEAFB; color: #4E3FA6; font-size: 12px; font-weight: 500">Case study coming soon</span>
+          <span class="soon-pill" style="align-self: flex-start; margin: 4px 6px 0; padding: 4px 10px; border-radius: 999px; background: #EFEAFB; color: #4E3FA6; font-size: 12px; font-weight: 500">Case study coming soon</span>
         </div>
         <a href="playground-ux.html" class="tile gcard" data-on-mouseenter="{{ pgOn }}" data-on-mouseleave="{{ pgOff }}" class="gcard" style="flex: 0 0 380px; scroll-snap-align: start; border-radius: 6px; background: #FFFFFF; padding: 16px 16px 32px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: #1C1C1C; box-shadow: 0 6px 18px rgba(20,20,40,0.05)">
           <div style="position: relative; height: 230px; border-radius: 3px; background: #F2F3F5; overflow: hidden">
@@ -586,6 +587,16 @@ class Component extends DCLogic {
 DCLite.mount(document.getElementById('app'), Component);
 </script>
 <script>(function(){ if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; var h=document.querySelector(".name"); if(!h) return; var sec=h.closest("section"); setTimeout(function(){ sec.classList.add("twinkling"); setTimeout(function(){ sec.classList.remove("twinkling"); },1300); },600); })();</script>
+<script>
+document.addEventListener('click',function(e){
+  var c=e.target.closest('.gcard[aria-label^="Designing a freemium"]'); if(!c) return;
+  var p=c.querySelector('.soon-pill'); if(!p) return;
+  var email='skgunsi@gmail.com';
+  function show(t){p.textContent=t;p.classList.remove('soon-nudge');void p.offsetWidth;p.classList.add('soon-nudge');clearTimeout(p._t);p._t=setTimeout(function(){p.textContent='Case study coming soon';},3200);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(email).then(function(){show('In progress · email copied for a walkthrough ✓');},function(){show('In progress · email '+email+' for a walkthrough');});}
+  else show('In progress · email '+email+' for a walkthrough');
+});
+</script>
 <script src="simran-assistant.js" defer></script>
 </body>
 </html>
