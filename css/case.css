@@ -95,3 +95,17 @@ h1,h2{font-family:'Fraunces',serif!important;font-style:normal!important;font-we
 .eyebrow{font-family:Inter,system-ui,sans-serif!important;font-size:11px!important;font-weight:500!important;letter-spacing:.1em!important;text-transform:uppercase!important;color:#7A7882!important}
 .finding-num,.ti-num,.stat-number{color:#2B2937!important}
 .next-card-cta{color:#2B2937!important}
+
+/* White page + full-bleed hero */
+:root{--bg:#FFFFFF}
+html,body,#gate,#page-content{background:#FFFFFF!important}
+.case-page .hero-image,#page-content .hero-image,
+.case-page > .hero:not(:has(.hero-image)){margin:0!important;width:100%!important;border-radius:0!important}
+@media (max-width:760px){
+  .case-page .hero-image,#page-content .hero-image,.case-page > .hero:not(:has(.hero-image)){margin:0!important;border-radius:0!important}
+}
+.highlight,.ps-card,.feature-card,.approach-card,.framing-card,.card,.fc,.finding,.stat,.next-card{background:#FAFAF8!important}
+/* room for the floating nav above the hero, in the hero's own tint */
+.case-page .hero-image,#page-content .hero-image,
+.case-page > .hero:not(:has(.hero-image)),#page-content > .hero:not(:has(.hero-image)){padding-top:92px!important;background:#F5F7FB!important;box-sizing:border-box}
+@media (max-width:760px){.case-page .hero-image,#page-content .hero-image,.case-page > .hero:not(:has(.hero-image)),#page-content > .hero:not(:has(.hero-image)){padding-top:76px!important}}
