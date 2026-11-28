@@ -144,7 +144,10 @@ a{color:#3B3BF5}
 .mk-box .mk-papers{margin-top:0}
 .mk-box .mk-hint{margin-top:10px}
 .mk-rail{display:none}
-.mk-chip{position:relative}
+.mk-ghost{position:fixed;z-index:100000;pointer-events:none;object-fit:contain;filter:drop-shadow(0 10px 18px rgba(20,20,40,.25));opacity:.92;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.mk-drop{box-shadow:0 0 0 3px rgba(139,123,234,.55),0 18px 44px rgba(20,20,40,.14)!important}
+.mk-chip img{-webkit-user-drag:none;user-select:none}
+.mk-chip{touch-action:none;position:relative}
 .mk-chip::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(4px);background:#1C1C1C;color:#FFFFFF;font:12px/1.2 Inter,sans-serif;padding:6px 9px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s,transform .15s;z-index:5}
 .mk-chip:hover::after,.mk-chip:focus-visible::after{opacity:1;transform:translateX(-50%) translateY(0)}
 @media (min-width:1100px){

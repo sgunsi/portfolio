@@ -91,7 +91,7 @@
       '<button type="button" class="mk-btn mk-sound" data-act="sound" aria-pressed="true">🔈 Sound on</button>' +
       '<button type="button" class="mk-btn mk-dark" data-act="save">Save my page ↓</button>' +
     '</div>' +
-    '<p class="mk-hint">Drag to move. Use the corner handle to resize and rotate. Your page stays on your device.</p></div>' +
+    '<p class="mk-hint">Drag stickers onto the page, or click to add. Use the corner handle to resize and rotate. Your page stays on your device.</p></div>' +
     '<input type="file" accept="image/*" class="mk-file" hidden>';
 
   var page = root.querySelector('.mk-page'), layer = root.querySelector('.mk-items'),
@@ -108,14 +108,15 @@
     b.type = 'button'; b.className = 'mk-chip'; b.dataset.tip = STICKERS[k].label;
     b.setAttribute('aria-label', 'Add ' + STICKERS[k].label);
     b.appendChild(preview(k));
-    b.addEventListener('click', function () { add(k, 0.5 + (Math.random() - 0.5) * 0.3, 0.5 + (Math.random() - 0.5) * 0.3, (Math.random() - 0.5) * 16); });
+    b.addEventListener('click', function () { if (b._dragged) { b._dragged = false; return; } add(k, 0.5 + (Math.random() - 0.5) * 0.3, 0.5 + (Math.random() - 0.5) * 0.3, (Math.random() - 0.5) * 16); });
+    b.addEventListener('pointerdown', function (e) { chipDrag(e, k, b); });
     dest.appendChild(b);
     });
   });
 
   function preview(k) {
     var d = STICKERS[k], el;
-    if (d.type === 'img') { el = new Image(); el.src = d.src; el.alt = ''; }
+    if (d.type === 'img') { el = new Image(); el.src = d.src; el.alt = ''; el.draggable = false; }
     else if (d.type === 'tape') { el = document.createElement('span'); el.className = 'mk-tape'; el.style.background = tapeBg(d.color); el.style.width = '40px'; el.style.height = '12px'; }
     else if (d.type === 'glyph') { el = document.createElement('span'); el.textContent = d.ch; el.style.color = d.color; el.style.fontSize = '22px'; }
     else if (d.type === 'photo') { el = document.createElement('span'); el.className = 'mk-mini-photo'; }
@@ -194,6 +195,39 @@
     if (it) { var el = elOf(it); layer.appendChild(el); items.splice(items.indexOf(it), 1); items.push(it); }
   }
   function remove(it) { var el = elOf(it); if (el) el.remove(); items.splice(items.indexOf(it), 1); sel = null; syncEmpty(); }
+  function chipDrag(e, k, b) {
+    if (e.button > 0) return;
+    e.preventDefault();
+    var sx = e.clientX, sy = e.clientY, ghost = null, rot = (Math.random() - 0.5) * 16;
+    function move(ev) {
+      if (!ghost) {
+        if (Math.hypot(ev.clientX - sx, ev.clientY - sy) < 6) return;
+        var pr = page.getBoundingClientRect(), d = STICKERS[k], gw = Math.max(36, d.w * pr.width);
+        ghost = b.firstChild.cloneNode(true); ghost.className = (ghost.className || '') + ' mk-ghost';
+        ghost.style.width = gw + 'px'; ghost.style.height = (gw * d.ar) + 'px';
+        if (d.type === 'tape') ghost.style.background = tapeBg(d.color);
+        if (d.type === 'glyph') ghost.style.fontSize = (gw * 0.9) + 'px';
+        document.body.appendChild(ghost); b._dragged = true;
+      }
+      ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+      ghost.style.transform = 'translate(-50%,-50%) rotate(' + rot + 'deg) scale(1.05)';
+      var r = page.getBoundingClientRect(), inside = ev.clientX > r.left && ev.clientX < r.right && ev.clientY > r.top && ev.clientY < r.bottom;
+      page.classList.toggle('mk-drop', inside);
+      ev.preventDefault();
+    }
+    function up(ev) {
+      window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); window.removeEventListener('pointercancel', up);
+      page.classList.remove('mk-drop');
+      if (!ghost) return;
+      ghost.remove();
+      var r = page.getBoundingClientRect();
+      if (ev.type === 'pointerup' && ev.clientX > r.left && ev.clientX < r.right && ev.clientY > r.top && ev.clientY < r.bottom) {
+        add(k, (ev.clientX - r.left) / r.width, (ev.clientY - r.top) / r.height, rot);
+      }
+      setTimeout(function () { b._dragged = false; }, 0);
+    }
+    window.addEventListener('pointermove', move, { passive: false }); window.addEventListener('pointerup', up); window.addEventListener('pointercancel', up);
+  }
   function syncEmpty() { empty.style.display = items.length ? 'none' : ''; }
 
   var moved = false;
