@@ -57,6 +57,45 @@
 
   var INTENTS = [
     {
+      id: "seniority",
+      triggers: ["senior","seniority","level","years of experience","how many years","how long has she","how experienced","experienced","yoe"],
+      response: "She's been a full-time product designer since mid-2022, first at ThoughtSpot (Mode) and now at Samsung Research America, with earlier design work at Playground Global and UC Santa Cruz's Tech4Good Lab before that. At Samsung she owns design end to end for a platform across phone, watch, and desktop, which is why she's focused on senior product design roles next.",
+      followups: [
+        { label: "Where has she worked?", intent: "work-history" },
+        { label: "What roles is she looking for?", intent: "target-roles" },
+        { label: "Does she lead or mentor?", intent: "leadership" }
+      ]
+    },
+    {
+      id: "leadership",
+      triggers: ["manage","manager","managing","manage people","people manager","lead","leads","led","leadership","ownership","own","owns","influence"],
+      response: "At Samsung she leads design for her product area end to end and co-owns the platform's component kit and theming with a few other designers. Outside the day job she mentors designers, does portfolio reviews, and has founded and led design communities, including UC Santa Cruz's first UI/UX organization. For specifics about team leadership, she's happy to chat directly at skgunsi@gmail.com.",
+      followups: [
+        { label: "Tell me about her community work", intent: "community" },
+        { label: "What's she doing at Samsung?", intent: "project-samsung" },
+        { label: "Is she senior?", intent: "seniority" }
+      ]
+    },
+    {
+      id: "thanks",
+      triggers: ["thanks","thank","thx","ty","bye","goodbye","cool","awesome","great","nice","perfect","cheers"],
+      response: "Happy to help! If you want to keep talking, she's at skgunsi@gmail.com or linkedin.com/in/simrangunsi.",
+      followups: [
+        { label: "What has she worked on?", intent: "impact" },
+        { label: "What does she do for fun?", intent: "personality" }
+      ]
+    },
+    {
+      id: "work-history",
+      triggers: ["her experience","professional experience","industry experience","work for","works for","who does she work for","where is she working","where has she worked","where did she work","where does she work","where has simran worked","worked at","work at","companies","company","employers","employer","work history","work experience","job history","career history","previous jobs","past jobs","previous roles","past roles","previous companies","where has she been","timeline","resume summary"],
+      response: "Here's the quick version:\n\n• Samsung Research America, Product Designer (Aug 2024 to now), designing Research Stack, an open-source health research platform.\n\n• ThoughtSpot (Mode), Product Designer (Jun 2022 to May 2024), data tools, report filters, and a freemium upsell framework.\n\n• Playground Global, UX Design Intern (2021), robot fleet UI and human-robot interaction research.\n\n• Tech4Good Lab at UC Santa Cruz, UX Designer (2020 to 2021), the Gratitude platform.\n\nShe's also doing a part-time Master of Digital Experience Innovation at the University of Waterloo.",
+      followups: [
+        { label: "What's she doing at Samsung?", intent: "project-samsung" },
+        { label: "Tell me about report filters", intent: "project-filters" },
+        { label: "Tell me about Playground", intent: "project-playground" }
+      ]
+    },
+    {
       id: "project-filters",
       triggers: ["report filters","filters","filter","filtering","mode analytics","mode","dashboards","dashboard","churn","satisfaction","date filters","cascading"],
       response: "At Mode (now ThoughtSpot) she drove the design for report filters, alongside a PM and an engineering manager. Analysts were stuck with basic filtering while sifting through huge datasets, so she designed new capabilities like relative date filters, cascading filters, and filters that only show values relevant to your other selections. When a design review came back with mixed feedback, she took both directions to six real users instead of guessing. The result: it prevented churn for a top customer, user satisfaction rose from 3.9 to 4.3 out of 5 after launch, and the pattern carried across future reports.",
@@ -78,7 +117,7 @@
     },
     {
       id: "project-playground",
-      triggers: ["playground","playground global","robot","robots","robotics","fleet","warehouse","autonomous","navigation","internship","intern"],
+      triggers: ["robotics experience","playground","playground global","robot","robots","robotics","fleet","warehouse","autonomous","navigation","internship","intern"],
       response: "At Playground Global, a deep tech venture firm, she was a UX design intern on the internal software team, working with a portfolio company in warehouse automation. The core problem: robots don't follow fixed paths, so their behavior can feel unpredictable to warehouse managers. She designed how the fleet UI shows robot states and routes on a live map, and learned there's a sweet spot, enough signal that you notice a change, but not so much that a busy map becomes noise.",
       followups: [
         { label: "What about the human-robot interaction work?", intent: "project-hri" },
@@ -138,7 +177,7 @@
     },
     {
       id: "ai-design",
-      triggers: ["designing for ai","design for ai","ai design","ai experiences","ai ux","llm","llms","generative","gen ai","genai","trust","uncertainty","consumer ai","ai products","machine learning"],
+      triggers: ["worked with llms","worked with ai","ai experience","designing for ai","design for ai","ai design","ai experiences","ai ux","llm","llms","generative","gen ai","genai","trust","uncertainty","consumer ai","ai products","machine learning"],
       response: "Her clearest AI work is Pantry, an AI nutrition app she took from 0 to 1. The interesting design problems there are less about chat and more about turning messy human input, like 'a handful of trail mix' or a photo of a plate, into structured information people can trust, and being honest when the AI is estimating. She also brings that thinking to how her team at Samsung uses AI in its own design workflow.",
       followups: [
         { label: "Tell me about Pantry", intent: "project-pantry" },
@@ -218,7 +257,7 @@
     },
     {
       id: "about",
-      triggers: ["introduce","summary","tldr","tl dr","elevator pitch","in a sentence","overview","kind of designer","what kind of designer","who is simran","describe simran","type of designer","tell me about simran","about simran","who is she"],
+      triggers: ["what does she do","what does simran do","title","job title","strongest","best at","good at","superpower","strengths","whats she like","introduce","summary","tldr","tl dr","elevator pitch","in a sentence","overview","kind of designer","what kind of designer","who is simran","describe simran","type of designer","tell me about simran","about simran","who is she"],
       response: "She'd call herself a product designer who makes complex data feel clear and human, with a focus in digital health, design systems, and data visualization. She likes problems where the underlying system is genuinely complicated (clinical data, enterprise BI, internal platforms) and the job is translating that complexity into something a person can actually use without a manual. She cares as much about the craft side, documentation, systems thinking, as she does about the pixels.",
       followups: [
         { label: "What's her design process like?", intent: "process" },
@@ -258,7 +297,7 @@
     },
     {
       id: "project-samsung",
-      triggers: ["research stack","samsung health","open source","open-source","wearable","wearables","watch","smartwatch","healthcare research","samsung","digital health platform","health platform","current role","current job","healthstack","clinical health","up to right now","what is she up to","what's she up to","currently working on","up to these days"],
+      triggers: ["working on","work on now","right now","research stack","samsung health","open source","open-source","wearable","wearables","watch","smartwatch","healthcare research","samsung","digital health platform","health platform","current role","current job","healthstack","clinical health","up to right now","what is she up to","what's she up to","currently working on","up to these days"],
       response: "At Samsung Research America she's the Platform Product Designer for a healthcare research platform, the tool researchers use to run clinical studies. She owns end-to-end design across mobile, watch, and desktop: study configuration, participant management, progress monitoring, and data visualization for clinical health metrics. She also co-owns the platform's design system, building on earlier versions rather than starting from scratch, spanning watch, phone, and laptop, with real rigor around components, tokens, accessibility patterns, and documentation.",
       followups: [
         { label: "What's her design system work like?", intent: "design-systems" },
@@ -338,7 +377,7 @@
     },
     {
       id: "education",
-      triggers: ["education","school","degree","waterloo","mdei","santa cruz","study","studied","university"],
+      triggers: ["studying","masters","master","grad school","graduate","education","school","degree","waterloo","mdei","santa cruz","study","studied","university"],
       response: "She has a BS in Cognitive Science with a Human-Computer Interaction focus from UC Santa Cruz, and is starting a Master of Digital Experience Innovation at the University of Waterloo's Stratford School of Interaction Design and Business in September 2026, part-time alongside her current role. While at UC Santa Cruz she also founded Creative Tech Design, the school's first student-run human-centered design organization, and grew it to about 100 members mentoring students into UX and product design.",
       followups: [
         { label: "What has she worked on?", intent: "impact" },
@@ -348,7 +387,7 @@
     },
     {
       id: "personality",
-      triggers: ["rollerblading","ceramics","pottery","soulcycle","travel","traveling","weekends","outside of work","hobbies","fun fact","personality","who are you","free time","for fun","hobby","yourself","what do you do for fun"],
+      triggers: ["what does she do for fun","what does simran do for fun","do for fun","rollerblading","ceramics","pottery","soulcycle","travel","traveling","weekends","outside of work","hobbies","fun fact","personality","who are you","free time","for fun","hobby","yourself","what do you do for fun"],
       response: "Outside of design, she's usually rollerblading, doing ceramics, deep in a scrapbooking project, traveling, or at a SoulCycle class. She likes making things with her hands as a counterweight to staring at Figma all day.",
       followups: [
         { label: "What kind of designer is she?", intent: "about" },
@@ -378,7 +417,7 @@
     },
     {
       id: "impact",
-      triggers: ["portfolio","case studies","case study","best work","accomplishments","achievements","numbers","impact","results","outcomes","metrics","projects","what have you built","what have you shipped","what has she worked on","worked on","what has she built","what has she shipped"],
+      triggers: ["shipped","launched","shipped anything","built anything","portfolio","case studies","case study","best work","accomplishments","achievements","numbers","impact","results","outcomes","metrics","projects","what have you built","what have you shipped","what has she worked on","worked on","what has she built","what has she shipped"],
       response: "She's led design for a healthcare research platform at Samsung, worked on product-led growth and visualization features at ThoughtSpot, and shipped her own AI product, Pantry. At Mode, her report filters work prevented churn for a top customer and lifted satisfaction from 3.9 to 4.3. Feel free to check out her full case studies and resume right here on the site, or I can tell you more about what she's up to these days.",
       followups: [
         { label: "What's she up to right now?", intent: "project-samsung" },
@@ -538,7 +577,7 @@
       ".sga-row{display:flex;animation:sga-in .28s cubic-bezier(.22,1,.36,1);}" +
       "@keyframes sga-in{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}" +
       ".sga-row.sga-user{justify-content:flex-end;}" +
-      ".sga-bubble{max-width:82%;padding:11px 14px;border-radius:4px;font-size:14px;line-height:1.5;white-space:pre-wrap;}" +
+      ".sga-bubble{white-space:pre-line;max-width:82%;padding:11px 14px;border-radius:4px;font-size:14px;line-height:1.5;white-space:pre-wrap;}" +
       ".sga-row.sga-bot .sga-bubble{background:" + SGA_CONFIG.bg + ";color:" + SGA_CONFIG.ink + ";border:1px solid " + SGA_CONFIG.border + ";border-bottom-left-radius:4px;}" +
       ".sga-row.sga-user .sga-bubble{background:" + SGA_CONFIG.accent + ";color:#fff;border-bottom-right-radius:4px;}" +
       ".sga-bubble.sga-typing-cursor:after{content:'';display:inline-block;width:2px;height:12px;background:" + SGA_CONFIG.inkSoft + ";margin-left:2px;vertical-align:-1px;animation:sga-blink .8s steps(1) infinite;}" +
