@@ -440,7 +440,8 @@
   function starter() {
     quiet = true; clearAll();
     add('word', 0.25, 0.13, -3, { word: 'yippee!' });
-    add('note', 0.25, 0.55, -1.5, { w: 0.4, ar: 0.8, fs: 0.043, align: 'left', clean: true, text: 'you found my little craft corner ✧˖°⟡\n\ngrowing up, i dabbled in a lot of crafts, but scrapbooking has a special place in my heart. it was my first time asking a design question: **how do you tell a story with just visuals and a few constraints?**\n\nmake your own virtual scrapbook, play around with the elements, and save it to your device!' });
+    if (page.clientWidth < 500) add('note', 0.26, 0.6, -1.5, { w: 0.44, ar: 1.02, fs: 0.07, align: 'left', clean: true, text: 'you found my little craft corner ✧˖°⟡\n\nscrapbooking was my first design question: **how do you tell a story with just visuals?**\n\nmake a page and save it!' });
+    else add('note', 0.25, 0.55, -1.5, { w: 0.4, ar: 0.8, fs: 0.043, align: 'left', clean: true, text: 'you found my little craft corner ✧˖°⟡\n\ngrowing up, i dabbled in a lot of crafts, but scrapbooking has a special place in my heart. it was my first time asking a design question: **how do you tell a story with just visuals and a few constraints?**\n\nmake your own virtual scrapbook, play around with the elements, and save it to your device!' });
     add('tapeLav', 0.25, 0.2, 2, { w: 0.12 });
     add('photo', 0.7, 0.42, 4);
     add('star', 0.86, 0.2, 12);
