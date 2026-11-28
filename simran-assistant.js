@@ -59,21 +59,21 @@
     {
       id: "seniority",
       triggers: ["senior","seniority","level","years of experience","how many years","how long has she","how experienced","experienced","yoe"],
-      response: "She's been a full-time product designer since mid-2022, first at ThoughtSpot (Mode) and now at Samsung Research America, with earlier design work at Playground Global and UC Santa Cruz's Tech4Good Lab before that. At Samsung she owns design end to end for a platform across phone, watch, and desktop, which is why she's focused on senior product design roles next.",
+      response: "She's been a full-time product designer since mid-2022, first at ThoughtSpot (Mode) and now at Samsung Research America, with earlier design work at Playground Global and UC Santa Cruz's Tech4Good Lab before that. At Samsung she designs a platform end to end across phone, watch, and desktop. She's open to product design roles where she can keep growing, especially in AI, developer tools, and health tech.",
       followups: [
         { label: "Where has she worked?", intent: "work-history" },
         { label: "What roles is she looking for?", intent: "target-roles" },
-        { label: "Does she lead or mentor?", intent: "leadership" }
+        { label: "Does she mentor?", intent: "community" }
       ]
     },
     {
       id: "leadership",
       triggers: ["manage","manager","managing","manage people","people manager","lead","leads","led","leadership","ownership","own","owns","influence"],
-      response: "At Samsung she leads design for her product area end to end and co-owns the platform's component kit and theming with a few other designers. Outside the day job she mentors designers, does portfolio reviews, and has founded and led design communities, including UC Santa Cruz's first UI/UX organization. For specifics about team leadership, she's happy to chat directly at skgunsi@gmail.com.",
+      response: "At Samsung she designs the platform end to end and co-owns its component kit and theming with a few other designers, so a lot of her work is about setting patterns other people build on. Outside the day job she mentors designers, does portfolio reviews, and has founded and led design communities, including UC Santa Cruz's first UI/UX organization.",
       followups: [
         { label: "Tell me about her community work", intent: "community" },
         { label: "What's she doing at Samsung?", intent: "project-samsung" },
-        { label: "Is she senior?", intent: "seniority" }
+        { label: "How much experience does she have?", intent: "seniority" }
       ]
     },
     {
@@ -268,7 +268,7 @@
     {
       id: "target-roles",
       triggers: ["target role","what role","what roles","looking for","next role","kind of job","what job","position","career goal","what are you looking","type of role","role","roles","job","career","what areas has she worked in","areas has she worked in","what areas does she work in","areas does she work in","fields has she worked in"],
-      response: "She's focused on senior product design roles at the intersection of AI infrastructure, developer tools, and health tech. That's not a random spread, it's actually where her last two roles already overlap: at Samsung she designs for a clinical health platform and owns the design system engineers build on top of, while staying closely involved in how the design org uses AI tools day to day. She's drawn to products where the stakes are real (health data, developer trust, infrastructure reliability) and where good design has to hold up under complexity, not just look nice in a deck.",
+      response: "She's looking at product design roles at the intersection of AI infrastructure, developer tools, and health tech. That's not a random spread, it's actually where her last two roles already overlap: at Samsung she designs for a clinical health platform and owns the design system engineers build on top of, while staying closely involved in how the design org uses AI tools day to day. She's drawn to products where the stakes are real (health data, developer trust, infrastructure reliability) and where good design has to hold up under complexity, not just look nice in a deck.",
       followups: [
         { label: "Where does she want to continue designing?", intent: "continue-designing" },
         { label: "What's her favorite project?", intent: "favorite-project" },
@@ -378,7 +378,7 @@
     {
       id: "education",
       triggers: ["studying","masters","master","grad school","graduate","education","school","degree","waterloo","mdei","santa cruz","study","studied","university"],
-      response: "She has a BS in Cognitive Science with a Human-Computer Interaction focus from UC Santa Cruz, and is starting a Master of Digital Experience Innovation at the University of Waterloo's Stratford School of Interaction Design and Business in September 2026, part-time alongside her current role. While at UC Santa Cruz she also founded Creative Tech Design, the school's first student-run human-centered design organization, and grew it to about 100 members mentoring students into UX and product design.",
+      response: "She has a BS in Cognitive Science with a Human-Computer Interaction focus from UC Santa Cruz, and started a Master of Digital Experience Innovation at the University of Waterloo's Stratford School of Interaction Design and Business in September 2026, which she's doing part-time alongside her current role. While at UC Santa Cruz she also founded Creative Tech Design, the school's first student-run human-centered design organization, and grew it to about 100 members mentoring students into UX and product design.",
       followups: [
         { label: "What has she worked on?", intent: "impact" },
         { label: "What's her design process like?", intent: "process" },
