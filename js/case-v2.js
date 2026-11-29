@@ -35,3 +35,5 @@
   var urls=[].map.call(document.querySelectorAll('.zoomable[data-zoom]'),function(f){return f.dataset.zoom});
   setTimeout(function(){urls.forEach(function(u){var i=new Image();i.src=u})},2000);
 })();
+
+(function(){var q=document.querySelectorAll('.vt-quotes');if(matchMedia('(prefers-reduced-motion: reduce)').matches){q.forEach(function(x){x.classList.add('in')});return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}})},{threshold:.4});q.forEach(function(x){o.observe(x)})})();

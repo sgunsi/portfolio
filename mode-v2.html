@@ -1562,6 +1562,24 @@ html,body,#page-content{background:#FFFFFF}
 .hero-panel{height:100%;min-height:0}.hero-panel>.rp{height:100%;min-height:0}.rp-body{min-height:0}.rp-bot{flex:none;background:#FFF}
 .hero-screen{grid-template-rows:minmax(0,1fr)!important;overflow:hidden}.rep{min-height:0;overflow:hidden}
 .tbl{position:relative}.tbl::after{content:"";position:absolute;left:1px;right:1px;bottom:1px;height:28px;border-radius:0 0 10px 10px;background:linear-gradient(rgba(255,255,255,0),#FFF);pointer-events:none}
+
+/* chat-style quotes */
+.vt-quotes{display:flex!important;flex-direction:column;gap:14px;max-width:640px!important;margin:48px auto 0!important}
+.chat6{display:flex;gap:10px;align-items:flex-end;max-width:88%}
+.chat6:nth-child(even){align-self:flex-end;flex-direction:row-reverse;text-align:right}
+.chat6-av{flex:none;width:32px;height:32px;border-radius:50%;background:#E3E8FB;color:#3348B8;font:600 12px/32px Inter,sans-serif;text-align:center}
+.chat6:nth-child(even) .chat6-av{background:#F1EFEA;color:#6B6A73}
+.chat6-who{margin:0 0 4px 4px;font-size:12px;color:#8A8892}
+.chat6:nth-child(even) .chat6-who{margin:0 4px 4px 0}
+.vt-quotes .chat6 blockquote{margin:0!important;padding:12px 16px!important;border:0!important;border-radius:18px 18px 18px 6px!important;background:#FFF!important;box-shadow:0 1px 2px rgba(30,40,80,.06),0 0 0 1px #E7E4DC;font:400 16px/1.5 Inter,system-ui,sans-serif!important;color:#2A2A30!important;text-align:left}
+.vt-quotes .chat6:nth-child(even) blockquote{border-radius:18px 18px 6px 18px!important;background:#EEF2FF!important;box-shadow:0 0 0 1px #D6DEFC}
+.chat6{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.vt-quotes.in .chat6,.chat6.show{opacity:1;transform:none}
+.vt-quotes.in .chat6:nth-child(2){transition-delay:.6s}
+.fin-plain{margin:0;border-radius:12px;overflow:hidden;background:#FFF;box-shadow:0 18px 40px rgba(30,40,80,.08),0 0 0 1px #ECEAE4}
+.fin-plain img{display:block;width:100%}
+.fin-plain.fin6-tall{max-width:340px;justify-self:center}
+@media (prefers-reduced-motion:reduce){.chat6{opacity:1;transform:none}}
 </style>
 </head>
 <body class="case-page">
@@ -1739,8 +1757,8 @@ html,body,#page-content{background:#FFFFFF}
       </ul>
     </div>
     <div class="vt-quotes">
-      <blockquote>"The double icon feels confusing. I'm not sure which one to press. I'm sure I could click and find out but on first glance I'm confused."</blockquote>
-      <blockquote>"The word customize feels very general… You aren't really customizing if you are just setting up the details of the filter."</blockquote>
+      <div class="chat6"><span class="chat6-av" aria-hidden="true">P1</span><div><p class="chat6-who">Participant 1</p><blockquote>"The double icon feels confusing. I'm not sure which one to press. I'm sure I could click and find out but on first glance I'm confused."</blockquote></div></div>
+      <div class="chat6"><span class="chat6-av" aria-hidden="true">P2</span><div><p class="chat6-who">Participant 2</p><blockquote>"The word customize feels very general… You aren't really customizing if you are just setting up the details of the filter."</blockquote></div></div>
     </div>
   </div>
 </section>
@@ -1750,15 +1768,15 @@ html,body,#page-content{background:#FFFFFF}
     <p class="lab">Final solutions</p>
     <h2 class="h2">What shipped</h2>
     <div class="fin6">
-      <figure class="win fin6-tall"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/final-panel.webp" alt="Updated filter UI"></figure>
+      <figure class="fin-plain fin6-tall"><img src="images/mode/final-panel.webp" alt="Updated filter UI"></figure>
       <div class="fin6-text"><h3 class="h3">Updated UI</h3><p class="p">Redesigned filters now match the product's visual and interaction patterns for seamless integration.</p></div>
     </div>
     <div class="fin6 rev">
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><div class="tt5 tt5-big" role="img" aria-label="Tooltip on the filter + link icon: this filter only shows relevant values based on other filter selections"><div class="tt5-bubble">This filter only shows relevant values based on other filter selections</div><div class="tt5-field"><p><span class="tt5-ic"><svg viewBox="0 0 18 16" width="16" height="15"><path d="M1.5 3h10l-4 4.6V12l-2.4-1.2V7.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M12.5 2.2l1.2-1.2a1.6 1.6 0 012.3 2.3l-1.2 1.2M14.3 5.3l-.9.9a1.6 1.6 0 01-2.3-2.3l.9-.9" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg></span>Region</p><div class="tt5-dd">All selected<i>▾</i></div></div></div></figure>
+      <figure class="fin-plain"><div class="tt5 tt5-big" role="img" aria-label="Tooltip on the filter + link icon: this filter only shows relevant values based on other filter selections"><div class="tt5-bubble">This filter only shows relevant values based on other filter selections</div><div class="tt5-field"><p><span class="tt5-ic"><svg viewBox="0 0 18 16" width="16" height="15"><path d="M1.5 3h10l-4 4.6V12l-2.4-1.2V7.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M12.5 2.2l1.2-1.2a1.6 1.6 0 012.3 2.3l-1.2 1.2M14.3 5.3l-.9.9a1.6 1.6 0 01-2.3-2.3l.9-.9" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg></span>Region</p><div class="tt5-dd">All selected<i>▾</i></div></div></div></figure>
       <div class="fin6-text"><h3 class="h3">Display relevant values</h3><p class="p">Users can dynamically adjust filters based on data point selections, giving business users the capabilities of the data analysts.</p></div>
     </div>
     <div class="fin6">
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/final-date.webp" alt="Relative date filter card"></figure>
+      <figure class="fin-plain"><img src="images/mode/final-date.webp" alt="Relative date filter card"></figure>
       <div class="fin6-text"><h3 class="h3">Relative date filters</h3><p class="p">Users can dynamically adjust data presentation based on current time frames, simplifying analysis and enabling more efficient and accurate decision-making.</p></div>
     </div>
   </div>
@@ -2037,6 +2055,8 @@ drawMain(false)})();
 /* warm lightbox assets so opening is instant */
 (function(){function warm(){var u=['images/mode/logic-flow-light.webp'];for(var i=1;i<=28;i++)u.push('images/mode/iter/v'+String(i).padStart(2,'0')+'.webp');u.forEach(function(x){var im=new Image();im.decoding='async';im.src=x})}
 if('requestIdleCallback'in window)requestIdleCallback(warm,{timeout:3000});else setTimeout(warm,2000)})();
+
+(function(){var q=document.querySelectorAll('.vt-quotes');if(matchMedia('(prefers-reduced-motion: reduce)').matches){q.forEach(function(x){x.classList.add('in')});return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}})},{threshold:.4});q.forEach(function(x){o.observe(x)})})();
 
 })();
 </script>
