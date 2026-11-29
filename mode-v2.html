@@ -1054,6 +1054,28 @@ html,body,#page-content{background:#FFFFFF}
   .ship{grid-template-columns:1fr}.ship-tall .win{max-width:300px;margin:0 auto}
   .s4.tint{border-radius:0}
 }
+
+/* v6: hero stats + compact process */
+.h5-nums{margin:36px 0 0;max-width:900px;border-top:1px solid #DFE2EA;animation:up4 .9s .25s both}
+.h5-nums b{font-size:clamp(30px,3.4vw,44px)!important}
+.h5-nums>div>span{font-size:14px!important}
+.h5-nums div+div{border-left-color:#DFE2EA!important}
+.h5 .h5-pills{margin-top:28px}
+.mx-wrap{grid-template-columns:360px 1fr!important;gap:56px!important;align-items:center;margin-top:32px}
+.mx-stage{position:static!important}
+.mx-steps{padding:0!important;display:flex;flex-direction:column;gap:4px}
+.mx-step{min-height:0!important;display:grid!important;grid-template-columns:40px 1fr;column-gap:8px;padding:14px 18px;border-radius:12px;opacity:1!important;cursor:pointer;transition:background .25s}
+.mx-step:hover{background:rgba(255,255,255,.6)}
+.mx-step.on{background:#FFFFFF;box-shadow:0 8px 24px rgba(30,40,80,.08)}
+.mx-step span{grid-row:1/3;padding-top:6px;color:#A09EA8!important}
+.mx-step.on span{color:#2B2937!important}
+.mx-step h3{margin:0!important;font-size:22px!important;color:#8A8892!important;transition:color .25s}
+.mx-step.on h3{color:#2B2937!important}
+.mx-step p{grid-column:2;max-height:0;overflow:hidden;opacity:0;margin:0!important;font-size:16px!important;line-height:1.6;transition:max-height .4s,opacity .4s,margin .4s}
+.mx-step.on p{max-height:140px;opacity:1;margin-top:6px!important}
+.mx-nav{display:none!important}
+@media (max-width:900px){.mx-wrap{grid-template-columns:1fr!important}.h5-nums{margin-top:28px}}
+@media (max-width:900px){.h5-nums{grid-template-columns:repeat(3,1fr)!important}.h5-nums div{padding:16px 10px 0 0!important}.h5-nums div+div{padding-left:10px!important;border-top:0!important;border-left:1px solid #DFE2EA!important}.h5-nums b{font-size:20px!important}.h5-nums>div>span{font-size:12px!important;margin-top:6px!important}}
 </style>
 </head>
 <body class="case-page">
@@ -1086,6 +1108,11 @@ html,body,#page-content{background:#FFFFFF}
     <p class="lab">Mode + ThoughtSpot · Product Designer · Aug 2023 – Jan 2024</p>
     <h1 class="h5-title">Rethinking report filters</h1>
     <p class="h5-lede">Business users explore Mode reports through filters. Those filters had 20+ values each, buttons everywhere and no way to say "last 7 days." I redesigned them.</p>
+    <div class="nums h5-nums">
+      <div><b><span data-count="3.9" data-dec="1">3.9</span> → <span data-count="4.3" data-dec="1">4.3</span></b><span>user satisfaction score after launch (out of 5)</span></div>
+      <div><b>Prevented</b><span>churn of a top customer by fixing their biggest filtering pain points</span></div>
+      <div><b><span data-count="1">1</span> pattern</b><span>set for filter design across future reports</span></div>
+    </div>
     <p class="h5-pills"><span>Enterprise analytics</span><span>Shipped</span><span>4 months</span><span>1 PM · 1 EM · Engineers</span><span>Figma · FigJam</span></p>
   </div>
   <div class="win win-hero">
@@ -1115,22 +1142,15 @@ html,body,#page-content{background:#FFFFFF}
 <div class="m4-body">
   <div class="rail" id="rail" role="navigation" aria-label="Case study sections">
     <div class="tldr" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TL;DR</button></div>
-    <a href="#impact">Impact</a><a href="#problem">Problem</a><a href="#morph">Process</a><a href="#wall">Exploration</a><a href="#vote">Decision</a><a href="#shipped">Shipped</a><a href="#learn">Takeaways</a>
+    <a href="#problem">Problem</a><a href="#morph">Process</a><a href="#wall">Exploration</a><a href="#vote">Decision</a><a href="#shipped">Shipped</a><a href="#learn">Takeaways</a>
   </div>
 
   <div class="m4-flow">
 
-  <section class="s4" id="impact">
-    <p class="lab">01 · Impact</p>
-    <div class="nums">
-      <div><b><span data-count="3.9" data-dec="1">3.9</span> → <span data-count="4.3" data-dec="1">4.3</span></b><span>user satisfaction score after launch (out of 5)</span></div>
-      <div><b>Prevented</b><span>churn of a top customer by fixing their biggest filtering pain points</span></div>
-      <div><b><span data-count="1">1</span> pattern</b><span>set for filter design across future reports</span></div>
-    </div>
-  </section>
+  
 
   <section class="s4" id="problem">
-    <p class="lab">02 · Problem</p>
+    <p class="lab">01 · Problem</p>
     <h2 class="h2">Powerful data. Blunt filters.</h2>
     <p class="p long">Mode is where analysts write SQL, Python and R and share reports with the rest of the company. Business users explore those reports through filters, but the filters hadn't kept up: endless checkbox lists, crowded buttons and no way to say "last 7 days." A top customer was at risk of churning.</p>
     <div class="ba5">
@@ -1156,7 +1176,7 @@ html,body,#page-content{background:#FFFFFF}
   </section>
 
   <section class="s4 tint long" id="morph">
-    <p class="lab">03 · Process</p>
+    <p class="lab">02 · Process</p>
     <h2 class="h2">One panel, five decisions</h2>
     <div class="mx-wrap">
       <div class="mx-stage"><div class="mx" id="mx"></div></div>
@@ -1173,14 +1193,14 @@ html,body,#page-content{background:#FFFFFF}
   </section>
 
   <section class="s4 long" id="wall">
-    <p class="lab">04 · Exploration</p>
+    <p class="lab">03 · Exploration</p>
     <h2 class="h2">28 ways to pick a date</h2>
     <p class="p">Click any version to look closer. <span class="chip" id="wallCount">0 of 28 explored</span></p>
     <div class="wall" id="wallGrid"><img src="images/mode/iterations.webp" alt="Grid of 28 date filter explorations"></div>
   </section>
 
   <section class="s4" id="vote">
-    <p class="lab">05 · Decision</p>
+    <p class="lab">04 · Decision</p>
     <h2 class="h2">Mixed feedback at design review. Which would you ship?</h2>
     <p class="p">Where should the new relative date controls live?</p>
     <div class="vt" id="vt">
@@ -1203,7 +1223,7 @@ html,body,#page-content{background:#FFFFFF}
   </section>
 
   <section class="s4" id="shipped">
-    <p class="lab">06 · Shipped</p>
+    <p class="lab">05 · Shipped</p>
     <h2 class="h2">Filters that feel native to Mode</h2>
     <div class="ship">
       <figure class="ship-tall"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/final-panel.webp" alt="Final filter panel"></div><figcaption><b>Updated UI</b>Matches the product's visual and interaction patterns.</figcaption></figure>
@@ -1215,7 +1235,7 @@ html,body,#page-content{background:#FFFFFF}
   </section>
 
   <section class="s4" id="learn">
-    <p class="lab">07 · Takeaways</p>
+    <p class="lab">06 · Takeaways</p>
     <h2 class="h2">Users early and often</h2>
     <p class="p"><strong>Engaging users early and often</strong> was the biggest unlock. Continuous feedback made the difference between a filter system that looked complete and one that worked for the people using it every day.</p>
     <p class="p long">The hardest part wasn't the filtering logic, it was the collaboration. Getting design, PM and engineering aligned on the same "powerful but not overwhelming" line was where this project's best work happened.</p>
@@ -1339,9 +1359,7 @@ var steps=[].slice.call(document.querySelectorAll('.mx-step')),dots=document.get
 dots.innerHTML=steps.map(function(){return '<i></i>'}).join('');
 function go(n){cur=Math.max(0,Math.min(steps.length-1,n));var c='mx';for(var i=1;i<=cur;i++)c+=' st'+i;mx.className=c;steps.forEach(function(s,i){s.classList.toggle('on',i===cur)});[].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i===cur)})}
 go(0);
-var desk=matchMedia('(min-width:901px)');
-var io=new IntersectionObserver(function(es){if(!desk.matches)return;es.forEach(function(e){if(e.isIntersecting)go(+e.target.dataset.s)})},{rootMargin:'-45% 0px -45% 0px'});
-steps.forEach(function(s){io.observe(s)});
+var auto=true,timer=0,mxWrap=document.querySelector('.mx-wrap');function play(){clearInterval(timer);timer=setInterval(function(){if(auto)go((cur+1)%steps.length)},3200)}steps.forEach(function(st){st.setAttribute('role','button');st.tabIndex=0;var f=function(){auto=false;clearInterval(timer);go(+st.dataset.s)};st.addEventListener('click',f);st.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});if(!reduce){var mio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&auto)play();else clearInterval(timer)})},{threshold:.5});mio.observe(mxWrap)}
 document.querySelectorAll('.mx-nav button').forEach(function(b){b.addEventListener('click',function(){go(cur+(+b.dataset.d))})});
 
 /* ---------- iteration wall ---------- */
