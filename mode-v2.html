@@ -1202,7 +1202,7 @@ html,body,#page-content{background:#FFFFFF}
 /* v8 */
 .hmw7{height:auto!important;padding:96px 0 72px!important}
 .hmw7-pin{position:static!important;height:auto!important;padding:0!important;overflow:visible!important}
-.hmw7-stage{flex:none!important;height:600px;margin-top:8px!important}
+.hmw7-stage{flex:none!important;height:560px;margin-top:8px!important}
 .hmw7-cap{bottom:0!important}
 .hmw7-bar{display:none}
 @media (max-width:900px){.hmw7-stage{height:auto}}
@@ -1220,6 +1220,19 @@ html,body,#page-content{background:#FFFFFF}
 .hc-old{animation-name:hcold}
 @keyframes hcold{from{opacity:0;transform:translateY(40px) rotate(-3deg)}to{opacity:.55;transform:rotate(-3deg)}}
 @media (max-width:900px){.hc{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-bottom:40px}.hc figure{position:static;width:auto!important;margin:0!important;transform:none!important}.hc-old{opacity:1}.hc-date,.hc-rv{grid-column:1/-1}}
+
+/* v9 hd */
+.lb-img{background:none!important;aspect-ratio:auto!important;max-width:none!important;border:0!important;display:flex;justify-content:center}
+.lb-img img{max-width:100%;max-height:62vh;border-radius:8px;border:1px solid #EEE}
+.lb-card{width:min(560px,100%)!important}
+.ba5{grid-template-columns:260px 1fr 260px!important}
+.zone{border:0!important;border-radius:10px;transition:background .2s}
+.zone.on{background:rgba(255,214,90,.28)!important;box-shadow:none!important}
+.ice{margin-top:72px}
+.ice figure{margin:20px 0 0}
+.ice-out{margin-top:20px}
+.hmw7-cloud,.hmw7-stack{position:absolute;pointer-events:none;transition:opacity .2s}
+@media (max-width:900px){.ba5{grid-template-columns:1fr 1fr!important}}
 </style>
 </head>
 <body class="case-page">
@@ -1271,7 +1284,7 @@ html,body,#page-content{background:#FFFFFF}
       <figure class="hc-old"><span class="hc-tag">Before</span><img src="images/mode/old-filters.webp" alt="Original filter panel with long checkbox lists"></figure>
       <figure class="hc-main"><span class="hc-tag hc-new">After</span><img src="images/mode/final-panel.webp" alt="Redesigned filter panel with relative dates and searchable dropdowns"></figure>
       <figure class="hc-date"><img src="images/mode/final-date.webp" alt="Relative date filter: previous month to this week"></figure>
-      <figure class="hc-rv"><img src="images/mode/relevant-values.webp" alt="Tooltip: this filter only shows relevant values based on other filter selections"></figure>
+      <figure class="hc-rv"><img src="images/mode/relevant-values-hd.webp" alt="Tooltip: this filter only shows relevant values based on other filter selections"></figure>
     </div>
   </div>
 </header>
@@ -1315,14 +1328,14 @@ html,body,#page-content{background:#FFFFFF}
   <div class="c">
     <p class="lab">Phase 01 · Quick fixes</p>
     <h2 class="h2">Consolidating the filter experience</h2>
-    <p class="p">Hover a note to see where it lives on the panel.</p>
+    
     <div class="ba5">
       <figure class="win ba5-win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">Old filters</span></div>
-        <div class="shot"><img src="images/mode/old-filters.webp" alt="The original filter panel">
-          <span class="pin" data-k="1" style="left:92%;top:5%">1</span>
-          <span class="pin" data-k="2" style="left:92%;top:52%">2</span>
-          <span class="zone" data-k="1" style="left:11%;top:0%;width:87%;height:10%"></span>
-          <span class="zone" data-k="2" style="left:7%;top:40.8%;width:87%;height:28.2%"></span></div></figure>
+        <div class="shot"><img src="images/mode/old-filters-hd.webp" alt="The original filter panel">
+          <span class="zone" data-k="1" style="left:6%;top:1.2%;width:91%;height:10.4%"></span>
+          <span class="zone" data-k="2" style="left:2%;top:40.6%;width:91%;height:28.4%"></span>
+          <span class="pin" data-k="1" style="left:96%;top:2%">1</span>
+          <span class="pin" data-k="2" style="left:92%;top:41.5%">2</span></div></figure>
       <ol class="notes">
         <li data-k="1"><b>Button clutter</b>Too many actions compete for attention.</li>
         <li data-k="2"><b>Never-ending scroll</b>Most filters have 20+ values in them.</li>
@@ -1330,11 +1343,11 @@ html,body,#page-content{background:#FFFFFF}
         <li data-k="4"><b>Re-positioned buttons</b>Data analysts tend to work from the top down. The new placement supports that workflow.</li>
       </ol>
       <figure class="win ba5-win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">Updated filters</span></div>
-        <div class="shot"><img src="images/mode/new-filters.webp" alt="The updated filter panel">
-          <span class="pin" data-k="3" style="left:92%;top:11%">3</span>
-          <span class="pin" data-k="4" style="left:92%;top:95%">4</span>
-          <span class="zone" data-k="3" style="left:7%;top:5.8%;width:89%;height:11%"></span>
-          <span class="zone" data-k="4" style="left:7%;top:92%;width:88%;height:7.6%"></span></div></figure>
+        <div class="shot"><img src="images/mode/new-filters-hd.webp" alt="The updated filter panel">
+          <span class="zone" data-k="3" style="left:7%;top:6.4%;width:88%;height:11.6%"></span>
+          <span class="zone" data-k="4" style="left:7%;top:90.4%;width:88%;height:8%"></span>
+          <span class="pin" data-k="3" style="left:94%;top:7.2%">3</span>
+          <span class="pin" data-k="4" style="left:94%;top:91.2%">4</span></div></figure>
     </div>
   </div>
 </section>
@@ -1353,7 +1366,13 @@ html,body,#page-content{background:#FFFFFF}
         <h3 class="h3">Display relevant values</h3>
         <p class="p">Display relevant values filters dynamically adjust the available filter options based on the current data set, so users only see choices that are pertinent to their other filter selections. We did extensive whiteboarding and brainstorming to understand how the filters interact behind the scenes and decide what should or shouldn't be displayed to users.</p>
       </div>
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">FigJam</span></div><img src="images/mode/logic-flow.webp" alt="Flow diagram of how cascading filters update each other"></figure>
+      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">FigJam</span></div><img src="images/mode/logic-flow-hd.webp" alt="Flow diagram of how cascading filters update each other"></figure>
+    </div>
+    <div class="ice">
+      <h3 class="h3">Signalling which filters are "relevant"</h3>
+      <p class="p">Cascading filters needed a visual cue so users knew this filter behaved differently. We explored five indicators.</p>
+      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">Indicator explorations</span></div><img src="images/mode/icon-explorations.webp" alt="Five indicator explorations: filter + indicator, filter + details, filter + link, general filter icon, link icon, each with pros and cons"></figure>
+      <p class="p ice-out">We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p>
     </div>
   </div>
 </section>
@@ -1363,7 +1382,7 @@ html,body,#page-content{background:#FFFFFF}
     <p class="lab">Exploration</p>
     <h2 class="h2">And then we iterated, iterated, iterated</h2>
     <p class="p">28 versions of the date filter, each tagged with what worked and what didn't. Click any version to enlarge it. <span class="chip" id="wallCount">0 of 28 explored</span></p>
-    <div class="wall" id="wallGrid"><img src="images/mode/iterations.webp" alt="Grid of 28 date filter explorations with notes"></div>
+    <div class="wall" id="wallGrid"><img src="images/mode/iterations-hd.webp" alt="Grid of 28 date filter explorations with notes"></div>
   </div>
 </section>
 
@@ -1406,7 +1425,7 @@ html,body,#page-content{background:#FFFFFF}
       <div class="fin6-text"><h3 class="h3">Updated UI</h3><p class="p">Redesigned filters now match the product's visual and interaction patterns for seamless integration.</p></div>
     </div>
     <div class="fin6 rev">
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/relevant-values.webp" alt="Display relevant values tooltip"></figure>
+      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/relevant-values-hd.webp" alt="Display relevant values tooltip"></figure>
       <div class="fin6-text"><h3 class="h3">Display relevant values</h3><p class="p">Users can dynamically adjust filters based on data point selections, giving business users the capabilities of the data analysts.</p></div>
     </div>
     <div class="fin6">
@@ -1542,10 +1561,10 @@ vt.addEventListener('click',function(e){var card=e.target.closest('.vt-card');if
   document.getElementById('vtBig').textContent=pick==='button'?'You agreed with 4 of 6 users, and with what shipped.':'You sided with 2 of 6 users. We shipped the button.';});
 /* ---------- iteration wall ---------- */
 var NOTES={'0,0':['g','Saves a lot of space that can be redundant with callouts, but could be difficult for date edits'],'1,1':['r','Reuses the dropdown pattern already used'],'1,2':['g','Allows easy date editing but also more complex edits as well'],'0,5':['g','Allows easy date editing but also more complex edits as well'],'1,4':['r','A lot of empty space + redundancy'],'1,6':['r','Introduces a new callout text pattern that\'s not found here'],'2,2':['g','Redundant for complex edits but easy to parse for standard dates'],'3,0':['r','A lot of empty space + redundancy'],'3,2':['r','Introduces a new callout text pattern that\'s not found here'],'2,4':['g','Redundant for complex edits but easy to parse for standard dates'],'2,5':['r','Hard to read callout text under inputs']};
-var TX=[9,159,308,458,606,751,899],TY=[12,142,295,440],grid=document.getElementById('wallGrid'),seen=new Set(),tiles=[],lb=document.getElementById('lb'),li=0,lastFocus=null;
-for(var r=0;r<4;r++)for(var c=0;c<7;c++){(function(r,c){var i=r*7+c,b=document.createElement('button');b.type='button';b.className='wall-t';b.style.cssText='left:'+(TX[c]/1056*100)+'%;top:'+(TY[r]/592*100)+'%;width:'+(148/1056*100)+'%;height:'+(148/592*100)+'%';b.setAttribute('aria-label','Version '+(i+1));b.addEventListener('click',function(){openLb(i)});grid.appendChild(b);tiles.push(b)})(r,c)}
+var XS=[0,534,1136,1711,2285,2859,3433,3964],YS=[0,505,1105,1655,2150],grid=document.getElementById('wallGrid'),seen=new Set(),tiles=[],lb=document.getElementById('lb'),li=0,lastFocus=null;
+for(var r=0;r<4;r++)for(var c=0;c<7;c++){(function(r,c){var i=r*7+c,b=document.createElement('button');b.type='button';b.className='wall-t';b.style.cssText='left:'+(XS[c]/3964*100)+'%;top:'+(YS[r]/2150*100)+'%;width:'+((XS[c+1]-XS[c])/3964*100)+'%;height:'+((YS[r+1]-YS[r])/2150*100)+'%';b.setAttribute('aria-label','Version '+(i+1));b.addEventListener('click',function(){openLb(i)});grid.appendChild(b);tiles.push(b)})(r,c)}
 function openLb(i){li=(i+28)%28;var r=Math.floor(li/7),c=li%7,n=NOTES[r+','+c];seen.add(li);tiles[li].classList.add('seen');document.getElementById('wallCount').textContent=seen.size===28?'All 28 explored ✓':seen.size+' of 28 explored';
-  document.getElementById('lbN').textContent='Version '+(li+1)+' of 28';document.getElementById('lbImg').style.backgroundPosition=(TX[c]/908*100)+'% '+(TY[r]/444*100)+'%';
+  document.getElementById('lbN').textContent='Version '+(li+1)+' of 28';document.getElementById('lbImg').innerHTML='<img src="images/mode/iter/v'+String(li+1).padStart(2,'0')+'.webp" alt="Date filter version '+(li+1)+'">';
   var note=document.getElementById('lbNote');note.className='lb-note'+(n?' '+n[0]:'');note.textContent=n?n[1]:'No notes on this one, just another way in.';
   if(lb.hidden){lastFocus=document.activeElement;lb.hidden=false;lb.querySelector('.lb-x').focus()}}
 function closeLb(){lb.hidden=true;lastFocus&&lastFocus.focus()}
@@ -1554,29 +1573,28 @@ document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='
 
 
 /* ---------- sift visual ---------- */
-(function(){var cv=document.getElementById('sift');if(!cv)return;var ctx=cv.getContext('2d'),sec=document.getElementById('hmw'),bar=document.getElementById('siftBar'),caps=document.querySelectorAll('.hmw7-cap');
-var N=520,P=[],W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1),r=function(){return Math.random()};
-var COLS=4,COL=['#6E8BEF','#7FA6F5','#9AB8F7','#B9CCFA'];
-for(var i=0;i<N;i++){var a=r()*Math.PI*2,d=Math.pow(r(),.6);P.push({a:a,d:d,j:r(),keep:r()<.30,col:Math.floor(r()*COLS),row:0,ph:r()*6.28})}
-var rows=[0,0,0,0];P.forEach(function(p){if(p.keep)p.row=rows[p.col]++});
-function size(){var b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+(function(){var cv=document.getElementById('sift');if(!cv)return;var ctx=cv.getContext('2d'),sec=document.getElementById('hmw'),caps=document.querySelectorAll('.hmw7-cap');
+var cloud=new Image(),stack=new Image();cloud.src='images/mode/cloud.webp';stack.src='images/mode/stack.webp';
+var N=260,P=[],W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1),r=Math.random;
+for(var i=0;i<N;i++){var a=r()*6.283,d=Math.pow(r(),.7);P.push({a:a,d:d,j:r(),tx:r(),ty:r(),ph:r()*6.28,c:['#5B79C9','#7FA0E8','#8FB2F2','#B6C9F6'][i%4]})}
+function size(){var bb=cv.getBoundingClientRect();W=bb.width;H=bb.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
 size();addEventListener('resize',size);
-var mob=matchMedia('(max-width:900px)'),t0=performance.now(),prog=0,shown=0;
-function target(){return Math.min(1,Math.max(0,(performance.now()-t0-400)/3600))}
+var mob=matchMedia('(max-width:900px)'),t0=0,started=false,shown=0;
+new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started){started=true;t0=performance.now()}},{threshold:.35}).observe(sec);
 function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
-var started=false;new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started){started=true;t0=performance.now()}},{threshold:.4}).observe(sec);
-function frame(now){prog=reduce?1:(started?target():0);shown+=(prog-shown)*.12;var e=ease(Math.min(1,Math.max(0,(shown-.12)/.76)));
- ctx.clearRect(0,0,W,H);var M=mob.matches,cx1=M?W*.5:W*.25,cy=M?H*.22:H*.42,R=M?Math.min(W*.36,H*.2):Math.min(W*.2,H*.36),cx2=M?W*.5:W*.75,base=M?H*.86:H*.66,colW=M?W*.07:Math.min(34,W*.035),gap=M?colW*1.25:colW*1.45,dot=Math.max(1.8,colW/5.2);
- // network lines in chaos state
- if(e<.6){ctx.strokeStyle='rgba(80,96,140,'+(0.10*(1-e/.6))+')';ctx.lineWidth=.6;ctx.beginPath();for(var k=0;k<160;k++){var p1=P[k],p2=P[(k*7+3)%N];var x1=cx1+Math.cos(p1.a)*p1.d*R,y1=cy+Math.sin(p1.a)*p1.d*R*.8,x2=cx1+Math.cos(p2.a)*p2.d*R,y2=cy+Math.sin(p2.a)*p2.d*R*.8;ctx.moveTo(x1,y1);ctx.lineTo(x2,y2)}ctx.stroke()}
- // platform under columns
- var pw=COLS*gap*2+40,pa=e;ctx.globalAlpha=pa;ctx.fillStyle='#F2B8D6';for(var L=0;L<3;L++){ctx.beginPath();var yy=base+10+L*7;ctx.moveTo(cx2-pw/2,yy);ctx.lineTo(cx2,yy-18);ctx.lineTo(cx2+pw/2,yy);ctx.lineTo(cx2,yy+18);ctx.closePath();ctx.fillStyle=L==0?'#F7CFE3':L==1?'#EFB3D1':'#E79BC1';ctx.fill()}ctx.globalAlpha=1;
- // arrow
- ctx.strokeStyle='rgba(43,41,55,'+(0.25+0.4*e)+')';ctx.lineWidth=1.5;if(M){var ay1=H*.44,ay2=H*.5;ctx.beginPath();ctx.moveTo(W/2,ay1);ctx.lineTo(W/2,ay2);ctx.moveTo(W/2-5,ay2-7);ctx.lineTo(W/2,ay2);ctx.lineTo(W/2+5,ay2-7);ctx.stroke()}else{var ax1=W*.47,ax2=W*.53,ay=cy;ctx.beginPath();ctx.moveTo(ax1,ay);ctx.lineTo(ax2,ay);ctx.moveTo(ax2-7,ay-5);ctx.lineTo(ax2,ay);ctx.lineTo(ax2-7,ay+5);ctx.stroke()}
- for(var i=0;i<N;i++){var p=P[i],wob=(1-e)*3,x0=cx1+Math.cos(p.a+now/9000)*p.d*R+Math.sin(now/800+p.ph)*wob,y0=cy+Math.sin(p.a+now/9000)*p.d*R*.8+Math.cos(now/900+p.ph)*wob;
-  var x,y,al,c;if(p.keep){var colx=cx2+(p.col-(COLS-1)/2)*gap*2,perRow=4,rr=Math.floor(p.row/perRow),cc=p.row%perRow,tx=colx+(cc-1.5)*dot*2.3,ty=base-rr*dot*2.3;var k2=Math.min(1,Math.max(0,e*1.25-p.j*.25));x=x0+(tx-x0)*k2;y=y0+(ty-y0)*k2;al=.55+.45*k2;c=k2>.5?COL[p.col]:'#5A6B95'}else{x=x0;y=y0;al=.55-.4*e;c='#5A6B95'}
-  if(al<.02)continue;ctx.globalAlpha=al;ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,p.keep&&e>.5?dot:1.8,0,6.283);ctx.fill()}
- ctx.globalAlpha=Math.max(0,(e-.7)/.3);ctx.fillStyle='#4A4A52';ctx.font=(M?'500 10px':'500 12px')+' Inter,system-ui,sans-serif';ctx.textAlign='center';(M?['Set','Relative','Cascading','Relevant']:['Set dates','Relative dates','Cascading','Relevant values']).forEach(function(t,q){ctx.fillText(t,cx2+(q-(COLS-1)/2)*gap*2,base+(M?38:46))});ctx.globalAlpha=1;bar.style.width=(shown*100)+'%';caps[0].classList.toggle('dim',e>.5);caps[1].classList.toggle('dim',e<=.5);
+function frame(now){var prog=reduce?1:(started?Math.min(1,Math.max(0,(now-t0-500)/3400)):0);shown+=(prog-shown)*.1;var e=ease(shown);
+ ctx.clearRect(0,0,W,H);var M=mob.matches;
+ var cs=M?Math.min(W*.8,H*.42):Math.min(W*.36,H*.72),cx=M?W/2:W*.26,cy=M?H*.24:H*.42;
+ var ss=M?Math.min(W*.6,H*.4):Math.min(W*.3,H*.66),sx=M?W/2:W*.74,sy=M?H*.74:H*.42;
+ if(cloud.complete&&cloud.naturalWidth){var ch=cs*cloud.naturalHeight/cloud.naturalWidth;ctx.globalAlpha=1-.8*e;ctx.drawImage(cloud,cx-cs/2,cy-ch/2,cs,ch)}
+ if(stack.complete&&stack.naturalWidth){ctx.globalAlpha=Math.max(0,(e-.55)/.45);var k=.9+.1*ctx.globalAlpha;ctx.drawImage(stack,sx-ss*k/2,sy-ss*k/2,ss*k,ss*k)}
+ ctx.globalAlpha=.25+.4*e;ctx.strokeStyle='#2B2937';ctx.lineWidth=1.5;ctx.beginPath();
+ if(M){ctx.moveTo(W/2,H*.47);ctx.lineTo(W/2,H*.53);ctx.moveTo(W/2-5,H*.53-7);ctx.lineTo(W/2,H*.53);ctx.lineTo(W/2+5,H*.53-7)}else{ctx.moveTo(W*.47,cy);ctx.lineTo(W*.53,cy);ctx.moveTo(W*.53-7,cy-5);ctx.lineTo(W*.53,cy);ctx.lineTo(W*.53-7,cy+5)}ctx.stroke();
+ for(var i=0;i<N;i++){var p=P[i],x0=cx+Math.cos(p.a)*p.d*cs*.34,y0=cy+Math.sin(p.a)*p.d*cs*.26,tx=sx+(p.tx-.5)*ss*.55,ty=sy+(p.ty-.6)*ss*.5;
+  var k2=Math.min(1,Math.max(0,e*1.35-p.j*.35)),arc=Math.sin(k2*3.1416)*(M?30:60)*(p.j-.5);
+  var x=x0+(tx-x0)*k2+(M?arc:0),y=y0+(ty-y0)*k2+(M?0:arc);
+  var al=Math.sin(k2*3.1416)*.9;if(al<.03)continue;ctx.globalAlpha=al;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(x,y,2.6,0,6.283);ctx.fill()}
+ ctx.globalAlpha=1;caps[0].classList.toggle('dim',e>.5);caps[1].classList.toggle('dim',e<=.5);
  requestAnimationFrame(frame)}
 requestAnimationFrame(frame)})();
 
