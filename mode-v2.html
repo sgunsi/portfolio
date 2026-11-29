@@ -1484,6 +1484,39 @@ html,body,#page-content{background:#FFFFFF}
 .tt5-field,.ic-out .tt5-field{margin:0!important;width:100%}
 .tt5-field p{margin-top:0!important}
 .tt5-big{padding:28px 26px!important}.tt5-big .tt5-field{max-width:320px}
+
+.lb,.zb{animation:none!important;transition:none!important}
+/* v16 functional finals */
+.fw{position:relative;padding:24px;border:1px solid #E7E4DC;border-radius:14px;background:#FFF;box-shadow:0 20px 50px rgba(30,40,80,.08);font:14px/1.45 Inter,system-ui,sans-serif;color:#1F1F23}
+.fw-try{margin:0 0 14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4A67E8;font-weight:500}
+.fw-f{position:relative;padding:12px 0}.fw-f+.fw-f{border-top:1px solid #EFEDE7}
+.fw-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.fw-h b{font-weight:600;font-size:15px}
+.fw-chips{display:flex;flex-wrap:wrap;gap:6px}
+.fw-chips button{border:1px solid #DDDAD2;background:#FFF;border-radius:999px;padding:5px 12px;font:13px Inter,sans-serif;color:#4A4A52;cursor:pointer;transition:all .15s}
+.fw-chips button[aria-checked="true"]{background:#2B2937;border-color:#2B2937;color:#FFF}
+.fw-lk{display:inline-flex;align-items:center;gap:6px}
+.fw-ic{position:relative;display:inline-flex;padding:4px;border:0;border-radius:50%;background:rgba(88,92,230,.16);color:#3A3A40;cursor:help}
+.fw-tip{position:absolute;left:-6px;bottom:calc(100% + 10px);width:250px;padding:9px 12px;border-radius:6px;background:#3A3A3C;color:#FFF;font-size:12.5px;line-height:1.4;font-weight:400;text-align:left;opacity:0;transform:translateY(4px);pointer-events:none;transition:opacity .15s,transform .15s;z-index:5}
+.fw-tip::after{content:"";position:absolute;left:12px;bottom:-6px;border:6px solid transparent;border-top-color:#3A3A3C;border-bottom:0}
+.fw-ic:hover .fw-tip,.fw-ic:focus-visible .fw-tip,.fw.hint .fw-tip{opacity:1;transform:none}
+.fw-dd{width:100%;display:flex;justify-content:space-between;align-items:center;border:1px solid #D9D9D9;border-radius:8px;background:#FFF;padding:8px 11px;font:14px Inter,sans-serif;color:#1F1F23;cursor:pointer}
+.fw-dd i{font-style:normal;font-size:11px;color:#55555C;transition:transform .15s}.fw-dd[aria-expanded="true"] i{transform:rotate(180deg)}
+.fw-pop{display:none;margin-top:6px;padding:8px;border:1px solid #E4E4E7;border-radius:8px;background:#FFF;box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.fw-pop.open{display:block;animation:fwin .14s ease-out}
+@keyframes fwin{from{opacity:0;transform:translateY(-4px)}}
+.fw-list{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px}
+.fw-list label{display:flex;align-items:center;gap:7px;padding:3px 0;font-size:13px;cursor:pointer;animation:fwin .2s ease-out both}
+.fw-list input{accent-color:#6B6A73;margin:0}
+.fw-count{margin:8px 0 0;padding:6px;border-radius:6px;background:#F4F4F2;text-align:center;font-size:12.5px}
+.fw-se{margin:0 0 8px;line-height:1.55}
+.fw-range{margin:0 0 10px;padding:10px 12px;border-radius:8px;background:#F4F4F2;font-size:13px;color:#3A3A40;transition:background .3s}
+.fw-range.flash{background:#EEF2FF}
+.fw-btn{width:100%;border:1px solid #D9D9D9;background:#FFF;border-radius:8px;padding:8px;font:600 13.5px Inter,sans-serif;cursor:pointer}
+.fw-pl{margin:4px 0 6px;font-size:12px;color:#7A7882}
+.fw-seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.fw-seg button{border:1px solid #DDDAD2;background:#FFF;border-radius:999px;padding:5px 11px;font:13px Inter,sans-serif;color:#4A4A52;cursor:pointer}
+.fw-seg button[aria-pressed="true"]{background:#2B2937;border-color:#2B2937;color:#FFF}
+@media (max-width:900px){.fw-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body class="case-page">
@@ -1676,13 +1709,28 @@ html,body,#page-content{background:#FFFFFF}
       <div class="fin6-text"><h3 class="h3">Updated UI</h3><p class="p">Redesigned filters now match the product's visual and interaction patterns for seamless integration.</p></div>
     </div>
     <div class="fin6 rev">
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><div class="tt5 tt5-big" role="img" aria-label="Tooltip on the filter + link icon: this filter only shows relevant values based on other filter selections"><div class="tt5-bubble">This filter only shows relevant values based on other filter selections</div><div class="tt5-field"><p><span class="tt5-ic"><svg viewBox="0 0 18 16" width="16" height="15"><path d="M1.5 3h10l-4 4.6V12l-2.4-1.2V7.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M12.5 2.2l1.2-1.2a1.6 1.6 0 012.3 2.3l-1.2 1.2M14.3 5.3l-.9.9a1.6 1.6 0 01-2.3-2.3l.9-.9" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg></span>Region</p><div class="tt5-dd">All selected<i>▾</i></div></div></div></figure>
+      <div class="fw" id="fwRv">
+        <p class="fw-try">Try it: pick a state, then open Region</p>
+        <div class="fw-f"><div class="fw-h"><b>State</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="2.2" fill="none" stroke="#8A8892" stroke-width="1.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4" stroke="#8A8892" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+          <div class="fw-chips" role="radiogroup" aria-label="State"><button type="button" role="radio" aria-checked="true" data-st="all">All</button><button type="button" role="radio" aria-checked="false" data-st="California">California</button><button type="button" role="radio" aria-checked="false" data-st="Oregon">Oregon</button><button type="button" role="radio" aria-checked="false" data-st="Washington">Washington</button><button type="button" role="radio" aria-checked="false" data-st="New York">New York</button></div></div>
+        <div class="fw-f fw-rv"><div class="fw-h"><b class="fw-lk"><button type="button" class="fw-ic" aria-describedby="fwTip"><svg viewBox="0 0 18 16" width="16" height="15"><path d="M1.5 3h10l-4 4.6V12l-2.4-1.2V7.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M12.5 2.2l1.2-1.2a1.6 1.6 0 012.3 2.3l-1.2 1.2M14.3 5.3l-.9.9a1.6 1.6 0 01-2.3-2.3l.9-.9" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg><span class="fw-tip" id="fwTip" role="tooltip">This filter only shows relevant values based on other filter selections</span></button>Region</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="2.2" fill="none" stroke="#8A8892" stroke-width="1.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4" stroke="#8A8892" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+          <button type="button" class="fw-dd" aria-expanded="false"><span>All selected</span><i>▾</i></button>
+          <div class="fw-pop"><div class="fw-list"></div><p class="fw-count"></p></div></div>
+      </div>
       <div class="fin6-text"><h3 class="h3">Display relevant values</h3><p class="p">Users can dynamically adjust filters based on data point selections, giving business users the capabilities of the data analysts.</p></div>
     </div>
     <div class="fin6">
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/final-date.webp" alt="Relative date filter card"></figure>
+      <div class="fw" id="fwDt">
+        <p class="fw-try">Try it: edit the date filter</p>
+        <div class="fw-f"><div class="fw-h"><b>Active Users</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="2.2" fill="none" stroke="#8A8892" stroke-width="1.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4" stroke="#8A8892" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+          <p class="fw-se"></p><p class="fw-range"></p>
+          <button type="button" class="fw-btn">Edit date filter</button>
+          <div class="fw-pop fw-dpop" role="dialog" aria-label="Edit date filter"><p class="fw-pl">Start</p><div class="fw-seg" data-k="s"></div><p class="fw-pl">End</p><div class="fw-seg" data-k="e"></div></div>
+        </div>
+      </div>
       <div class="fin6-text"><h3 class="h3">Relative date filters</h3><p class="p">Users can dynamically adjust data presentation based on current time frames, simplifying analysis and enabling more efficient and accurate decision-making.</p></div>
     </div>
+</div>
   </div>
 </section>
 
@@ -1919,6 +1967,32 @@ new MutationObserver(function(){if(zb.hidden&&card.classList.contains('proto')){
 
 
 
+
+/* functional finals */
+(function(){var w=document.getElementById('fwRv');if(!w)return;
+var ST={California:['California Other','Central Coast','Central Valley','Mendocino/Lake','Napa','Napa-Sonoma','North Coast','Sierra Foothills','Sonoma','South Coast'],Oregon:['Oregon Other','Southern Oregon','Willamette Valley'],Washington:['Columbia Valley','Washington Other'],'New York':['Finger Lakes','Long Island','New York Other']};
+var ALL=[].concat(ST.California,ST.Oregon,ST.Washington,ST['New York']).sort(),st='all',sel=new Set(ALL),dd=w.querySelector('.fw-dd'),pop=w.querySelector('.fw-pop'),list=w.querySelector('.fw-list');
+function vals(){return st==='all'?ALL:ST[st]}
+function draw(){var v=vals();list.innerHTML=v.map(function(x,i){return '<label style="animation-delay:'+(i*18)+'ms"><input type="checkbox" value="'+x+'"'+(sel.has(x)?' checked':'')+'>'+x+'</label>'}).join('');var n=v.filter(function(x){return sel.has(x)}).length;w.querySelector('.fw-count').textContent=(st==='all'?'':'Showing '+v.length+' relevant of '+ALL.length+' · ')+n+' selected';dd.querySelector('span').textContent=n===v.length?'All selected':n===0?'None selected':n+' selected'}
+w.querySelectorAll('.fw-chips button').forEach(function(b){b.addEventListener('click',function(){st=b.dataset.st;w.querySelectorAll('.fw-chips button').forEach(function(x){x.setAttribute('aria-checked',x===b)});sel=new Set(ALL);draw();w.classList.remove('hint');if(st!=='all'&&!pop.classList.contains('open')){pop.classList.add('open');dd.setAttribute('aria-expanded','true')}})});
+dd.addEventListener('click',function(){var o=pop.classList.toggle('open');dd.setAttribute('aria-expanded',o)});
+list.addEventListener('change',function(e){var c=e.target;c.checked?sel.add(c.value):sel.delete(c.value);draw()});
+draw();
+new IntersectionObserver(function(es){if(es[0].isIntersecting){w.classList.add('hint');setTimeout(function(){w.classList.remove('hint')},2600)}},{threshold:.6}).observe(w);
+})();
+(function(){var w=document.getElementById('fwDt');if(!w)return;
+var today=new Date(2023,9,6),S={prevmonth:'Previous month',prevweek:'Previous week',past30:'30 days ago',ytd:'Start of this year'},E={thisweek:'This week',today:'Today',lastweek:'End of last week'},s='prevmonth',e='thisweek';
+function sd(k){var d=new Date(today);if(k==='prevmonth')return new Date(2023,8,3);if(k==='prevweek'){d.setDate(d.getDate()-d.getDay()-7);return d}if(k==='past30'){d.setDate(d.getDate()-30);return d}return new Date(2023,0,1)}
+function ed(k){var d=new Date(today);if(k==='lastweek'){d.setDate(d.getDate()-d.getDay()-1);return d}return d}
+function f(d){return String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+'-'+d.getFullYear()}
+function seg(el,M,cur,k){el.innerHTML=Object.keys(M).map(function(x){return '<button type="button" data-v="'+x+'" aria-pressed="'+(x===cur)+'">'+M[x]+'</button>'}).join('');el.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){if(k==='s')s=b.dataset.v;else e=b.dataset.v;draw(true)})})}
+function draw(fl){w.querySelector('.fw-se').innerHTML='Start: '+S[s]+'<br>End: '+E[e];var r=w.querySelector('.fw-range');r.textContent='This will display data from '+f(sd(s))+' 12:00am to '+f(ed(e))+' 11:59pm.';if(fl){r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash');setTimeout(function(){r.classList.remove('flash')},500)}seg(w.querySelector('[data-k="s"]'),S,s,'s');seg(w.querySelector('[data-k="e"]'),E,e,'e')}
+var pop=w.querySelector('.fw-dpop'),btn=w.querySelector('.fw-btn');
+btn.addEventListener('click',function(){var o=pop.classList.toggle('open');btn.textContent=o?'Done':'Edit date filter'});
+draw(false)})();
+/* warm lightbox assets so opening is instant */
+(function(){function warm(){var u=['images/mode/logic-flow-light.webp'];for(var i=1;i<=28;i++)u.push('images/mode/iter/v'+String(i).padStart(2,'0')+'.webp');u.forEach(function(x){var im=new Image();im.decoding='async';im.src=x})}
+if('requestIdleCallback'in window)requestIdleCallback(warm,{timeout:3000});else setTimeout(warm,2000)})();
 
 })();
 </script>
