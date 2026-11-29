@@ -1001,3 +1001,37 @@ html,body,#page-content{background:#FFFFFF}
 .vid-frame{margin:0;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(30,40,80,.14)}
 .vid6{display:block;width:100%}
 @media (max-width:900px){.rt6-grid,.rc6-grid,.fin7,.fin8 figcaption{grid-template-columns:1fr}}
+
+/* ===== round 4 ===== */
+.rt6 .frame6{position:relative}
+.rt-ov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.ov-cone{transform-origin:68% 63%;animation:cone 3.2s ease-in-out infinite}
+@keyframes cone{0%,100%{opacity:.25;transform:rotate(-4deg)}50%{opacity:1;transform:rotate(4deg)}}
+.ov-blur{animation:blurp 3s ease-in-out infinite}
+@keyframes blurp{0%,100%{opacity:.08}50%{opacity:.55}}
+.ov-area{animation:area 3s ease-in-out infinite}
+@keyframes area{0%,15%{opacity:0}45%,75%{opacity:.35}100%{opacity:0}}
+.ov-path{animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-22}}
+@media (prefers-reduced-motion:reduce){.rt-ov *{animation:none!important}}
+/* wider playground + gratitude content */
+.c{max-width:1180px}
+.rt6-grid{gap:28px}
+.fin9{grid-template-columns:.75fr 1.25fr!important;gap:56px!important;margin-top:72px!important}
+.fin9.rev{grid-template-columns:1.25fr .75fr!important}
+.fin9 .p{font-size:17px!important}
+.fin9 .h3{font-size:30px}
+.lap9 img{width:100%;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.lap9{opacity:0;transform:translateY(40px) scale(.96);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.fin9.in .lap9,.fin9:not(.reveal) .lap9{opacity:1;transform:none}
+.lap9:hover img{transform:scale(1.025)}
+.tk7{grid-template-columns:1.1fr .9fr!important}
+.tk7 figure img{max-height:640px;object-fit:cover}
+.learn-sm .h2{font-size:clamp(30px,3.2vw,40px)!important}
+.learn-sm .p{font-size:17px!important}
+.learn-sm .ov6-img{max-width:200px!important}
+@media (max-width:900px){.fin9,.fin9.rev{grid-template-columns:1fr!important}}
+.vid6{aspect-ratio:16/10;object-fit:contain;background:#FFF}
+.vid-frame{background:#FFF;max-width:980px;margin-left:auto;margin-right:auto}
+.fin9{grid-template-columns:.6fr 1.4fr!important}.fin9.rev{grid-template-columns:1.4fr .6fr!important}
+@media (max-width:900px){.fin9,.fin9.rev{grid-template-columns:1fr!important}}
