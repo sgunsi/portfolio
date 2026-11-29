@@ -77,3 +77,19 @@ new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!running)
 function open(){on=true;img.hidden=true;card.insertBefore(f,cap);cap.textContent='A robot heads from Station C to Station D while its delivery status updates.';zb.hidden=false;zb.querySelector('.lb-x').focus({preventScroll:true})}
 h.addEventListener('click',open);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
 new MutationObserver(function(){if(zb.hidden&&on){on=false;home.appendChild(f);img.hidden=false}}).observe(zb,{attributes:true,attributeFilter:['hidden']})})();
+/* scale fixed-size layers to their box */
+(function(){var els=[].slice.call(document.querySelectorAll('[data-fit]'));if(!els.length)return;function fit(){els.forEach(function(e){var w=e.parentNode.clientWidth;if(w)e.style.transform='scale('+(w/+e.getAttribute('data-fit'))+')'})}fit();if(window.ResizeObserver){var ro=new ResizeObserver(fit);els.forEach(function(e){ro.observe(e.parentNode)})}else window.addEventListener('resize',fit)})();
+/* finals: one delivery told across the three crops */
+(function(){var sec=document.getElementById('final');if(!sec)return;var chip=sec.querySelector('.l10-chip'),map=sec.querySelector('.l10-map'),bot=sec.querySelector('.l10-bot'),card=sec.querySelector('.l10-card'),loc=sec.querySelector('.l10-loc');if(!chip||!bot)return;var fig=bot.closest('.live10'),t=[],vis=false,run=false,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function bump(e){e.classList.remove('bump');void e.offsetWidth;e.classList.add('bump')}
+function set(c,txt,l,lc){chip.className='l10-chip'+(c?' '+c:'');chip.textContent=txt;bump(chip);if(loc){loc.textContent=l;loc.className='l10-loc'+(lc?' '+lc:'');bump(loc)}}
+function at(ms,f){t.push(setTimeout(f,ms))}
+function cycle(){run=true;t.forEach(clearTimeout);t=[];fig.classList.remove('go');bot.classList.remove('out');card&&card.classList.remove('on');set('','Waiting 60s','Near Station C - Now');
+if(still){set('en','En route','To Station D - 2 min','en');card&&card.classList.add('on');run=false;return}
+at(1000,function(){chip.textContent='Waiting 59s'});at(2000,function(){chip.textContent='Waiting 58s'});
+at(3000,function(){set('en','En route','To Station D - 2 min','en');card&&card.classList.add('on');fig.classList.add('go')});
+at(12400,function(){set('done','Completed','At Station D - Now')});
+at(16500,function(){bot.classList.add('out');card&&card.classList.remove('on')});
+at(17500,function(){fig.classList.remove('go');void bot.offsetWidth});
+at(18300,function(){if(vis)cycle();else run=false})}
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!run)cycle()},{threshold:.15}).observe(sec)})();

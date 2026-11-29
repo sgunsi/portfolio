@@ -161,7 +161,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 }
 </style>
 <link rel="stylesheet" href="css/case.css">
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Patrick+Hand&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/case-v2.css">
 <meta name="robots" content="noindex">
 </head>
@@ -250,11 +250,11 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <p class="lab ctr">How might we</p>
     <p class="hmw">How might we provide transparency and control to oversee robots like every other production in a warehouse?</p>
     <div class="flow6 rv">
-      <div class="card6"><p class="lab">Challenge</p><h3>Unpredictable by nature</h3><p>Robots don't follow fixed paths, so their intent is hard to read.</p></div>
+      <div class="card6"><span class="ic6" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18c3-8 6 2 9-5s5-8 7-6"/><circle cx="20" cy="7" r="1.6"/><path d="M4 6h3M5.5 4.5v3" /></svg></span><p class="lab">Challenge</p><h3>Unpredictable by nature</h3><p>Robots don't follow fixed paths, so their intent is hard to read.</p></div>
       <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10H24M18 4l6 6-6 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <div class="card6"><p class="lab">Opportunity</p><h3>Design for awareness</h3><p>Surface just enough: state, route and key stats.</p></div>
+      <div class="card6"><span class="ic6" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg></span><p class="lab">Opportunity</p><h3>Design for awareness</h3><p>Surface just enough: state, route and key stats.</p></div>
       <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10H24M18 4l6 6-6 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <div class="card6 hi"><p class="lab">Solution</p><h3>Control without clutter</h3><p>Operators feel in command, not bombarded.</p></div>
+      <div class="card6 hi"><span class="ic6" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></span><p class="lab">Solution</p><h3>Control without clutter</h3><p>Operators feel in command, not bombarded.</p></div>
     </div>
   </div>
 </section>
@@ -265,7 +265,154 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <h2 class="h2">Robot states &amp; navigation</h2>
     <p class="p">A goal of the platform was to make it clear what the robots in the fleet are doing and whether they need assistance. To help with that, I designed how robot states show up on the map.</p>
     <div class="stack7 rv">
-      <figure><h3>Early brainstorm</h3><div class="frame6 zoomable" data-cap="Brainstorming how to show color, connection state, charge and other key robot info."><img src="images/pgux/brainstorm-sketches-for-robot-states.webp" alt="Brainstorm sketches for robot states"></div><figcaption class="cap6">Every robot state, and how color, connection and charge could show it.</figcaption></figure>
+      <div class="wf7 rv" aria-label="Robot state wireframes">
+      <div class="wf-top"><h3>Robot states on the map</h3><p>How a robot looks at each step of a work request</p><span>Light ring = transition (yellow) · Dark ring = on the way (red)</span></div>
+      <div class="wf-grid"><div class="wf-card"><div class="wf-h"><span>1</span><h4>Assigning work</h4></div><svg viewBox="0 0 360 170" role="img" aria-label="Idle robot with no state change"><rect x="30" y="30" width="70" height="44" fill="#D4D4D4"/><rect x="260" y="100" width="70" height="44" fill="#D4D4D4"/><g transform="translate(180,85) rotate(0)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g></svg><p>No state change. The robot keeps its idle look until it starts moving.</p></div><div class="wf-card"><div class="wf-h"><span>2</span><h4>En route to location</h4></div><svg viewBox="0 0 360 170" role="img" aria-label="Robot with light ring for transition and dark ring for on the way"><line class="wf-flow" x1="125" y1="85" x2="235" y2="85" stroke="#555" stroke-width="3" stroke-dasharray="6 6"/><circle class="wf-swap a" cx="90" cy="85" r="32" fill="none" stroke="#9A9A9A" stroke-width="5"/><g transform="translate(90,85) rotate(90)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><circle class="wf-swap b" cx="270" cy="85" r="32" fill="none" stroke="#333" stroke-width="5"/><g transform="translate(270,85) rotate(90)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><text x="90" y="150" text-anchor="middle" font-size="17" fill="#444">transition</text><text x="270" y="150" text-anchor="middle" font-size="17" fill="#444">on the way</text></svg><p>Yellow ring while it transitions, red ring once it is on the way.</p></div><div class="wf-card"><div class="wf-h"><span>3</span><h4>Selecting a work request</h4></div><svg viewBox="0 0 360 170" role="img" aria-label="Selected robot showing its route ahead and ETA"><rect x="270" y="24" width="60" height="40" fill="none" stroke="#333" stroke-width="3"/><rect x="110" y="118" width="30" height="36" fill="#D4D4D4"/><rect x="290" y="110" width="30" height="44" fill="#D4D4D4"/><polyline class="wf-draw" pathLength="1" points="50,75 50,40 160,40 160,90 240,90 240,44 270,44" fill="none" stroke="#333" stroke-width="3" stroke-linejoin="round"/><g transform="translate(50,95) rotate(0)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><g class="wf-eta"><rect x="160" y="112" width="96" height="30" rx="15" fill="#333"/><text x="208" y="132" text-anchor="middle" font-size="17" fill="#F2F2F2">ETA 2 min</text></g></svg><p>Click shows the route ahead with ETA. Double click opens a modal.</p></div><div class="wf-card"><div class="wf-h"><span>4</span><h4>Activity at location</h4></div><svg viewBox="0 0 360 170" role="img" aria-label="Robot docked at a station with an activity symbol"><rect x="210" y="40" width="110" height="90" fill="#D4D4D4"/><text x="265" y="90" text-anchor="middle" font-size="17" fill="#444">Station C</text><circle cx="160" cy="85" r="32" fill="none" stroke="#9A9A9A" stroke-width="5"/><g transform="translate(160,85) rotate(90)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><circle cx="186" cy="56" r="14" fill="#FAFAFA" stroke="#333" stroke-width="2"/><circle cx="186" cy="56" r="7" fill="none" stroke="#333" stroke-width="1.8"/><path class="wf-tick" d="M186 52 V56 H189" fill="none" stroke="#333" stroke-width="1.8" stroke-linecap="round"/></svg><p>A symbol shows the activity. Ring can switch to yellow (transition).</p></div><div class="wf-card"><div class="wf-h"><span>5</span><h4>Payload moving</h4></div><svg viewBox="0 0 360 170" role="img" aria-label="Moving robot with a payload icon"><g class="wf-speed"><line x1="90" y1="75" x2="130" y2="75" stroke="#9A9A9A" stroke-width="3" stroke-linecap="round"/><line x1="80" y1="85" x2="130" y2="85" stroke="#9A9A9A" stroke-width="3" stroke-linecap="round"/><line x1="90" y1="95" x2="130" y2="95" stroke="#9A9A9A" stroke-width="3" stroke-linecap="round"/></g><g class="wf-nudge"><circle cx="180" cy="85" r="32" fill="none" stroke="#9A9A9A" stroke-width="5"/><g transform="translate(180,85) rotate(90)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><circle cx="206" cy="58" r="15" fill="#333"/><path d="M199 54 L206 50 L213 54 L213 63 L206 67 L199 63 Z M199 54 L206 58 L213 54 M206 58 V67" fill="none" stroke="#F2F2F2" stroke-width="1.6" stroke-linejoin="round"/></g></svg><p>Yellow ring with a payload icon while it carries something.</p></div><div class="wf-card"><div class="wf-h"><span>6</span><h4>Obstacle on path</h4></div><svg viewBox="0 0 360 170" role="img" aria-label="Robot with concentric rings stopped before an obstacle"><circle class="wf-ring r3" cx="140" cy="85" r="54" fill="none" stroke="#9A9A9A" stroke-width="3"/><circle class="wf-ring r2" cx="140" cy="85" r="40" fill="none" stroke="#555" stroke-width="3"/><circle class="wf-ring r1" cx="140" cy="85" r="26" fill="none" stroke="#333" stroke-width="3"/><g transform="translate(140,85) rotate(90)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><rect x="250" y="55" width="40" height="60" fill="#9A9A9A"/><text x="270" y="145" text-anchor="middle" font-size="17" fill="#444">obstacle</text></svg><p>Orange/red rings pulse around the robot when its path is blocked.</p></div></div>
+      <div class="wf-card wf-seq"><h4>Obstacle sequence</h4><svg viewBox="0 0 1300 210" role="img" aria-label="Robot moves, detects an obstacle, reroutes around it, then resumes"><g class="wf-step s1"><g transform="translate(130,100) rotate(90)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><text x="130" y="190" text-anchor="middle" font-size="20" fill="#444">moving</text></g><path d="M230 100 H315 M303 90 L315 100 L303 110" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="wf-step s2"><circle cx="450" cy="100" r="54" fill="none" stroke="#9A9A9A" stroke-width="3"/><circle cx="450" cy="100" r="40" fill="none" stroke="#555" stroke-width="3"/><circle cx="450" cy="100" r="26" fill="none" stroke="#333" stroke-width="3"/><g transform="translate(450,100) rotate(90)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><rect x="545" y="70" width="26" height="60" fill="#9A9A9A"/><text x="470" y="190" text-anchor="middle" font-size="20" fill="#444">obstacle detected</text></g><path d="M605 100 H690 M678 90 L690 100 L678 110" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="wf-step s3"><circle cx="790" cy="100" r="40" fill="none" stroke="#555" stroke-width="3"/><circle cx="790" cy="100" r="26" fill="none" stroke="#333" stroke-width="3"/><g transform="translate(790,100) rotate(60)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><rect x="860" y="70" width="26" height="60" fill="#9A9A9A"/><path d="M800 58 Q 873 0 945 95" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="7 7"/><text x="830" y="190" text-anchor="middle" font-size="20" fill="#444">rerouting</text></g><path d="M990 100 H1075 M1063 90 L1075 100 L1063 110" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="wf-step s4"><g transform="translate(1160,100) rotate(110)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"/><circle cy="-10" r="3.5" fill="#BDBDBD"/></g><text x="1160" y="190" text-anchor="middle" font-size="20" fill="#444">resumes</text></g></svg></div>
+      <div class="wf-boards">
+        <figure><h4>Single click: route + ETA</h4><div class="wfb"><div class="wfb-in" data-fit="1200"><div style="width: 1200px; height: 760px; box-sizing: border-box; border: 3px solid #3A3A3A; display: flex; font-family: 'Patrick Hand', system-ui, sans-serif; color: #333; background: #EDEDED">
+<div style="width: 270px; flex-shrink: 0; border-right: 3px solid #3A3A3A; background: #E2E2E2; display: flex; flex-direction: column">
+<div style="padding: 16px; display: flex; justify-content: space-between; align-items: flex-start">
+<div style="display: flex; flex-direction: column"><span style="font-size: 16px; color: #555">[SITE NAME]</span><span style="font-size: 26px">Street</span></div>
+<span style="background: #555; color: #F2F2F2; border: 0; border-radius: 6px; padding: 6px 14px; font-size: 18px">Create</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid #3A3A3A; border-bottom: 2px solid #3A3A3A; font-size: 15px; text-align: center">
+<span style="padding: 6px 0; background: #FAFAFA">All</span><span style="padding: 6px 0; background: #BDBDBD; border-left: 1.5px solid #3A3A3A">Active</span><span style="padding: 6px 0; background: #FAFAFA; border-left: 1.5px solid #3A3A3A">Scheduled</span><span style="padding: 6px 0; background: #FAFAFA; border-left: 1.5px solid #3A3A3A">Completed</span>
+</div>
+<div style="padding: 14px 16px; border-bottom: 2px solid #3A3A3A; display: flex; flex-direction: column; gap: 6px; background: #CFCFCF">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="display: flex; align-items: center; gap: 8px; font-size: 20px"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5 L9 1.5 L16 5 L16 13 L9 16.5 L2 13 Z M2 5 L9 8.5 L16 5 M9 8.5 V16.5" fill="none" stroke="#333" stroke-width="1.6" stroke-linejoin="round"></path></svg>Delivery</span><span style="font-size: 15px">TUG</span></div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 14px; color: #444"><span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station C → <span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station D</div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="background: #6B6B6B; color: #F2F2F2; font-size: 14px; padding: 1px 8px; border-radius: 3px">Waiting 60s</span><span style="background: none; border: 0; font-size: 22px; line-height: 1; padding: 0 6px">⋮</span></div>
+</div>
+<div style="padding: 14px 16px; border-bottom: 2px solid #3A3A3A; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="display: flex; align-items: center; gap: 8px; font-size: 20px"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5 L9 1.5 L16 5 L16 13 L9 16.5 L2 13 Z M2 5 L9 8.5 L16 5 M9 8.5 V16.5" fill="none" stroke="#333" stroke-width="1.6" stroke-linejoin="round"></path></svg>Delivery</span><span style="font-size: 15px">TUG</span></div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 14px; color: #444"><span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station C → <span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station D</div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="background: #6B6B6B; color: #F2F2F2; font-size: 14px; padding: 1px 8px; border-radius: 3px">Waiting 60s</span><span style="background: none; border: 0; font-size: 22px; line-height: 1; padding: 0 6px">⋮</span></div>
+</div>
+<div style="padding: 14px 16px; border-bottom: 2px solid #3A3A3A; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="display: flex; align-items: center; gap: 8px; font-size: 20px"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5 L9 1.5 L16 5 L16 13 L9 16.5 L2 13 Z M2 5 L9 8.5 L16 5 M9 8.5 V16.5" fill="none" stroke="#333" stroke-width="1.6" stroke-linejoin="round"></path></svg>Delivery</span><span style="font-size: 15px">TUG</span></div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 14px; color: #444"><span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station C → <span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station D</div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="background: #6B6B6B; color: #F2F2F2; font-size: 14px; padding: 1px 8px; border-radius: 3px">Waiting 60s</span><span style="background: none; border: 0; font-size: 22px; line-height: 1; padding: 0 6px">⋮</span></div>
+</div>
+</div>
+
+<div style="flex: 1; display: flex; flex-direction: column; min-width: 0">
+<div style="flex: 1; position: relative; min-height: 0">
+<div style="position: absolute; top: 16px; left: 16px; display: flex; align-items: center; gap: 10px; border: 3px solid #3A3A3A; border-radius: 6px; background: #FAFAFA; padding: 2px 10px; font-size: 20px">
+<span style="background: none; border: 0; padding: 0; display: flex"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6 V2 H6 M12 2 H16 V6 M16 12 V16 H12 M6 16 H2 V12" fill="none" stroke="#333" stroke-width="2"></path></svg></span>
+<span style="background: none; border: 0; font-size: 22px; padding: 0">−</span><span>100%</span><span style="background: none; border: 0; font-size: 22px; padding: 0">+</span>
+</div>
+<svg viewBox="0 0 900 580" preserveAspectRatio="xMidYMid meet" style="width: 100%; height: 100%; display: block" role="img" aria-label="Floor map with a selected robot showing its route to Station D and ETA">
+<path d="M300 40 H860 V270 H700 V390 H520 V430 H560 V530 H40 V330 H220 V200 H300 Z" fill="#F4F4F4" stroke="#555" stroke-width="5" stroke-linejoin="round"></path>
+<rect x="620" y="70" width="40" height="40" fill="#D4D4D4"></rect><rect x="700" y="70" width="80" height="40" fill="#D4D4D4"></rect><rect x="805" y="70" width="40" height="40" fill="#D4D4D4"></rect>
+<rect x="620" y="140" width="40" height="110" fill="#D4D4D4"></rect><rect x="700" y="140" width="40" height="110" fill="#D4D4D4"></rect><rect x="790" y="140" width="40" height="110" fill="#D4D4D4"></rect>
+<rect x="370" y="280" width="30" height="30" fill="#D4D4D4"></rect>
+<circle cx="90" cy="420" r="13" fill="#D4D4D4"></circle><circle cx="122" cy="420" r="13" fill="#D4D4D4"></circle><rect x="60" y="445" width="120" height="70" fill="#D4D4D4"></rect>
+<polyline points="640,330 640,360 480,360 480,465" fill="none" stroke="#333" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" class="wf-flow"></polyline>
+<circle cx="480" cy="478" r="11" fill="#333"></circle>
+<text x="480" y="512" text-anchor="middle" font-size="18" fill="#333" font-family="Patrick Hand, sans-serif">Station D</text>
+<g transform="translate(360,90) rotate(-40)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"></rect><circle cy="-10" r="3.5" fill="#BDBDBD"></circle></g>
+<g transform="translate(420,440) rotate(30)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"></rect><circle cy="-10" r="3.5" fill="#BDBDBD"></circle></g>
+<g class="wf-sel"><circle r="30" fill="none" stroke="#333" stroke-width="5"></circle><g transform="rotate(90)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"></rect><circle cy="-10" r="3.5" fill="#BDBDBD"></circle></g><animateMotion dur="12s" repeatCount="indefinite" rotate="auto" keyPoints="0;0;1;1" keyTimes="0;.2;.85;1" calcMode="linear" path="M640 300 L640 360 L480 360 L480 440"></animateMotion></g>
+<rect x="520" y="225" width="150" height="34" rx="17" fill="#333"></rect>
+<text x="595" y="248" text-anchor="middle" font-size="18" fill="#F2F2F2" font-family="Patrick Hand, sans-serif">ETA 2 min · Station D</text>
+</svg>
+</div>
+<div style="border-top: 3px solid #3A3A3A; background: #FAFAFA; display: flex; align-items: center; gap: 28px; padding: 8px 16px; font-size: 18px">
+<span style="border-left: 3px solid #3A3A3A; padding-left: 8px">Robots offline <span style="background: #E2E2E2; padding: 0 8px; margin-left: 4px">2</span></span>
+<span style="border-left: 3px solid #3A3A3A; padding-left: 8px">Robots charging <span style="background: #E2E2E2; padding: 0 8px; margin-left: 4px">2</span></span>
+<span style="border-left: 3px solid #3A3A3A; padding-left: 8px">Robots idle <span style="background: #E2E2E2; padding: 0 8px; margin-left: 4px">2</span></span>
+<span aria-label="Expand robot list" style="margin-left: auto; background: none; border: 0; padding: 0; display: flex"><svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 12 L10 3 L18 12" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+</div>
+</div>
+</div></div></div></figure>
+        <figure><h4>Double click: request modal</h4><div class="wfb"><div class="wfb-in" data-fit="1200"><div style="width: 1200px; height: 760px; box-sizing: border-box; border: 3px solid #3A3A3A; position: relative; display: flex; font-family: 'Patrick Hand', system-ui, sans-serif; color: #333; background: #EDEDED">
+<div style="width: 270px; flex-shrink: 0; border-right: 3px solid #3A3A3A; background: #E2E2E2; display: flex; flex-direction: column">
+<div style="padding: 16px; display: flex; justify-content: space-between; align-items: flex-start">
+<div style="display: flex; flex-direction: column"><span style="font-size: 16px; color: #555">[SITE NAME]</span><span style="font-size: 26px">Street</span></div>
+<span style="background: #555; color: #F2F2F2; border: 0; border-radius: 6px; padding: 6px 14px; font-size: 18px">Create</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid #3A3A3A; border-bottom: 2px solid #3A3A3A; font-size: 15px; text-align: center">
+<span style="padding: 6px 0; background: #FAFAFA">All</span><span style="padding: 6px 0; background: #BDBDBD; border-left: 1.5px solid #3A3A3A">Active</span><span style="padding: 6px 0; background: #FAFAFA; border-left: 1.5px solid #3A3A3A">Scheduled</span><span style="padding: 6px 0; background: #FAFAFA; border-left: 1.5px solid #3A3A3A">Completed</span>
+</div>
+<div style="padding: 14px 16px; border-bottom: 2px solid #3A3A3A; display: flex; flex-direction: column; gap: 6px; background: #CFCFCF">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="display: flex; align-items: center; gap: 8px; font-size: 20px"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5 L9 1.5 L16 5 L16 13 L9 16.5 L2 13 Z M2 5 L9 8.5 L16 5 M9 8.5 V16.5" fill="none" stroke="#333" stroke-width="1.6" stroke-linejoin="round"></path></svg>Delivery</span><span style="font-size: 15px">TUG</span></div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 14px; color: #444"><span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station C → <span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station D</div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="background: #6B6B6B; color: #F2F2F2; font-size: 14px; padding: 1px 8px; border-radius: 3px">Waiting 60s</span><span style="background: none; border: 0; font-size: 22px; line-height: 1; padding: 0 6px">⋮</span></div>
+</div>
+<div style="padding: 14px 16px; border-bottom: 2px solid #3A3A3A; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="display: flex; align-items: center; gap: 8px; font-size: 20px"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5 L9 1.5 L16 5 L16 13 L9 16.5 L2 13 Z M2 5 L9 8.5 L16 5 M9 8.5 V16.5" fill="none" stroke="#333" stroke-width="1.6" stroke-linejoin="round"></path></svg>Delivery</span><span style="font-size: 15px">TUG</span></div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 14px; color: #444"><span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station C → <span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station D</div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="background: #6B6B6B; color: #F2F2F2; font-size: 14px; padding: 1px 8px; border-radius: 3px">Waiting 60s</span><span style="background: none; border: 0; font-size: 22px; line-height: 1; padding: 0 6px">⋮</span></div>
+</div>
+<div style="padding: 14px 16px; border-bottom: 2px solid #3A3A3A; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="display: flex; align-items: center; gap: 8px; font-size: 20px"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5 L9 1.5 L16 5 L16 13 L9 16.5 L2 13 Z M2 5 L9 8.5 L16 5 M9 8.5 V16.5" fill="none" stroke="#333" stroke-width="1.6" stroke-linejoin="round"></path></svg>Delivery</span><span style="font-size: 15px">TUG</span></div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 14px; color: #444"><span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station C → <span style="width: 8px; height: 8px; border-radius: 50%; background: #333"></span>Station D</div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="background: #6B6B6B; color: #F2F2F2; font-size: 14px; padding: 1px 8px; border-radius: 3px">Waiting 60s</span><span style="background: none; border: 0; font-size: 22px; line-height: 1; padding: 0 6px">⋮</span></div>
+</div>
+</div>
+
+<div style="flex: 1; display: flex; flex-direction: column; min-width: 0">
+<div style="flex: 1; position: relative; min-height: 0">
+<div style="position: absolute; top: 16px; left: 16px; display: flex; align-items: center; gap: 10px; border: 3px solid #3A3A3A; border-radius: 6px; background: #FAFAFA; padding: 2px 10px; font-size: 20px">
+<span style="background: none; border: 0; padding: 0; display: flex"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6 V2 H6 M12 2 H16 V6 M16 12 V16 H12 M6 16 H2 V12" fill="none" stroke="#333" stroke-width="2"></path></svg></span>
+<span style="background: none; border: 0; font-size: 22px; padding: 0">−</span><span>100%</span><span style="background: none; border: 0; font-size: 22px; padding: 0">+</span>
+</div>
+<svg viewBox="0 0 900 580" preserveAspectRatio="xMidYMid meet" style="width: 100%; height: 100%; display: block" role="img" aria-label="Floor map with a selected robot showing its route to Station D and ETA">
+<path d="M300 40 H860 V270 H700 V390 H520 V430 H560 V530 H40 V330 H220 V200 H300 Z" fill="#F4F4F4" stroke="#555" stroke-width="5" stroke-linejoin="round"></path>
+<rect x="620" y="70" width="40" height="40" fill="#D4D4D4"></rect><rect x="700" y="70" width="80" height="40" fill="#D4D4D4"></rect><rect x="805" y="70" width="40" height="40" fill="#D4D4D4"></rect>
+<rect x="620" y="140" width="40" height="110" fill="#D4D4D4"></rect><rect x="700" y="140" width="40" height="110" fill="#D4D4D4"></rect><rect x="790" y="140" width="40" height="110" fill="#D4D4D4"></rect>
+<rect x="370" y="280" width="30" height="30" fill="#D4D4D4"></rect>
+<circle cx="90" cy="420" r="13" fill="#D4D4D4"></circle><circle cx="122" cy="420" r="13" fill="#D4D4D4"></circle><rect x="60" y="445" width="120" height="70" fill="#D4D4D4"></rect>
+<polyline points="640,330 640,360 480,360 480,465" fill="none" stroke="#333" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" class="wf-flow"></polyline>
+<circle cx="480" cy="478" r="11" fill="#333"></circle>
+<text x="480" y="512" text-anchor="middle" font-size="18" fill="#333" font-family="Patrick Hand, sans-serif">Station D</text>
+<g transform="translate(360,90) rotate(-40)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"></rect><circle cy="-10" r="3.5" fill="#BDBDBD"></circle></g>
+<g transform="translate(420,440) rotate(30)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"></rect><circle cy="-10" r="3.5" fill="#BDBDBD"></circle></g>
+<circle cx="640" cy="300" r="30" fill="none" stroke="#333" stroke-width="5"></circle>
+<g transform="translate(640,300) rotate(180)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"></rect><circle cy="-10" r="3.5" fill="#BDBDBD"></circle></g>
+<rect x="520" y="225" width="150" height="34" rx="17" fill="#333"></rect>
+<text x="595" y="248" text-anchor="middle" font-size="18" fill="#F2F2F2" font-family="Patrick Hand, sans-serif">ETA 2 min · Station D</text>
+</svg>
+</div>
+<div style="border-top: 3px solid #3A3A3A; background: #FAFAFA; display: flex; align-items: center; gap: 28px; padding: 8px 16px; font-size: 18px">
+<span style="border-left: 3px solid #3A3A3A; padding-left: 8px">Robots offline <span style="background: #E2E2E2; padding: 0 8px; margin-left: 4px">2</span></span>
+<span style="border-left: 3px solid #3A3A3A; padding-left: 8px">Robots charging <span style="background: #E2E2E2; padding: 0 8px; margin-left: 4px">2</span></span>
+<span style="border-left: 3px solid #3A3A3A; padding-left: 8px">Robots idle <span style="background: #E2E2E2; padding: 0 8px; margin-left: 4px">2</span></span>
+<span aria-label="Expand robot list" style="margin-left: auto; background: none; border: 0; padding: 0; display: flex"><svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 12 L10 3 L18 12" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+</div>
+</div>
+<div class="wf-dim" style="position: absolute; inset: 0; background: rgba(40,40,40,0.45); display: flex; align-items: center; justify-content: center">
+<div class="wf-modal" style="width: 760px; background: #FAFAFA; border: 3px solid #3A3A3A; border-radius: 8px; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; border-bottom: 2px solid #3A3A3A">
+<span style="display: flex; align-items: center; gap: 10px; font-size: 28px"><svg width="22" height="22" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5 L9 1.5 L16 5 L16 13 L9 16.5 L2 13 Z M2 5 L9 8.5 L16 5 M9 8.5 V16.5" fill="none" stroke="#333" stroke-width="1.6" stroke-linejoin="round"></path></svg>Delivery · TUG</span>
+<span aria-label="Close" style="background: #E2E2E2; border: 2px solid #3A3A3A; border-radius: 4px; width: 44px; height: 32px; font-size: 20px">✕</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 19px">
+<div style="display: flex; flex-direction: column; border-bottom: 2px solid #BDBDBD; padding-bottom: 8px"><span style="font-size: 15px; color: #555">Requested by</span><span>[REQUESTER NAME]</span></div>
+<div style="display: flex; flex-direction: column; border-bottom: 2px solid #BDBDBD; padding-bottom: 8px"><span style="font-size: 15px; color: #555">From</span><span>Station C</span></div>
+<div style="display: flex; flex-direction: column; border-bottom: 2px solid #BDBDBD; padding-bottom: 8px"><span style="font-size: 15px; color: #555">Going to</span><span>Station D</span></div>
+<div style="display: flex; flex-direction: column; border-bottom: 2px solid #BDBDBD; padding-bottom: 8px"><span style="font-size: 15px; color: #555">ETA</span><span>2 min</span></div>
+</div>
+<svg viewBox="0 0 320 260" style="width: 100%; height: auto; background: #EDEDED; border: 2px solid #3A3A3A; border-radius: 4px" role="img" aria-label="Route preview from current position to Station D">
+<rect x="40" y="40" width="40" height="60" fill="#D4D4D4"></rect><rect x="220" y="150" width="60" height="40" fill="#D4D4D4"></rect>
+<polyline points="160,70 160,130 100,130 100,200" fill="none" stroke="#333" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" class="wf-flow"></polyline>
+<circle cx="100" cy="212" r="10" fill="#333"></circle>
+<circle cx="160" cy="48" r="28" fill="none" stroke="#333" stroke-width="5"></circle>
+<g transform="translate(160,48) rotate(180)"><rect x="-12" y="-18" width="24" height="36" rx="10" fill="#333"></rect><circle cy="-10" r="3.5" fill="#BDBDBD"></circle></g>
+<text x="128" y="246" font-size="17" fill="#333" font-family="Patrick Hand, sans-serif">Station D</text>
+</svg>
+</div>
+<div style="display: flex; justify-content: flex-end; gap: 12px; padding: 0 24px 24px">
+<span style="background: #FAFAFA; border: 2px solid #3A3A3A; border-radius: 6px; padding: 8px 20px; font-size: 19px">Cancel request</span>
+<span style="background: #555; color: #F2F2F2; border: 2px solid #3A3A3A; border-radius: 6px; padding: 8px 20px; font-size: 19px">Edit request</span>
+</div>
+</div>
+</div>
+</div></div></div></figure>
+      </div>
+    </div>
       <figure><h3>v1 to v2: state map</h3><div class="frame6 zoomable" data-cap="v1 used heavy color. v2 moved to quieter shape changes so state is noticeable without stealing focus."><img src="images/pgux/robot-state-map-before-and-after.webp" alt="Robot state map before and after"></div><figcaption class="cap6">v1 leaned on color. v2 uses quieter shape changes that still read on a busy map.</figcaption></figure>
     </div>
     <div class="ins7 rv"><p class="lab">The insight</p><div class="ins7-row"><p>There's a <mark>sweet spot</mark>: noticeable enough to catch a state change, quiet enough not to steal focus from the fleet.</p><p>Moving from color emphasis to <mark>shape signals</mark> solved legibility without adding noise.</p></div></div>
@@ -278,7 +425,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <h2 class="h2">Showing a route that isn't fixed</h2>
     <p class="p wide7">Operators wanted to see where a robot was headed, but our robots don't follow a fixed path from A to B. I explored four ways to show intent without promising an exact route.</p>
     <p class="cta7"><span class="cta7-dot"></span><span class="cta7-t">Hover a concept to see it in action</span></p>
-    <div class="rt6-grid hoverplay rv"><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 1: The Flashlight."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="1" x2=".6" y2="0"><stop offset="0" stop-color="#5578E6" stop-opacity=".55"/><stop offset="1" stop-color="#5578E6" stop-opacity="0"/></linearGradient></defs><polygon class="ov-cone" points="525,330 650,0 770,0 770,70" fill="url(#cg)"/></svg><img src="images/pgux/route-1.webp" alt="Route concept 1: The Flashlight"></div><figcaption><b>1 · The Flashlight</b><span>A cone projects the general direction the robot is heading.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 2: The Blur View."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="bf"><feGaussianBlur stdDeviation="18"/></filter></defs><path class="ov-blur" d="M560 30H770V280H560Z" fill="#5578E6" filter="url(#bf)"/></svg><img src="images/pgux/route-2.webp" alt="Route concept 2: The Blur View"></div><figcaption><b>2 · The Blur View</b><span>A blurred zone marks where the robot is likely to travel.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 3: Blue Out the Area."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><rect class="ov-area2" x="562" y="2" width="206" height="280" fill="none" stroke="#2E4FD8" stroke-width="5" stroke-dasharray="14 10"/></svg><img src="images/pgux/route-3.webp" alt="Route concept 3: Blue Out the Area"></div><figcaption><b>3 · Blue Out the Area</b><span>Shades the destination region instead of drawing a line.</span></figcaption></figure><figure class="rt6 chosen"><span class="ic-tag">Chosen</span><div class="frame6 zoomable" data-cap="Concept 4: Dashed line + waypoints."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><path id="wp" d="M303 375 L408 343 L527 331 Q 560 322 581 283 L677 252 Q 718 240 720 235 L728 142 L723 26" fill="none" stroke="none"/><circle r="16" fill="#5578E6" opacity=".25"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#wp"/></animateMotion></circle><circle r="8" fill="#2E4FD8" stroke="#FFF" stroke-width="3"><animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#wp"/></animateMotion></circle></svg><img src="images/pgux/route-4.webp" alt="Route concept 4: Dashed line + waypoints"></div><figcaption><b>4 · Dashed line + waypoints</b><span>Chosen. Feasible for engineering, and paired with a Preview Path modal to review, add obstacles or adjust waypoints.</span></figcaption></figure></div>
+    <div class="rt6-grid hoverplay rv"><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 1: The Flashlight."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="1" x2=".6" y2="0"><stop offset="0" stop-color="#5578E6" stop-opacity=".55"/><stop offset="1" stop-color="#5578E6" stop-opacity="0"/></linearGradient></defs><polygon class="ov-cone" points="525,330 650,0 770,0 770,70" fill="url(#cg)"/></svg><img src="images/pgux/route-1.webp" alt="Route concept 1: The Flashlight"></div><figcaption><b>1 · The Flashlight</b><span>A cone projects the general direction the robot is heading.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 2: The Blur View."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="bf"><feGaussianBlur stdDeviation="18"/></filter></defs><path class="ov-blur" d="M560 30H770V280H560Z" fill="#5578E6" filter="url(#bf)"/></svg><img src="images/pgux/route-2.webp" alt="Route concept 2: The Blur View"></div><figcaption><b>2 · The Blur View</b><span>A blurred zone marks where the robot is likely to travel.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 3: Blue Out the Area."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><rect class="ov-area2" x="562" y="2" width="206" height="280" fill="none" stroke="#2E4FD8" stroke-width="5" stroke-dasharray="14 10"/></svg><img src="images/pgux/route-3.webp" alt="Route concept 3: Blue Out the Area"></div><figcaption><b>3 · Blue Out the Area</b><span>Shades the destination region instead of drawing a line.</span></figcaption></figure><figure class="rt6 chosen"><span class="ic-tag">Chosen</span><div class="frame6 zoomable" data-cap="Concept 4: Dashed line + waypoints."><svg class="rt-ov" viewBox="0 0 770 520" preserveAspectRatio="none" aria-hidden="true"><circle class="ov-dst" cx="723" cy="26" r="16" fill="none" stroke="#2E4FD8" stroke-width="3"/></svg><div class="r4w" aria-hidden="true"><div class="r4-in" data-fit="770"><div class="r4-bot"><i></i><div><span></span></div></div></div></div><img src="images/pgux/route-4-clean.webp" alt="Route concept 4: Dashed line + waypoints"></div><figcaption><b>4 · Dashed line + waypoints</b><span>Chosen. Feasible for engineering, and paired with a Preview Path modal to review, add obstacles or adjust waypoints.</span></figcaption></figure></div>
   </div>
 </section>
 
@@ -303,17 +450,18 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
   <div class="c">
     <p class="lab">Final solutions</p>
     <h2 class="h2">Seamlessly interact, oversee and manage robot fleets</h2>
+    <p class="sub10">Follow one delivery from Station C to Station D across all three views.</p>
     <div class="split6 fin10 rv">
       <div><h3 class="h3">Delivery side panel</h3><p class="p">Every delivery and its status in one list: waiting, en route, completed or pending.</p></div>
-      <figure class="crop10 tall zoomable" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Delivery side panel, in context."><img src="images/pgux/crop-side.webp" alt="Delivery side panel listing deliveries and their statuses"></figure>
+      <figure class="crop10 tall zoomable live10" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Delivery side panel, in context."><img src="images/pgux/crop-side.webp" alt="Delivery side panel listing deliveries and their statuses"><span class="l10-chip" aria-hidden="true">Waiting 60s</span></figure>
     </div>
     <div class="split6 rev fin10 rv">
       <div><h3 class="h3">Selected robot view</h3><p class="p">Select a robot to see its task, any issues, and the projected path to its destination.</p></div>
-      <figure class="crop10 zoomable" data-zoom="images/pgux/selected-robot-view-ui.webp" data-cap="Selected robot view, in context."><img src="images/pgux/crop-map.webp" alt="Map with a selected robot and its projected path"></figure>
+      <figure class="crop10 zoomable live10" data-zoom="images/pgux/selected-robot-view-ui.webp" data-cap="Selected robot view, in context."><img src="images/pgux/crop-map-clean.webp" alt="Map with a selected robot and its projected path"><div class="l10-map" aria-hidden="true"><div class="l10-in" data-fit="648"><div class="l10-bot"><i></i><div><span></span></div></div></div></div></figure>
     </div>
     <div class="fin10 fin10-stack rv">
       <div><h3 class="h3">Robot bar</h3><p class="p">The bottom bar shows every robot's charge, uptime and location, so you can spot who needs help.</p></div>
-      <figure class="crop10 zoomable" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Robot bar, in context."><img src="images/pgux/crop-bar.webp" alt="Robot bar with each robot's charge, uptime and location"></figure>
+      <figure class="crop10 zoomable live10" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Robot bar, in context."><img src="images/pgux/crop-bar.webp" alt="Robot bar with each robot's charge, uptime and location"><span class="l10-card" aria-hidden="true"></span><span class="l10-loc" aria-hidden="true">Near Station C - Now</span></figure>
     </div>
   </div>
 </section>
