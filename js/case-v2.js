@@ -49,3 +49,15 @@ t.addEventListener('mouseenter',function(){clearTimeout(timer);t.classList.remov
 t.addEventListener('mouseleave',function(){if(!stop&&vis)go(cur)});
 new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!stop)go(cur);else{clearTimeout(timer);t.classList.remove('auto')}},{threshold:.35}).observe(t);
 go(0)})})();
+
+/* fleet demo: scale to fit, loop the route */
+(function(){var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.fleet6').forEach(function(f){var inner=f.querySelector('.fleet6-in'),chip=f.querySelector('.fl-chip'),t=[],vis=false,running=false;
+function fit(){inner.style.transform='scale('+(f.clientWidth/1284)+')'}fit();addEventListener('resize',fit);new ResizeObserver(fit).observe(f);
+function set(c,txt){chip.className='fl-chip '+c;chip.textContent=txt}
+function cycle(){running=true;t.forEach(clearTimeout);f.classList.remove('go');set('','Waiting 60s');
+ t=[setTimeout(function(){set('en','En route');f.classList.add('go')},1400),
+    setTimeout(function(){set('done','Completed')},5600),
+    setTimeout(function(){if(vis)cycle();else running=false},8200)]}
+if(reduce){f.classList.add('go');set('done','Completed');return}
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!running)cycle()},{threshold:.3}).observe(f)})})();

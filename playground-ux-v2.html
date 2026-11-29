@@ -201,7 +201,14 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
           <div><dt>Team</dt><dd>Software Team · UX Team</dd></div>
         </dl>
       </div>
-      <figure class="hero-shot bare zoomable" data-cap="Robot bar: fleet status and tasks sorted by progress, in one collapsible panel."><img src="images/pgux/robot-bar-ui.webp" alt="Final fleet UI with map and robot detail bar on a laptop"></figure>
+      <div class="hero-fleet"><div class="mon"><div class="mon-screen"><div class="fleet6" aria-label="Animated demo: a robot travels from Station C to Station D while its delivery status updates">
+  <div class="fleet6-in">
+    <img src="images/redesign/playground-fleet-ui.webp" alt="Robot fleet UI: delivery list next to the warehouse map">
+    <svg viewBox="0 0 1284 764" aria-hidden="true"><path class="fl-grey" d="M668 682 L 953 372 Q 980 344 1018 342 L 1208 339 L 1208 93"/><path class="fl-blue" pathLength="1" d="M668 682 L 953 372 Q 980 344 1018 342 L 1208 339 L 1208 93"/><circle cx="668" cy="682" r="15" fill="#5578E6"/><text x="694" y="690">Station C</text><circle cx="1208" cy="93" r="15" fill="#5578E6"/><text x="1208" y="134" text-anchor="middle">Station D</text></svg>
+    <div class="fl-bot" aria-hidden="true"><div><span></span></div></div>
+    <span class="fl-chip" aria-hidden="true">Waiting 60s</span>
+  </div>
+</div></div><div class="mon-neck"></div><div class="mon-foot"></div></div></div>
     </div>
     <div class="nums h9-nums">
       <div><b><span data-count="4">4</span> concepts</b><span>explored to show robot routes that aren't fixed</span></div>
@@ -265,15 +272,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <p class="lab">Phase 01b · Navigation</p>
     <h2 class="h2">Showing a route that isn't fixed</h2>
     <p class="p">Operators wanted to see where a robot was headed, but our robots don't follow a fixed path from A to B. I explored four ways to show intent without promising an exact route.</p>
-    <div class="tabs6" data-auto="5500">
-      <div class="tabs6-nav" role="tablist" aria-label="Route concepts"><button type="button" role="tab">1 · Flashlight</button><button type="button" role="tab">2 · Blur view</button><button type="button" role="tab">3 · Blue out the area</button><button type="button" role="tab">4 · Dashed line + waypoints<span class="tag">Chosen</span></button></div>
-      <div class="tabs6-panes">
-        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Concept 1: The Flashlight."><img src="images/pgux/route-1.webp" alt="Flashlight concept: a cone of light shows where the robot may go"></div><figcaption><b>The Flashlight</b><span>A cone projects the general direction the robot is heading, hinting at intent without drawing an exact path.</span></figcaption></figure>
-        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Concept 2: The Blur View."><img src="images/pgux/route-2.webp" alt="Blur view concept: a blurred region shows the likely route"></div><figcaption><b>The Blur View</b><span>A soft, blurred zone marks where the robot is likely to travel, so the route reads as approximate.</span></figcaption></figure>
-        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Concept 3: Blue Out the Area."><img src="images/pgux/route-3.webp" alt="Blue out the area concept: the destination region is shaded"></div><figcaption><b>Blue Out the Area</b><span>Shades the destination region instead of a line, focusing on where the robot ends up rather than how it gets there.</span></figcaption></figure>
-        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Concept 4: Dashed and Connected Line with Waypoints."><img src="images/pgux/route-4.webp" alt="Dashed and connected line with waypoints concept"></div><figcaption><b>Dashed line + waypoints</b><span>We went with a variation of this one. Small changes to how information was displayed made it feasible for engineering, and it paired with a Preview Path modal so operators could review the route, add obstacles or adjust waypoints before committing.</span></figcaption></figure>
-      </div>
-    </div>
+    <div class="rt6-grid rv"><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 1: The Flashlight."><img src="images/pgux/route-1.webp" alt="Route concept 1: The Flashlight"></div><figcaption><b>1 · The Flashlight</b><span>A cone projects the general direction the robot is heading.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 2: The Blur View."><img src="images/pgux/route-2.webp" alt="Route concept 2: The Blur View"></div><figcaption><b>2 · The Blur View</b><span>A blurred zone marks where the robot is likely to travel.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 3: Blue Out the Area."><img src="images/pgux/route-3.webp" alt="Route concept 3: Blue Out the Area"></div><figcaption><b>3 · Blue Out the Area</b><span>Shades the destination region instead of drawing a line.</span></figcaption></figure><figure class="rt6 chosen"><span class="ic-tag">Chosen</span><div class="frame6 zoomable" data-cap="Concept 4: Dashed line + waypoints."><img src="images/pgux/route-4.webp" alt="Route concept 4: Dashed line + waypoints"></div><figcaption><b>4 · Dashed line + waypoints</b><span>Chosen. Feasible for engineering, and paired with a Preview Path modal to review, add obstacles or adjust waypoints.</span></figcaption></figure></div>
   </div>
 </section>
 
@@ -287,7 +286,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <div class="card6 ft"><h3>Task view by progress</h3><p>Changed the task view from a long list sorted only by state to one also sorted by task progress.</p></div>
       <div class="card6 ft"><h3>Collapsible panel</h3><p>A bar that opens and closes depending on whether you need the information inside it.</p></div>
     </div>
-    <div class="two6 rv long">
+    <div class="stack7 rv long">
       <figure><h3>What counts as key data?</h3><div class="frame6 zoomable" data-cap="Separating must-have vitals from nice-to-haves."><img src="images/pgux/notes-on-robot-card-information-hierarch.webp" alt="Robot card notes"></div><figcaption class="cap6">I started by gathering what would and wouldn't count as key information for the bottom bar, separating must-have vitals from nice-to-haves that would just add noise.</figcaption></figure>
       <figure><h3>Lo-fi explorations</h3><div class="frame6 zoomable" data-cap="Open and collapsed bar explorations."><img src="images/pgux/lo-fi-wireframes-for-robot-bar.webp" alt="Lo-fi wireframes for robot bar"></div><figcaption class="cap6">Next I explored open and collapsed views of the bar. After a critique with the UX team, I removed the image from the card view and moved to high fidelity.</figcaption></figure>
     </div>
@@ -298,13 +297,16 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
   <div class="c">
     <p class="lab">Final solutions</p>
     <h2 class="h2">Seamlessly interact, oversee and manage robot fleets</h2>
-    <div class="tabs6" data-auto="7000">
-      <div class="tabs6-nav" role="tablist" aria-label="Final screens"><button type="button" role="tab">Robot bar</button><button type="button" role="tab">Selected robot view</button></div>
-      <div class="tabs6-panes">
-        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage bare zoomable" data-cap="Robot bar."><img src="images/pgux/robot-bar-ui.webp" alt="Robot bar UI on a laptop"></div><figcaption><b>Robot bar</b><span>Quickly see which robots are offline, online and other vital stats, with tasks now sorted by status, so users can navigate without getting lost in a never-ending to-do list.</span></figcaption></figure>
-        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage bare zoomable" data-cap="Selected robot view."><img src="images/pgux/selected-robot-view-ui.webp" alt="Selected robot view UI on a laptop"></div><figcaption><b>Selected robot view</b><span>Select a robot on the map to see what task it's doing, whether it's having issues, and a predicted route.</span></figcaption></figure>
-      </div>
-    </div>
+    <div class="fin7 rv"><div class="fin7-text"><h3 class="h3">In motion</h3><p class="p">Select a delivery and the map shows where the robot is headed, while its status updates in the list.</p></div><div class="fin7-media"><div class="fleet6" aria-label="Animated demo: a robot travels from Station C to Station D while its delivery status updates">
+  <div class="fleet6-in">
+    <img src="images/redesign/playground-fleet-ui.webp" alt="Robot fleet UI: delivery list next to the warehouse map">
+    <svg viewBox="0 0 1284 764" aria-hidden="true"><path class="fl-grey" d="M668 682 L 953 372 Q 980 344 1018 342 L 1208 339 L 1208 93"/><path class="fl-blue" pathLength="1" d="M668 682 L 953 372 Q 980 344 1018 342 L 1208 339 L 1208 93"/><circle cx="668" cy="682" r="15" fill="#5578E6"/><text x="694" y="690">Station C</text><circle cx="1208" cy="93" r="15" fill="#5578E6"/><text x="1208" y="134" text-anchor="middle">Station D</text></svg>
+    <div class="fl-bot" aria-hidden="true"><div><span></span></div></div>
+    <span class="fl-chip" aria-hidden="true">Waiting 60s</span>
+  </div>
+</div></div></div>
+    <figure class="fin8 rv"><div class="zoomable" data-cap="Robot bar."><img src="images/pgux/robot-bar-ui.webp" alt="Robot bar UI on a laptop"></div><figcaption><b>Robot bar</b><span>Quickly see which robots are offline, online and other vital stats, with tasks now sorted by status, so users can navigate without getting lost in a never-ending to-do list.</span></figcaption></figure>
+    <figure class="fin8 rv"><div class="zoomable" data-cap="Selected robot view."><img src="images/pgux/selected-robot-view-ui.webp" alt="Selected robot view UI on a laptop"></div><figcaption><b>Selected robot view</b><span>Select a robot on the map to see what task it's doing, whether it's having issues, and a predicted route.</span></figcaption></figure>
   </div>
 </section>
 
