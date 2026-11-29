@@ -205,7 +205,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <div class="hero-fleet" id="heroFleet" role="button" tabindex="0" aria-label="Enlarge the fleet demo"><div class="lap"><div class="lap-screen"><div class="fleet7" aria-label="Animated demo: a robot travels from Station C to Station D while its delivery status updates">
   <div class="fleet7-in">
     <img src="images/pgux/hero-screen.webp" alt="Robot fleet UI with delivery list, warehouse map and robot bar">
-    <svg viewBox="0 0 945 585" aria-hidden="true"><path class="f7-solid" pathLength="1" d="M473 418 L548 350 L615 272 Q 650 225 715 210 L800 209 L803 58"/></svg>
+    <svg viewBox="0 0 945 585" aria-hidden="true"><path class="f7-solid" pathLength="1" d="M473 418 L498 400 L557 340 L633 250 Q 660 214 700 210 L802 209 L803 58"/></svg>
     <div class="f7-bot" aria-hidden="true"><div><span></span></div></div>
     <span class="f7-chip" aria-hidden="true">Waiting 60s</span>
   </div>
@@ -233,10 +233,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <p class="chips6"><span>Robotics &amp; Automation</span><span>Fleet Management</span><span>HRI Design</span></p>
     </div>
     <figure class="note7 rv"><img src="images/pgux/working-session-at-playground-with-robot.webp" alt="Working session at Playground with robots Misty and Kuri nearby">
-  <span class="hw hw1">Misty, just hanging out<svg viewBox="0 0 60 40"><path d="M4 6 C 24 6, 40 14, 52 32"/><path d="M44 30 L52 33 L53 24"/></svg></span>
-  <span class="hw hw2"><svg viewBox="0 0 60 40"><path d="M56 34 C 36 32, 18 24, 8 8"/><path d="M6 17 L7 7 L16 10"/></svg>Kuri roaming the office</span>
-  <span class="hw hw3">brainstorming warehouse<br>automation from first principles</span>
-</figure>
+  <span class="ann7 a1">Misty, just hanging out<svg viewBox="0 0 40 96" preserveAspectRatio="none"><path d="M10 4 C 32 20, 30 60, 20 90"/><path d="M13 82 L20 91 L27 82"/></svg></span><span class="ann7 a2"><svg viewBox="0 0 52 46"><path d="M48 40 C 30 40, 14 30, 8 8"/><path d="M3 15 L8 6 L15 13"/></svg>Kuri roaming the office</span><span class="ann7 a3">brainstorming warehouse<br>automation from first principles</span></figure>
   </div>
   <div class="c ps6" style="grid-template-columns:1fr 40px 1fr">
     <div class="card6"><p class="lab"><i class="dot6 red"></i>The problem</p><p>Robot behavior can be perceived as unpredictable and hard to understand by warehouse managers.</p></div>
@@ -441,7 +438,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     </div>
     <div class="stack7 rv long">
       <figure><h3>What counts as key data?</h3><div class="frame6 zoomable" data-cap="Separating must-have vitals from nice-to-haves."><img src="images/pgux/notes-on-robot-card-information-hierarch.webp" alt="Robot card notes"></div><figcaption class="cap6">Must-have vitals vs. nice-to-haves.</figcaption></figure>
-      <figure><h3>Lo-fi explorations</h3><div class="frame6 zoomable" data-cap="Open and collapsed bar explorations."><img src="images/pgux/lo-fi-wireframes-for-robot-bar.webp" alt="Lo-fi wireframes for robot bar"></div><figcaption class="cap6">Open vs. collapsed. After UX critique, the robot image was cut from the cards.</figcaption></figure>
+      <figure><h3>Lo-fi explorations</h3><div class="frame6 zoomable" data-cap="Open and collapsed bar explorations."><img src="images/pgux/lo-fi-wireframes-for-robot-bar.webp" alt="Lo-fi wireframes for robot bar"></div><figcaption class="cap6">Open vs. collapsed. After UX critique, the robot image was cut from the cards so more robots could fit in one view.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -451,17 +448,10 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <p class="lab">Final solutions</p>
     <h2 class="h2">Seamlessly interact, oversee and manage robot fleets</h2>
     <p class="sub10">Follow one delivery from Station C to Station D across all three views.</p>
-    <div class="split6 fin10 rv">
-      <div><h3 class="h3">Delivery side panel</h3><p class="p">Every delivery and its status in one list: waiting, en route, completed or pending.</p></div>
-      <figure class="crop10 tall zoomable live10" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Delivery side panel, in context."><img src="images/pgux/crop-side.webp" alt="Delivery side panel listing deliveries and their statuses"><span class="l10-chip" aria-hidden="true">Waiting 60s</span></figure>
-    </div>
-    <div class="split6 rev fin10 rv">
-      <div><h3 class="h3">Selected robot view</h3><p class="p">Select a robot to see its task, any issues, and the projected path to its destination.</p></div>
-      <figure class="crop10 zoomable live10" data-zoom="images/pgux/selected-robot-view-ui.webp" data-cap="Selected robot view, in context."><img src="images/pgux/crop-map-clean.webp" alt="Map with a selected robot and its projected path"><div class="l10-map" aria-hidden="true"><div class="l10-in" data-fit="648"><div class="l10-bot"><i></i><div><span></span></div></div></div></div></figure>
-    </div>
-    <div class="fin10 fin10-stack rv">
-      <div><h3 class="h3">Robot bar</h3><p class="p">The bottom bar shows every robot's charge, uptime and location, so you can spot who needs help.</p></div>
-      <figure class="crop10 zoomable live10" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Robot bar, in context."><img src="images/pgux/crop-bar.webp" alt="Robot bar with each robot's charge, uptime and location"><span class="l10-card" aria-hidden="true"></span><span class="l10-loc" aria-hidden="true">Near Station C - Now</span></figure>
+    <div class="bento10 rv">
+      <article class="b10 side"><header><span class="n10">01</span><h3>Delivery side panel</h3><p>Every delivery and its status in one list: waiting, en route, completed or pending.</p></header><figure class="crop10 tall zoomable live10" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Delivery side panel, in context."><img src="images/pgux/crop-side.webp" alt="Delivery side panel listing deliveries and their statuses"><span class="l10-chip" aria-hidden="true">Waiting 60s</span></figure></article>
+      <article class="b10 map"><header><span class="n10">02</span><h3>Selected robot view</h3><p>Select a robot to see its task, any issues, and the projected path to its destination.</p></header><figure class="crop10 zoomable live10" data-zoom="images/pgux/selected-robot-view-ui.webp" data-cap="Selected robot view, in context."><img src="images/pgux/crop-map-clean.webp" alt="Map with a selected robot and its projected path"><div class="l10-map" aria-hidden="true"><div class="l10-in" data-fit="648"><div class="l10-bot"><i></i><div><span></span></div></div></div></div></figure></article>
+      <article class="b10 bar"><header><span class="n10">03</span><h3>Robot bar</h3><p>The bottom bar shows every robot's charge, uptime and location, so you can spot who needs help.</p></header><figure class="crop10 zoomable live10" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Robot bar, in context."><img src="images/pgux/crop-bar.webp" alt="Robot bar with each robot's charge, uptime and location"><span class="l10-card" aria-hidden="true"></span><span class="l10-loc" aria-hidden="true">Near Station C - Now</span></figure></article>
     </div>
   </div>
 </section>

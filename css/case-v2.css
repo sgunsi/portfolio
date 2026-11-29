@@ -1041,9 +1041,9 @@ html,body,#page-content{background:#FFFFFF}
 .fleet7-in{position:absolute;left:0;top:0;width:945px;height:585px;transform-origin:0 0}
 .fleet7-in>img{display:block;width:945px;height:585px}
 .fleet7 svg{position:absolute;inset:0;width:945px;height:585px}
-.f7-solid{fill:none;stroke:#3D5FD9;stroke-width:6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.f7-solid{fill:none;stroke:#3D5FD9;stroke-width:7.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
 .fleet7.go .f7-solid{stroke-dashoffset:0;transition:stroke-dashoffset 7s cubic-bezier(.4,0,.4,1)}
-.f7-bot{position:absolute;left:0;top:0;width:24px;height:32px;offset-path:path('M473 418 L548 350 L615 272 Q 650 225 715 210 L800 209 L803 58');offset-distance:0%;offset-rotate:auto 90deg}
+.f7-bot{position:absolute;left:0;top:0;width:24px;height:32px;offset-path:path('M473 418 L498 400 L557 340 L633 250 Q 660 214 700 210 L802 209 L803 58');offset-distance:0%;offset-rotate:auto 90deg}
 .fleet7.go .f7-bot{offset-distance:100%;transition:offset-distance 7s cubic-bezier(.4,0,.4,1)}
 .f7-bot>div{width:100%;height:100%;box-sizing:border-box;border-radius:6px;background:#2D7FF0;border:3px solid #FFF;box-shadow:0 4px 10px rgba(20,40,90,.3);display:flex;justify-content:center}
 .f7-bot span{width:3px;height:9px;margin-top:2px;border-radius:2px;background:#1C1C24}
@@ -1193,3 +1193,36 @@ html,body,#page-content{background:#FFFFFF}
 .l10-loc{position:absolute;left:4.1%;top:76%;width:12.2%;height:10%;background:#FFF;color:#3A3A3A;font:400 1.3cqw/1 Poppins,Inter,sans-serif;display:flex;align-items:center;white-space:nowrap;overflow:hidden}
 .l10-loc.en{color:#2D5FD8;font-weight:600}
 @media (prefers-reduced-motion:reduce){.l10-bot,.r4-bot{transition:none!important;animation:none!important}.r4-bot i,.l10-bot i,.rt-ov .ov-dst{animation:none!important}}
+/* round 12: photo notes point at the robots */
+.note7{margin-top:72px!important;margin-bottom:92px!important}
+.ann7{position:absolute;font:600 24px/1.05 Caveat,cursive;color:#3348B8;white-space:nowrap;display:flex;pointer-events:none;z-index:2}
+.ann7 svg{fill:none;stroke:#3348B8;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ann7.a1{top:-58px;left:24%;flex-direction:column;transform:rotate(-2deg)}
+.ann7.a1 svg{width:40px;height:62px;margin:2px 0 0 44px}
+.ann7.a2{bottom:-66px;left:0;flex-direction:column-reverse;transform:rotate(-1.5deg)}
+.ann7.a2 svg{width:40px;height:52px;margin:0 0 2px 22px}
+.ann7.a3{right:0;bottom:-66px;text-align:right;transform:rotate(-2deg)}
+.ann7.a2,.ann7.a3{font-size:22px}
+@media (max-width:520px){.ann7{font-size:19px!important}.ann7.a3{display:none}}
+/* HMW icons: bigger, no frame */
+.ic6{width:auto!important;height:auto!important;background:none!important;border-radius:0!important;margin-bottom:12px!important}
+.ic6 svg{width:34px!important;height:34px!important;stroke-width:1.5!important}
+/* finals: one bento, one story */
+.bento10{display:grid;grid-template-columns:.64fr 1fr;gap:24px;margin-top:48px}
+.b10{background:#FFF;border:1px solid #E4E7F0;border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:22px;box-shadow:0 24px 60px rgba(30,40,80,.06)}
+.b10 header{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:6px;align-items:baseline}
+.n10{font:600 12px/1 Inter,sans-serif;letter-spacing:.08em;color:#3D5FD9;background:#EEF2FF;border-radius:999px;padding:5px 9px}
+.b10 h3{margin:0;font:360 24px/1.15 'Fraunces',serif;color:#2B2937}
+.b10 header p{grid-column:2;margin:0;font-size:15.5px;line-height:1.55;color:#55545E}
+.b10 .crop10{margin-top:auto;max-width:none!important;width:100%;justify-self:stretch;border-radius:12px;box-shadow:0 0 0 1px rgba(30,40,80,.07),0 12px 30px rgba(30,40,80,.08)}
+.b10.bar{grid-column:1/-1;display:grid;grid-template-columns:.64fr 1fr;column-gap:24px;align-items:center}
+.b10.bar header{align-self:center}
+.b10.bar .crop10{margin:0}
+.l10-loc{width:13.4%!important;font-size:1.12cqw!important;letter-spacing:-.01em}
+@media (max-width:900px){.bento10,.b10.bar{grid-template-columns:1fr}.b10{padding:20px}.b10.side .crop10{max-width:380px!important;margin:auto auto 0}}
+.note7{margin-bottom:124px!important}
+.ann7.a1{left:17%!important;top:-60px!important}
+.ann7.a1 svg{height:96px!important;width:40px!important;margin:2px 0 0 50px!important}
+.ann7.a2{left:19%!important;bottom:-50px!important;flex-direction:row!important;align-items:flex-end}
+.ann7.a2 svg{width:52px!important;height:46px!important;margin:0 4px 6px 0!important}
+.ann7.a3{bottom:-112px!important}
