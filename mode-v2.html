@@ -1363,6 +1363,37 @@ html,body,#page-content{background:#FFFFFF}
 .tg-hero{display:none!important}
 @media (max-width:1300px){.tg-hero{display:inline-flex!important;margin:0}}
 @media (max-width:900px){.h9{grid-template-columns:1fr!important}.mon-screen{padding:8px 8px 14px;border-radius:12px}.mon-neck{width:60px;height:30px}.mon-foot{width:150px}.snip img{height:200px!important}}
+
+.zb-card.mock .win{animation:none!important;opacity:1!important;transform:none!important}
+.ic-tag{top:-11px!important;right:14px!important}
+/* v13 */
+.wr span{display:inline-block;opacity:0;transform:translateY(.4em);filter:blur(6px);animation:wr .7s cubic-bezier(.2,.8,.2,1) forwards}
+.wr span:nth-child(1){animation-delay:.5s}.wr span:nth-child(2){animation-delay:.62s}.wr span:nth-child(3){animation-delay:.74s}
+.h6 .nums>div:nth-child(3) .wr span:nth-child(1){animation-delay:.8s}.h6 .nums>div:nth-child(3) .wr span:nth-child(2){animation-delay:.92s}.h6 .nums>div:nth-child(3) .wr span:nth-child(3){animation-delay:1.04s}
+@keyframes wr{to{opacity:1;transform:none;filter:none}}
+.h9-fit{cursor:zoom-in}
+.h9-fit:hover .mon{filter:drop-shadow(0 20px 30px rgba(30,40,80,.12))}
+.h9-fit::after{content:"⤢  Click to see details";position:absolute;right:12px;top:-30px;font-size:12px;color:#7A7882;opacity:0;transition:opacity .2s}
+.h9-fit:hover::after,.h9-fit:focus-visible::after{opacity:1}
+.zb-card.mock{padding:44px 20px 20px;overflow:auto;max-height:92vh}
+.zb-card.mock .win{width:1100px;max-width:none}
+.zb-card.mock .hero-screen{height:640px}
+.ft img{transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.ft:hover img{transform:translateY(-4px)}
+.ft-cal:hover img{animation:flip .7s}
+@keyframes flip{40%{transform:translateY(-6px) rotate(-8deg)}70%{transform:translateY(-4px) rotate(5deg)}}
+.ft-clock:hover img{animation:tick 1s}
+@keyframes tick{0%{transform:rotate(0)}25%{transform:rotate(-10deg)}50%{transform:rotate(8deg)}75%{transform:rotate(-4deg)}100%{transform:rotate(0)}}
+.ft-sl:hover img{animation:sl .9s}
+@keyframes sl{30%{transform:translateX(-5px)}65%{transform:translateX(5px)}}
+.ft .ex{transition:color .3s}.ft:hover .ex{color:#3348B8}
+.ft{transition:border-color .3s,box-shadow .3s}.ft:hover{border-color:#D6DEFC;box-shadow:0 12px 28px rgba(30,40,80,.07)}
+.ic-out{justify-content:center}
+.vt{align-items:stretch}
+.vt-col{height:100%}
+.vt-card{flex:1;display:flex!important;flex-direction:column}
+.vt-card img{flex:1;object-fit:contain;max-height:300px!important;height:300px}
+@media (prefers-reduced-motion:reduce){.wr span{animation:none;opacity:1;transform:none;filter:none}.ft:hover img{animation:none}}
 </style>
 </head>
 <body class="case-page">
@@ -1405,7 +1436,7 @@ html,body,#page-content{background:#FFFFFF}
       </div>
       <div class="h9-art">
         <div class="h9-glow"></div>
-        <div class="h9-fit" id="h9fit"><div class="mon"><div class="mon-screen"><div class="win win-hero h9-win">
+        <div class="h9-fit" id="h9fit" role="button" tabindex="0" aria-label="Enlarge the report mock"><div class="mon"><div class="mon-screen"><div class="win win-hero h9-win">
           <div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">app.mode.com / Wine Reviews Report</span></div>
           <div class="hero-screen">
             <div class="rep">
@@ -1420,8 +1451,8 @@ html,body,#page-content{background:#FFFFFF}
     </div>
     <div class="nums h9-nums">
       <div><b><span data-count="3.9" data-dec="1">3.9</span> → <span data-count="4.3" data-dec="1">4.3</span></b><span>user satisfaction score after launch (out of 5)</span></div>
-      <div><b>Prevented churn</b><span>of a top customer by addressing key filtering pain points</span></div>
-      <div><b>Set the pattern</b><span>for filter design that shipped across future reports</span></div>
+      <div><b class="wr"><span>Prevented</span> <span>churn</span></b><span>of a top customer by addressing key filtering pain points</span></div>
+      <div><b class="wr"><span>Set</span> <span>the</span> <span>pattern</span></b><span>for filter design that shipped across future reports</span></div>
     </div>
   </div>
 </header>
@@ -1468,10 +1499,10 @@ html,body,#page-content{background:#FFFFFF}
     <div class="ba5">
       <figure class="win ba5-win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">Old filters</span></div>
         <div class="shot"><img src="images/mode/old-filters-clean.webp" alt="The original filter panel">
-          <span class="zone" data-k="1" style="left:0%;top:1.2%;width:86%;height:10.4%"></span>
-          <span class="zone" data-k="2" style="left:0%;top:40.6%;width:82%;height:28.4%"></span>
-          <span class="pin" data-k="1" style="left:84%;top:2%">1</span>
-          <span class="pin" data-k="2" style="left:80%;top:41.5%">2</span></div></figure>
+          <span class="zone" data-k="1" style="left:11.3%;top:1.8%;width:80.4%;height:9.4%;border-radius:12px"></span>
+          <span class="zone" data-k="2" style="left:7.4%;top:40.8%;width:80.1%;height:27.9%;border-radius:12px"></span>
+          <span class="pin" data-k="1" style="left:91.7%;top:1.8%">1</span>
+          <span class="pin" data-k="2" style="left:87.5%;top:40.8%">2</span></div></figure>
       <ol class="notes">
         <li data-k="1"><b>Button clutter</b>Too many actions compete for attention.</li>
         <li data-k="2"><b>Never-ending scroll</b>Most filters have 20+ values in them.</li>
@@ -1480,10 +1511,10 @@ html,body,#page-content{background:#FFFFFF}
       </ol>
       <figure class="win ba5-win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">Updated filters</span></div>
         <div class="shot"><img src="images/mode/new-filters-clean.webp" alt="The updated filter panel">
-          <span class="zone" data-k="3" style="left:7%;top:6.4%;width:88%;height:11.6%"></span>
-          <span class="zone" data-k="4" style="left:7%;top:90.4%;width:88%;height:8%"></span>
-          <span class="pin" data-k="3" style="left:93%;top:7.2%">3</span>
-          <span class="pin" data-k="4" style="left:93%;top:91.2%">4</span></div></figure>
+          <span class="zone" data-k="3" style="left:7.8%;top:6.5%;width:87.5%;height:11.4%;border-radius:12px"></span>
+          <span class="zone" data-k="4" style="left:7.9%;top:90.5%;width:87.2%;height:7.8%;border-radius:12px"></span>
+          <span class="pin" data-k="3" style="left:95.3%;top:6.5%">3</span>
+          <span class="pin" data-k="4" style="left:95.1%;top:90.5%">4</span></div></figure>
     </div>
   </div>
 </section>
@@ -1493,9 +1524,9 @@ html,body,#page-content{background:#FFFFFF}
     <p class="lab">Phase 02 · New features</p>
     <h2 class="h2">Presenting the best filtering options for each type of data</h2>
     <div class="feat6">
-      <div class="card6"><img src="images/mode/icon-calendar.webp" alt=""><h3>Set date filters</h3><p>Used for point-in-time analysis.</p><p class="ex">Ex. April 1 – April 7 2024, stays constant once applied</p></div>
-      <div class="card6"><img src="images/mode/icon-clock.webp" alt=""><h3>Relative date filters</h3><p>Auto-update with time.</p><p class="ex">Ex. Past 7 days, last quarter, rolling window</p></div>
-      <div class="card6"><img src="images/cascading.png" alt=""><h3>Cascading filters</h3><p>Dynamically update based on selections in other filters.</p><p class="ex">Ex. Minimizes scrolling through unneeded info</p></div>
+      <div class="card6 ft ft-cal"><img src="images/mode/icon-calendar.webp" alt=""><h3>Set date filters</h3><p>Used for point-in-time analysis.</p><p class="ex">Ex. April 1 – April 7 2024, stays constant once applied</p></div>
+      <div class="card6 ft ft-clock"><img src="images/mode/icon-clock.webp" alt=""><h3>Relative date filters</h3><p>Auto-update with time.</p><p class="ex">Ex. Past 7 days, last quarter, rolling window</p></div>
+      <div class="card6 ft ft-sl"><img src="images/mode/icon-sliders.png" alt=""><h3>Cascading filters</h3><p>Dynamically update based on selections in other filters.</p><p class="ex">Ex. Minimizes scrolling through unneeded info</p></div>
     </div>
     <div class="dv6">
       <div>
@@ -1507,7 +1538,7 @@ html,body,#page-content{background:#FFFFFF}
     <div class="ice">
       <h3 class="h3">Signalling which filters are "relevant"</h3>
       <p class="p">Cascading filters needed a visual cue so users knew this filter behaved differently. We explored five indicators.</p>
-      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><span class="ic-tag">Shipped, with a tooltip</span><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure><div class="ic-out"><p class="lab">Outcome</p><p>We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p><img src="images/mode/relevant-values.webp" alt="Tooltip: this filter only shows relevant values based on other filter selections"></div></div>
+      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><span class="ic-tag">Shipped, with a tooltip</span><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure><div class="ic-out"><p class="lab">Outcome</p><p>We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p></div></div>
     </div>
   </div>
 </section>
@@ -1717,6 +1748,11 @@ document.querySelectorAll('.zoomable').forEach(function(f){f.addEventListener('c
 zb.addEventListener('click',function(e){if(e.target===zb||e.target.closest('.lb-x'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!zb.hidden)close()})})();
 /* hero fit */
 (function(){var f=document.getElementById('h9fit');if(!f)return;var w=f.firstElementChild;function fit(){var k=Math.min(1,f.clientWidth/w.offsetWidth);w.style.transform='scale('+k+')';f.style.height=(w.offsetHeight*k)+'px'}fit();addEventListener('resize',fit)})();
+
+(function(){var f=document.getElementById('h9fit'),zb=document.getElementById('zb');if(!f)return;var card=zb.querySelector('.zb-card'),img=document.getElementById('zbImg'),cap=document.getElementById('zbCap'),clone=null;
+function open(){if(clone)clone.remove();clone=f.querySelector('.h9-win').cloneNode(true);clone.style.transform='none';clone.removeAttribute('id');clone.querySelectorAll('[id]').forEach(function(n){n.removeAttribute('id')});img.hidden=true;card.classList.add('mock');card.insertBefore(clone,cap);cap.textContent='The redesigned filter panel in a report. Sample data.';zb.hidden=false;zb.querySelector('.lb-x').focus()}
+f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+new MutationObserver(function(){if(zb.hidden&&clone){clone.remove();clone=null;img.hidden=false;card.classList.remove('mock')}}).observe(zb,{attributes:true,attributeFilter:['hidden']})})();
 
 })();
 </script>
