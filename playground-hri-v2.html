@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<title>Playground Global HRI — Simran Gunsi</title>
+<meta name="description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simran Gunsi">
+<meta property="og:title" content="Playground Global HRI — Simran Gunsi">
+<meta property="og:description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta property="og:url" content="https://simrangunsi.com/playground-hri.html">
+<meta property="og:image" content="https://simrangunsi.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simran Gunsi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Playground Global HRI — Simran Gunsi">
+<meta name="twitter:description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta name="twitter:image" content="https://simrangunsi.com/og-image.png">
+<link rel="canonical" href="https://simrangunsi.com/playground-hri.html">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#2B2BFF;--bg:#ffffff;--text:#0a0a0a;--muted:#888;--border:rgba(0,0,0,0.07);--card:#fafafa}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+
+
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:18px 48px;background:rgba(255,255,255,0.92);backdrop-filter:blur(14px)}
+.nav-logo{font-weight:500;font-size:15px;text-decoration:none;color:var(--text)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:14px;text-decoration:none;color:var(--muted);transition:color 0.2s}
+.nav-links a:hover{color:var(--text)}
+.nav-resume{color:var(--blue)!important;font-weight:500}
+.burger-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.burger-btn span{display:block;width:22px;height:1px;background:var(--text)}
+.mobile-menu{display:none;position:fixed;top:58px;left:0;right:0;background:rgba(255,255,255,0.97);backdrop-filter:blur(12px);padding:24px 32px;z-index:99;flex-direction:column;gap:20px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:18px;text-decoration:none;color:var(--text);font-weight:500}
+
+/* PAGE TRANSITION */
+.page-transition{position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:0;background:var(--bg);transition:opacity 0.35s ease}
+
+/* HERO */
+.hero-image{width:100%;height:55vh;overflow:hidden;background:#e8e8f0;margin-top:64px}
+.hero-image img{width:100%;height:100%;object-fit:cover;display:block}
+
+.meta-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid var(--border);padding:24px 56px;max-width:1100px;margin:0 auto}
+.meta-item{padding:0 24px;border-right:1px solid var(--border)}
+.meta-item:first-child{padding-left:0}
+.meta-item:last-child{border-right:none}
+.meta-label{font-family:'Fraunces',serif;font-size:18px;font-weight:400;color:var(--muted);margin-bottom:10px}
+.meta-value{font-size:14px;font-weight:500;color:var(--text);line-height:1.5}
+
+/* CONTENT */
+.content{padding:48px 56px;position:relative;z-index:1;max-width:1100px;margin:0 auto}
+.content.tight{padding-top:24px}
+
+.section-label{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.page-title{font-family:'Fraunces',serif;font-size:clamp(22px,3vw,36px);font-weight:400;line-height:1.2;letter-spacing:-0.01em;color:var(--text);margin-bottom:16px}
+.section-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.5vw,32px);font-weight:400;font-style:italic;color:var(--text);line-height:1.15;margin-bottom:16px}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{font-size:12px;font-weight:500;padding:4px 12px;border-radius:6px;background:#e8e8ff;color:var(--blue)}
+
+.body-text{font-size:14px;color:var(--muted);line-height:1.8;max-width:640px}
+.body-text strong{color:var(--text);font-weight:600}
+.body-text p+p{margin-top:12px}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.two-col-wide{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:4px;padding:20px 24px;transition:box-shadow 0.25s,transform 0.25s}
+.card:hover{box-shadow:0 8px 24px rgba(0,0,0,0.06);transform:translateY(-2px)}
+.card-label{font-size:10px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.card-title{font-family:'Fraunces',serif;font-size:18px;font-weight:400;font-style:italic;color:var(--text);margin-bottom:8px}
+.card-body{font-size:13px;color:var(--muted);line-height:1.7}
+.card-body strong{color:var(--text);font-weight:600}
+
+.full-img{width:100%;margin:24px 0}
+.full-img img{width:100%;display:block;border-radius:10px;max-height:520px;object-fit:contain;background:#f8f8f6}
+
+.quote-bubble{background:#333;color:#fff;border-radius:14px 14px 14px 3px;padding:12px 16px;font-size:13px;line-height:1.6;margin-top:12px;font-style:italic;max-width:560px}
+
+.bullet-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.bullet-list li{font-size:14px;color:var(--muted);line-height:1.75;padding-left:20px;position:relative}
+.bullet-list li::before{content:'—';position:absolute;left:0;color:var(--blue)}
+.bullet-list li strong{color:var(--text);font-weight:600}
+
+/* NEXT */
+.next-case{padding:0 56px 80px;position:relative;z-index:1;max-width:1100px;margin:0 auto}
+.next-label{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.next-card{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:center;padding:40px;background:var(--card);border:1px solid var(--border);border-radius:4px;text-decoration:none;color:inherit;transition:box-shadow 0.25s,transform 0.25s}
+.next-card:hover{box-shadow:0 16px 48px rgba(0,0,0,0.07);transform:translateY(-3px)}
+.next-card-eyebrow{font-size:11px;font-weight:500;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:8px}
+.next-card-title{font-family:'Fraunces',serif;font-size:clamp(20px,2.5vw,30px);font-weight:400;font-style:italic;color:var(--text);line-height:1.2;margin-bottom:12px}
+.next-card-cta{font-size:13px;font-weight:500;color:var(--blue)}
+.next-card img{width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+
+footer{padding:64px 56px;border-top:1px solid var(--border);position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;margin-top:40px}
+.footer-label{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.footer-email{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(18px,2.5vw,28px);font-weight:400;color:var(--text);text-decoration:none;transition:color 0.2s}
+.footer-email:hover{color:var(--blue)}
+.footer-right{text-align:right}
+.footer-note{font-size:13px;color:var(--muted);margin-bottom:12px}
+.footer-social{display:flex;gap:16px;justify-content:flex-end}
+.footer-social a{font-size:13px;color:var(--blue);text-decoration:none;font-weight:500}
+.footer-social a:hover{text-decoration:underline}
+
+@media(max-width:900px){
+  .two-col,.two-col-wide{grid-template-columns:1fr}
+  .meta-strip{grid-template-columns:1fr 1fr;padding:24px}
+  .meta-item{border-right:none;border-bottom:1px solid var(--border);padding:14px 0}
+  .next-card{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  nav{padding:16px 20px}.nav-links{display:none}.burger-btn{display:flex}
+  .content,.next-case{padding-left:24px;padding-right:24px}
+  .hero-image{height:40vh}
+  .meta-strip{padding:20px 24px;grid-template-columns:1fr}
+  footer{padding:48px 24px;flex-direction:column;gap:24px;align-items:flex-start}
+  .footer-right{text-align:left}.footer-social{justify-content:flex-start}
+}
+</style>
+<link rel="stylesheet" href="css/case.css">
+<link rel="stylesheet" href="css/case-v2.css">
+<meta name="robots" content="noindex">
+</head>
+<body class="case-page">
+<div class="nav-wrap" style="position: sticky; top: 16px; z-index: 50; display: flex; justify-content: center">
+    <nav class="pill" style="background: linear-gradient(180deg, rgba(255,255,255,0.62), rgba(255,255,255,0.34)); backdrop-filter: blur(22px) saturate(1.8); -webkit-backdrop-filter: blur(22px) saturate(1.8); border: 1px solid rgba(255,255,255,0.75); border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), inset 0 -1px 0 rgba(255,255,255,0.25), 0 10px 30px rgba(20,20,40,0.08); padding: 8px 10px 8px 14px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center">
+      <a href="index.html" aria-label="Simran Gunsi, home" style="display: block; width: 32px; height: 32px; margin-right: 8px; border-radius: 50%; background: radial-gradient(circle at 32% 58%, #E58AA4 0%, transparent 55%), radial-gradient(circle at 50% 40%, #D474BC 0%, transparent 55%), radial-gradient(circle at 76% 48%, #8FC6E8 0%, transparent 55%), radial-gradient(circle at 60% 78%, #B7B2EE 0%, transparent 60%), #F4EEF8; filter: blur(1.5px)"></a>
+      <a href="index.html#work" class="nav-active" style="padding: 12px 16px; border-radius: 999px; background: rgba(255,255,255,0.7); font-size: 15px; font-weight: 500; color: #1C1C1C; text-decoration: none">Work</a>
+      <a href="play.html" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Play</a>
+      <a href="about.html" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">About</a>
+      <a href="#" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Resume ↗</a>
+    </nav>
+  </div>
+
+<div class="page-transition" id="pageTransition"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">Simran Gunsi</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="play.html">Play</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#" class="nav-resume">Resume ↗</a></li>
+  </ul>
+  <button class="burger-btn" id="burgerBtn"><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#work">Work</a>
+  <a href="play.html">Play</a>
+  <a href="about.html">About</a>
+  <a href="#" style="color:var(--blue);font-weight:500">Resume ↗</a>
+</div>
+
+<main class="m6">
+
+<header class="h6" id="top">
+  <div class="c">
+    <div class="h9">
+      <div class="h9-text">
+        <div class="h9-top"><p class="brand6"><b>Playground Global</b><i>|</i>Human-Robot Interaction</p>
+          <div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
+        <h1 class="h6-title">Designing robots people want to work with</h1>
+        <p class="h6-lede">Exploring warehouse automation through a human-robot interaction lens, from research to a cart-style robot prototype.</p>
+        <dl class="meta6">
+          <div><dt>Role</dt><dd>UX Design Intern</dd></div>
+          <div><dt>Timeline</dt><dd>Jul 2021 – Dec 2021</dd></div>
+          <div><dt>Tools</dt><dd>Figma · FigJam</dd></div>
+          <div><dt>Team</dt><dd>Software Team · UX Team</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-shot bare zoomable" data-zoom="images/playground-hri-cart-sketches.jpg" data-cap="Informal testing prototype: adjustable tablet stand, long vertical handlebars for height customization, horizontal handlebars at a set height and regular handlebars for comparison." style="max-width:440px;justify-self:center"><img src="images/redesign/hri-cart.webp" alt="Cart-style warehouse robot prototype with a screen and handlebars"></figure>
+    </div>
+    <div class="nums h9-nums">
+      <div><b><span data-count="3">3</span> research tracks</b><span>literature, informal user research and industry research</span></div>
+      <div><b><span data-count="6">6</span> questions</b><span>tested with makeshift cart prototypes before building hardware</span></div>
+      <div><b class="wr"><span>Cart-style</span> <span>AMR</span></b><span>chosen focus after mapping the competitive landscape</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="rail" id="rail" role="navigation" aria-label="Case study sections">
+  <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
+  <a href="#overview">Overview</a><a href="#research">Research</a><a href="#landscape">Landscape</a><a href="#testing">Testing</a><a href="#learn">Takeaways</a>
+</div>
+
+<section class="s6" id="overview">
+  <div class="c ps6" style="grid-template-columns:1fr 40px 1fr;margin-top:0">
+    <div class="card6"><p class="lab"><i class="dot6 red"></i>The problem</p><p>The industry standard for collaborative mobile robots is simply <strong>not hitting people and objects</strong>. There's an opportunity to design robots that foster deeper connections with warehouse workers.</p></div>
+    <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="card6 scard" style="padding:28px!important"><p class="lab"><i class="dot6 blue"></i>The solution</p><p>Robots can foster deeper connections within the warehouse and help workers when made more collaborative and human-centered in their design.</p></div>
+  </div>
+  <div class="c ov6" style="margin-top:72px">
+    <div>
+      <p class="lab">The background</p>
+      <h2 class="h2">Working with early-stage startups</h2>
+      <p class="p">Playground Global is an early-stage venture capital firm that invests in deep tech and assists startups with software, hardware, machine learning, marketing, talent and design.</p>
+      <p class="p">I worked within the internal software team, which assisted various portfolio companies with diverse needs. As a UX design intern, I worked closely with a portfolio company to explore the warehouse automation space from a <strong>UX perspective</strong>.</p>
+      <p class="chips6"><span>HRI</span><span>Robotics</span><span>UX Research</span></p>
+    </div>
+    <figure class="photo6 rv" style="margin:0;max-width:340px;justify-self:center"><img src="images/playground-hri-office.webp" alt="Playground office with home robots Kuri and Misty"><figcaption class="cap6" style="text-align:left">A coworker and I even got soldering lessons while home robots Kuri and Misty were on display, a glimpse at how exploratory working at Playground was.</figcaption></figure>
+  </div>
+</section>
+
+<section class="s6 tint6" id="research">
+  <div class="c">
+    <p class="lab">Product research</p>
+    <h2 class="h2">Understanding the warehouse space</h2>
+    <p class="p">Warehouses are in a unique position. COVID-19, worker shortages and supply chain issues cause them to struggle, while the rise of e-commerce raises demand exponentially. There's a clear need for a solution, but varied ideas of what that solution could be.</p>
+    <p class="p">I researched three main areas: literature analysis, informal user research and industry research. The goal was to explore proposed ideas and better understand our potential target users.</p>
+
+    <div class="split6 rv">
+      <div><span class="pill6">01 · Literature analysis</span><h3>Robotics research &amp; semantic mapping</h3>
+        <p class="p">One proposed solution I explored was <strong>semantic mapping in warehouse settings</strong>: robots storing information in models similar to how humans perceive space. If robots can create mental models like ours, they'd be more relatable and helpful.</p>
+        <p class="p">I read a series of papers on semantic mapping and how it can improve human-robot interaction. <strong>Conclusion:</strong> exciting research, but current technology limitations make it more of a future solution than a present reality.</p></div>
+      <figure class="frame6 zoomable" style="max-width:380px;justify-self:center" data-cap="Flow proposal for semantic models from Saeed Gholami Shahbandi's paper on Semi-Supervised Semantic Labeling."><img src="images/playground-hri-semantic-mapping.webp" alt="Semantic mapping diagram"><figcaption class="cap6" style="padding:0 14px 12px">Flow proposal for semantic models from Saeed Gholami Shahbandi's paper on Semi-Supervised Semantic Labeling</figcaption></figure>
+    </div>
+
+    <div class="split6 rev rv">
+      <div><span class="pill6">02 · Informal user research</span><h3>Understanding the warehouse worker</h3>
+        <p class="p">To understand workers' everyday lives, challenges and achievements, I explored a community of online creators sharing their experiences working in warehouses.</p>
+        <ul class="list6"><li>Jobs were repetitive with long hours, though some workers <strong>enjoyed the rhythm</strong> it created</li><li>High turnover meant <strong>limited coworker relationships</strong></li><li>Online sentiment toward automation and robotics was largely <strong>open or neutral</strong>, not opposed</li></ul></div>
+      <figure class="photo6" style="max-width:420px;justify-self:center"><img src="images/playground-hri-warehouse-research.webp" alt="Warehouse worker picking next to a mobile robot"></figure>
+    </div>
+
+    <div class="split6 rv">
+      <div><span class="pill6">03 · Industry research</span><h3>What are other companies thinking?</h3>
+        <p class="p">I virtually attended the 6 River Systems Flow conference, where companies shared perspectives on worker satisfaction, throughput and the efficacy of collaborative robots.</p>
+        <ul class="list6"><li><strong>Gamification:</strong> incentivizing workers with in-app badges for picking tasks</li><li><strong>Optimization vs. retention:</strong> maximum throughput often comes at the cost of worker wellbeing</li><li><strong>Robots for satisfaction:</strong> having robots do the "dirty work" so workers feel the robot is working for them, not the other way around</li></ul></div>
+      <figure class="photo6"><img src="images/playground-hri-industry-research.webp" alt="6 River Systems Flow 2020 conference"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s6" id="landscape">
+  <div class="c">
+    <p class="lab">Competitive analysis</p>
+    <h2 class="h2">Mapping what's already in the market</h2>
+    <div class="split6 rv" style="margin-top:24px">
+      <div><p class="p">We found many robot bases with interchangeable additions, but not many cart-like robots, so we decided to focus on prototyping a <strong>cart-style warehouse AMR</strong>.</p>
+        <p class="p">Before designing, I built a spreadsheet of every collaborative mobile warehouse robot and its specs (weight, size, charge time) to find meaningful averages that guided our design decisions.</p></div>
+      <figure class="frame6 zoomable" data-cap="Competitive analysis of collaborative mobile warehouse robots and their specs."><img src="images/playground-hri-competitive-analysis.webp" alt="Competitive analysis spreadsheet of warehouse robots"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s6 tint6" id="testing">
+  <div class="c">
+    <p class="lab">Informal user testing</p>
+    <h2 class="h2">But how? Prototyping and testing with users</h2>
+    <p class="p">Once we focused on cart-style AMRs, we had questions to answer before building any hardware. We made makeshift cart prototypes and ran user testing. Users did a picking task with two customizable carts, adjusting screen position and handlebar placement, then told us what they liked, didn't like and would change.</p>
+    <div class="split6 rv">
+      <div>
+        <h3>Questions we focused on</h3>
+        <ol class="q6"><li>What handlebar placement feels most natural?</li><li>Vertical or horizontal handlebars?</li><li>How do different heights affect handlebar preference?</li><li>Where should the screen be placed?</li><li>Should there even be a screen?</li><li>What combination allows the most flexibility?</li></ol>
+      </div>
+      <figure class="frame6 zoomable" style="max-width:420px;justify-self:center" data-cap="Informal testing prototype with adjustable tablet stand and multiple handlebar options."><img src="images/playground-hri-cart-sketches.jpg" alt="Annotated sketch of the informal testing cart prototype"></figure>
+    </div>
+    <div class="vt-quotes" style="grid-template-columns:1fr;max-width:760px;margin:48px auto 0"><blockquote>"I don't like these 2 bars here on the top. When I pick up something I have to avoid hitting them... they feel like a cage to work around."</blockquote></div>
+    <div class="callout6 rv" style="grid-template-columns:auto 1fr"><p class="lab">What we learned</p><p>I assumed more hand placement options would be better, but some users felt <b>overwhelmed and confused</b>. We also realized we'd need to make tradeoffs: <b>optimal handlebar placement vs. ideal screen placement</b>.</p></div>
+  </div>
+</section>
+
+<section class="s6" id="learn">
+  <div class="c tk7">
+    <div>
+      <p class="lab">Takeaways</p>
+      <h2 class="h2">Takeaways &amp; reflections</h2>
+      <ol>
+        <li><b>It's better to do some things imperfectly.</b><span>Interning at Playground Global, I learned that not everything needs to be perfect, especially in early-stage startups. It's better to maximize efficiency by utilizing your resources and iterating fast.</span></li>
+        <li><b>My passion for UX is never-ending.</b><span>This was my first time immersing myself in HRI and user testing with 3D physical products. The experience showed me that my passion for UX is never-ending, given the infinite opportunities available when design intersects with hardware, robotics and emerging tech.</span></li>
+      </ol>
+    </div>
+    <figure class="rv"><img src="images/playground-hri-reflections.webp" alt="Simran holding Robust AI Hackathon trophies"></figure>
+  </div>
+</section>
+
+<div class="zb" id="zb" hidden><div class="zb-card" role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" class="lb-x" aria-label="Close">×</button><img id="zbImg" alt=""><p id="zbCap"></p></div></div>
+
+</main>
+
+<div class="next-case" style="margin-top:64px">
+  <p class="next-label">Next case study</p>
+  <a class="next-card" href="samsung.html">
+    <div>
+      <p class="next-card-eyebrow">Samsung Research America</p>
+      <p class="next-card-title">Samsung Health Research Stack</p>
+      <p class="next-card-cta">View case study →</p>
+    </div>
+    <img loading="lazy" decoding="async" src="images/pghri/samsung.webp" alt="Samsung">
+  </a>
+</div>
+
+  <footer class="site-foot">
+    <div class="sf-inner">
+      <div>
+        <p class="sf-name">Simran Gunsi</p>
+        <p class="sf-note">Thanks for stopping by :)</p>
+      </div>
+      <div class="sf-links">
+        <a href="mailto:skgunsi@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://medium.com/@simrxnk" target="_blank" rel="noopener">Medium ↗</a>
+      </div>
+    </div>
+  </footer>
+<footer>
+  <div>
+    <p class="footer-label">Simran Gunsi</p>
+    <a href="mailto:skgunsi@gmail.com?subject=Reaching%20out%20from%20your%20portfolio&body=Hi%20Simran%2C%0A%0AWanted%20to%20reach%20out%20about%3A%0A%E2%80%94%20%5B%20%5D%20Job%20opportunity%0A%E2%80%94%20%5B%20%5D%20Freelance%20/%20collaboration%0A%E2%80%94%20%5B%20%5D%20A%20question%20about%20your%20work%0A%E2%80%94%20%5B%20%5D%20Just%20saying%20hi%0A%E2%80%94%20%5B%20%5D%20Nerd%20out%20about%20books%20or%20Lego%0A%0A" class="footer-email">skgunsi@gmail.com</a>
+  </div>
+  <div class="footer-right">
+    <p class="footer-note">Thanks for checking out my work 😊</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/simrangunsi" target="_blank">LinkedIn</a>
+      <a href="https://medium.com/@simrxnk" target="_blank">Medium</a>
+      <a href="mailto:skgunsi@gmail.com?subject=Reaching%20out%20from%20your%20portfolio&body=Hi%20Simran%2C%0A%0AWanted%20to%20reach%20out%20about%3A%0A%E2%80%94%20%5B%20%5D%20Job%20opportunity%0A%E2%80%94%20%5B%20%5D%20Freelance%20/%20collaboration%0A%E2%80%94%20%5B%20%5D%20A%20question%20about%20your%20work%0A%E2%80%94%20%5B%20%5D%20Just%20saying%20hi%0A%E2%80%94%20%5B%20%5D%20Nerd%20out%20about%20books%20or%20Lego%0A%0A">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('burgerBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('open'));
+const pt=document.getElementById("pageTransition");
+window.addEventListener("pageshow",()=>{pt.style.opacity="0"});
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a");
+  if(!a||!a.href||a.target==="_blank"||a.href.startsWith

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<title>Playground Global — Simran Gunsi</title>
+<meta name="description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simran Gunsi">
+<meta property="og:title" content="Playground Global — Simran Gunsi">
+<meta property="og:description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta property="og:url" content="https://simrangunsi.com/playground-ux.html">
+<meta property="og:image" content="https://simrangunsi.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simran Gunsi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Playground Global — Simran Gunsi">
+<meta name="twitter:description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta name="twitter:image" content="https://simrangunsi.com/og-image.png">
+<link rel="canonical" href="https://simrangunsi.com/playground-ux.html">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#2B2BFF;--bg:#fff;--text:#0a0a0a;--muted:#666;--border:rgba(0,0,0,0.09);--card:#fafafa}
+html,body{background:#fff}
+body{font-family:'Inter',sans-serif;color:var(--text);overflow-x:clip}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:18px 48px;background:rgba(255,255,255,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{font-weight:500;font-size:15px;text-decoration:none;color:var(--text)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:14px;text-decoration:none;color:var(--muted);transition:color 0.2s}
+.nav-links a:hover{color:var(--text)}
+.nav-resume{color:var(--blue)!important;font-weight:500}
+/* Hero: bg matches Frame_83.png background (#f6f7fb), cover fills perfectly */
+.hero{margin-top:57px;width:100%;background:#f6f7fb;height:58vh;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);padding:32px 56px;border-bottom:1px solid var(--border);max-width:1200px;margin:0 auto}
+.meta-col{padding:0 32px;border-right:1px solid var(--border)}
+.meta-col:first-child{padding-left:0}
+.meta-col:last-child{border-right:none}
+.meta-label{font-size:12px;color:var(--muted);margin-bottom:8px}
+.meta-val{font-size:15px;font-weight:600;color:var(--text);line-height:1.4}
+.overview{padding:64px 56px;max-width:1200px;margin:0 auto}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.chip{font-size:12px;font-weight:500;padding:5px 14px;border-radius:6px;background:#ebebff;color:var(--blue)}
+.ov-title{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,38px);font-weight:300;color:var(--text);line-height:1.1;margin-bottom:10px}
+.ov-sub{font-family:'Fraunces',serif;font-size:clamp(15px,1.8vw,20px);font-style:italic;font-weight:300;color:var(--text);line-height:1.3;margin-bottom:40px}
+.ov-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.what-label{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.what-body{font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:24px}
+.what-body strong{color:var(--text);font-weight:600}
+.ps-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ps-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;transition:box-shadow 0.25s,transform 0.25s,border-color 0.25s;cursor:default}
+.ps-card:hover{box-shadow:0 12px 36px rgba(0,0,0,0.08);transform:translateY(-3px);border-color:rgba(0,0,0,0.15)}
+.ps-tag{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px}
+.ps-tag.p{color:#cc2222}.ps-tag.s{color:#1a8844}
+.ps-body{font-size:14px;color:var(--muted);line-height:1.7}
+.ps-body strong{color:var(--text);font-weight:600}
+.ov-photo{width:100%;border-radius:4px;display:block}
+.ov-caption{font-size:12px;color:var(--muted);line-height:1.65;margin-top:12px;font-style:italic}
+.section-divider{height:1px;background:var(--border);max-width:calc(1200px - 112px);margin:0 auto}
+.sw{padding:72px 56px 0;max-width:1200px;margin:0 auto}
+.framing{padding:72px 56px 56px;text-align:center;max-width:1200px;margin:0 auto}
+.framing-q{font-family:'Fraunces',serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;color:var(--text);max-width:680px;margin:0 auto 48px;line-height:1.45}
+.framing-q strong{font-weight:700}
+.framing-flow{display:flex;align-items:stretch;justify-content:center;max-width:760px;margin:0 auto}
+.framing-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px 20px;flex:1;text-align:left;transition:box-shadow 0.25s,transform 0.25s}
+.framing-card:hover{box-shadow:0 8px 28px rgba(0,0,0,0.07);transform:translateY(-2px)}
+.fc-tag{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.fc-title{font-size:14px;font-weight:600;color:var(--text);margin-bottom:6px;line-height:1.3}
+.fc-body{font-size:13px;color:var(--muted);line-height:1.65}
+.fc-body strong{color:var(--text);font-weight:600}
+.farrow{display:flex;align-items:center;padding:0 10px;color:var(--muted);flex-shrink:0}
+.farrow svg{width:20px;height:20px}
+.phase-badge{display:inline-flex;align-items:center;gap:7px;background:#f0f0ff;border:1px solid #d0d0ff;border-radius:6px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);margin-bottom:20px}
+.phase-badge svg{width:13px;height:13px}
+.phase-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.8vw,32px);font-weight:300;color:var(--text);line-height:1.15;margin-bottom:14px}
+.phase-sub{font-size:14px;color:var(--muted);line-height:1.8;max-width:640px;margin-bottom:48px}
+.phase-sub strong{color:var(--text);font-weight:600}
+.two-up{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:56px}
+.col-label{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.col-caption{font-size:14px;color:var(--muted);line-height:1.75;margin-top:12px}
+.col-caption strong{color:var(--text);font-weight:600}
+.img-light{width:100%;display:block;border-radius:10px;border:1px solid var(--border)}
+.img-ui{width:100%;display:block;border-radius:10px;box-shadow:0 4px 24px rgba(0,0,0,0.1)}
+/* Laptop images: transparent PNG, sits cleanly on white */
+.img-laptop{width:100%;display:block}
+.callout-aside{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:start;margin-bottom:56px}
+.callout-stack{display:flex;flex-direction:column;gap:12px;padding-top:4px}
+.clabel{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.callout{background:#f5f5f7;border-radius:10px;padding:14px 16px;font-size:13px;color:var(--muted);line-height:1.65}
+.callout strong{color:var(--text);font-weight:600}
+.display-row{display:grid;grid-template-columns:1fr 1.8fr;gap:56px;align-items:center;margin-bottom:56px}
+.display-title{font-family:'Fraunces',serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;font-style:italic;color:var(--text);line-height:1.2;margin-bottom:16px}
+.display-body{font-size:14px;color:var(--muted);line-height:1.85}
+.display-body strong{color:var(--text);font-weight:600}
+.full-wrap{margin-bottom:56px}
+.full-wrap img{width:100%;display:block;border-radius:4px;border:1px solid var(--border)}
+.full-caption{font-size:13px;color:var(--muted);line-height:1.65;margin-top:12px}
+.full-caption strong{color:var(--text);font-weight:600}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:56px}
+.feature-card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:28px 24px 32px;transition:box-shadow 0.25s,transform 0.25s,border-color 0.25s;cursor:default}
+.feature-card:hover{box-shadow:0 12px 36px rgba(0,0,0,0.08);transform:translateY(-3px);border-color:rgba(0,0,0,0.15)}
+.feature-icon{width:38px;height:38px;border-radius:8px;background:#ebebff;display:flex;align-items:center;justify-content:center;margin-bottom:4px}
+.feature-icon svg{width:18px;height:18px}
+.feature-title{font-size:15px;font-weight:600;color:var(--text);line-height:1.2}
+.feature-desc{font-size:13px;color:var(--muted);line-height:1.65}
+.final-section{padding:72px 56px 80px;max-width:1200px;margin:0 auto}
+.final-intro{font-family:'Fraunces',serif;font-size:clamp(22px,2.6vw,34px);font-weight:300;color:var(--text);line-height:1.2;margin-bottom:64px;max-width:640px}
+.sol-row{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:center;margin-bottom:80px;padding-top:16px}
+.sol-row .img-laptop,.sol-row.flip .img-laptop{padding:16px 0 8px}
+.sol-row.flip{grid-template-columns:1.5fr 1fr}
+.sol-text{display:flex;flex-direction:column;gap:14px}
+.sol-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.6vw,32px);font-weight:300;color:var(--text);line-height:1.2}
+.sol-body{font-size:14px;color:var(--muted);line-height:1.9;max-width:400px}
+.takeaways-section{padding:96px 56px;border-top:1px solid var(--border);max-width:1200px;margin:0 auto}
+.takeaways-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.takeaways-title{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,38px);font-weight:300;color:var(--text);line-height:1.1;margin-bottom:36px}
+.ti{display:flex;gap:18px;margin-bottom:24px;align-items:flex-start}
+.ti-num{font-family:'Fraunces',serif;font-size:22px;font-weight:300;color:var(--blue);flex-shrink:0;line-height:1.4;min-width:28px}
+.ti-text{font-size:14px;color:var(--muted);line-height:1.8}
+.ti-text strong{color:var(--text);font-weight:600}
+.tw-photo{border-radius:4px;overflow:hidden}
+.tw-photo img{width:100%;display:block}
+.tw-caption{font-size:12px;color:var(--muted);line-height:1.65;margin-top:12px;font-style:italic}
+.next-wrap{padding:0 56px;max-width:1200px;margin:0 auto}
+.next-label{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.next-card{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:center;padding:40px;background:var(--card);border:1px solid var(--border);border-radius:4px;text-decoration:none;color:inherit;transition:box-shadow 0.25s,transform 0.25s}
+.next-card:hover{box-shadow:0 16px 48px rgba(0,0,0,0.08);transform:translateY(-3px)}
+.next-card-eyebrow{font-size:11px;font-weight:500;color:var(--blue);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:8px}
+.next-card-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.5vw,32px);font-weight:300;font-style:italic;color:var(--text);line-height:1.2;margin-bottom:12px}
+.next-card-cta{font-size:13px;font-weight:500;color:var(--blue)}
+.next-card img{width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:flex-end;margin-top:64px;max-width:1200px;margin-left:auto;margin-right:auto}
+.footer-label{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.footer-email{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(18px,2.5vw,28px);font-weight:300;color:var(--text);text-decoration:none;transition:color 0.2s}
+.footer-email:hover{color:var(--blue)}
+.footer-right{text-align:right}
+.footer-note{font-size:13px;color:var(--muted);margin-bottom:12px}
+.footer-social{display:flex;gap:16px;justify-content:flex-end}
+.footer-social a{font-size:13px;color:var(--blue);text-decoration:none;font-weight:500}
+.footer-social a:hover{text-decoration:underline}
+@media(max-width:900px){
+  nav{padding:14px 24px}
+  .meta{grid-template-columns:1fr 1fr;padding:24px}
+  .meta-col{border-right:none;border-bottom:1px solid var(--border);padding:12px 0}
+  .overview,.section-divider,.framing,.sw,.final-section,.takeaways-section,.next-wrap{padding-left:24px;padding-right:24px}
+  .ov-grid,.two-up,.display-row,.callout-aside,.sol-row,.sol-row.flip,.takeaways-grid{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr}
+  .hero{height:auto;min-height:200px}
+  .sol-body{max-width:100%}
+  footer{padding:24px;flex-direction:column;gap:24px;align-items:flex-start}
+  .footer-right{text-align:left}.footer-social{justify-content:flex-start}
+  .next-card{grid-template-columns:1fr}
+  .framing{padding:48px 24px}
+}
+</style>
+<link rel="stylesheet" href="css/case.css">
+<link rel="stylesheet" href="css/case-v2.css">
+<meta name="robots" content="noindex">
+</head>
+<body class="case-page">
+<div class="nav-wrap" style="position: sticky; top: 16px; z-index: 50; display: flex; justify-content: center">
+    <nav class="pill" style="background: linear-gradient(180deg, rgba(255,255,255,0.62), rgba(255,255,255,0.34)); backdrop-filter: blur(22px) saturate(1.8); -webkit-backdrop-filter: blur(22px) saturate(1.8); border: 1px solid rgba(255,255,255,0.75); border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), inset 0 -1px 0 rgba(255,255,255,0.25), 0 10px 30px rgba(20,20,40,0.08); padding: 8px 10px 8px 14px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center">
+      <a href="index.html" aria-label="Simran Gunsi, home" style="display: block; width: 32px; height: 32px; margin-right: 8px; border-radius: 50%; background: radial-gradient(circle at 32% 58%, #E58AA4 0%, transparent 55%), radial-gradient(circle at 50% 40%, #D474BC 0%, transparent 55%), radial-gradient(circle at 76% 48%, #8FC6E8 0%, transparent 55%), radial-gradient(circle at 60% 78%, #B7B2EE 0%, transparent 60%), #F4EEF8; filter: blur(1.5px)"></a>
+      <a href="index.html#work" class="nav-active" style="padding: 12px 16px; border-radius: 999px; background: rgba(255,255,255,0.7); font-size: 15px; font-weight: 500; color: #1C1C1C; text-decoration: none">Work</a>
+      <a href="play.html" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Play</a>
+      <a href="about.html" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">About</a>
+      <a href="#" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Resume ↗</a>
+    </nav>
+  </div>
+<nav>
+  <a href="index.html" class="nav-logo">Simran Gunsi</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="play.html">Play</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#" class="nav-resume">Resume ↗</a></li>
+  </ul>
+</nav>
+
+<main class="m6">
+
+<header class="h6" id="top">
+  <div class="c">
+    <div class="h9">
+      <div class="h9-text">
+        <div class="h9-top"><p class="brand6"><b>Playground Global</b><i>|</i>Robot Fleet UI</p>
+          <div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
+        <h1 class="h6-title">Warehouse robot fleet UI</h1>
+        <p class="h6-lede">Helping warehouse managers interact with, oversee and manage robot fleets, all within one platform.</p>
+        <dl class="meta6">
+          <div><dt>Role</dt><dd>UX Design Intern</dd></div>
+          <div><dt>Timeline</dt><dd>Jul 2021 – Dec 2021</dd></div>
+          <div><dt>Tools</dt><dd>Figma · FigJam</dd></div>
+          <div><dt>Team</dt><dd>Software Team · UX Team</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-shot bare zoomable" data-cap="Robot bar: fleet status and tasks sorted by progress, in one collapsible panel."><img src="images/pgux/robot-bar-ui.webp" alt="Final fleet UI with map and robot detail bar on a laptop"></figure>
+    </div>
+    <div class="nums h9-nums">
+      <div><b><span data-count="4">4</span> concepts</b><span>explored to show robot routes that aren't fixed</span></div>
+      <div><b class="wr"><span>0</span> <span>→</span> <span>1</span></b><span>designed the robot detail bar, the main feature, from scratch</span></div>
+      <div><b class="wr"><span>People's</span> <span>Choice</span></b><span>at the Robust AI Hackathon 2021</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="rail" id="rail" role="navigation" aria-label="Case study sections">
+  <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
+  <a href="#overview">Overview</a><a href="#framing">Framing</a><a href="#states" class="long">Robot states</a><a href="#routes" class="long">Routes</a><a href="#bar">Robot bar</a><a href="#final">Final</a><a href="#learn">Takeaways</a>
+</div>
+
+<section class="s6" id="overview">
+  <div class="c ov6">
+    <div>
+      <p class="lab">Overview</p>
+      <h2 class="h2">The background</h2>
+      <p class="p">Playground Global is an early-stage venture capital firm that invests in deep tech and helps startups with software, hardware, machine learning, marketing, talent and design. I worked within the <strong>internal software team</strong>, which supported portfolio companies with diverse needs.</p>
+      <p class="p">As a UX design intern, I worked closely with a portfolio company to explore the warehouse automation space from a UX perspective.</p>
+      <p class="chips6"><span>Robotics &amp; Automation</span><span>Fleet Management</span><span>HRI Design</span></p>
+    </div>
+    <figure class="photo6 rv" style="margin:0;max-width:340px;justify-self:center"><img src="images/pgux/working-session-at-playground-with-robot.webp" alt="Working session at Playground with robots present"><figcaption class="cap6" style="text-align:left">Working at Playground meant being surrounded by real robots, from home bots like Kuri roaming the office to sessions brainstorming warehouse automation from first principles.</figcaption></figure>
+  </div>
+  <div class="c ps6" style="grid-template-columns:1fr 40px 1fr">
+    <div class="card6"><p class="lab"><i class="dot6 red"></i>The problem</p><p>Robot behavior can be perceived as unpredictable and hard to understand by warehouse managers.</p></div>
+    <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="card6 scard" style="padding:28px!important"><p class="lab"><i class="dot6 blue"></i>The goal</p><p>Make UX changes to address current pain points while working on new design ideas for the prototype UI.</p></div>
+  </div>
+</section>
+
+<section class="s6 tint6" id="framing">
+  <div class="c">
+    <p class="lab ctr">Framing</p>
+    <p class="hmw">Providing transparency and control to oversee robots like every other production in a warehouse</p>
+    <div class="flow6 rv">
+      <div class="card6"><p class="lab">Challenge</p><h3>Unpredictable by nature</h3><p>Robots don't follow fixed paths. Routing adapts dynamically, making it hard to visualize intent for floor operators.</p></div>
+      <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10H24M18 4l6 6-6 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="card6"><p class="lab">Opportunity</p><h3>Design for awareness</h3><p>Surface just enough state changes, route indicators and key stats without overwhelming a busy map view.</p></div>
+      <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10H24M18 4l6 6-6 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="card6 hi"><p class="lab">Solution</p><h3>Control without clutter</h3><p>Operators should feel in command without being bombarded when overseeing robots across a live warehouse floor.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s6 long" id="states">
+  <div class="c">
+    <p class="lab">Phase 01 · Transparency</p>
+    <h2 class="h2">Robot states &amp; navigation</h2>
+    <p class="p">A goal of the platform was to make it clear what the robots in the fleet are doing and whether they need assistance. To help with that, I designed how robot states show up on the map.</p>
+    <div class="two6 rv">
+      <figure><h3>Early brainstorm</h3><div class="frame6 zoomable" data-cap="Brainstorming how to show color, connection state, charge and other key robot info."><img src="images/pgux/brainstorm-sketches-for-robot-states.webp" alt="Brainstorm sketches for robot states"></div><figcaption class="cap6">I walked through every robot state and brainstormed how to display key information: color, connection state, charge, and what info is valuable to represent.</figcaption></figure>
+      <figure><h3>v1 to v2: state map</h3><div class="frame6 zoomable" data-cap="v1 used heavy color. v2 moved to quieter shape changes so state is noticeable without stealing focus."><img src="images/pgux/robot-state-map-before-and-after.webp" alt="Robot state map before and after"></div><figcaption class="cap6">I learned there was a sweet spot. A change should be apparent, but too much information was distracting inside a larger map. After feedback, I shifted to less color and more minimal changes.</figcaption></figure>
+    </div>
+    <div class="callout6 rv"><p class="lab">The insight</p><p>There is a <b>sweet spot</b>. Apparent enough to notice a state change. Quiet enough not to steal focus from the full fleet view.</p><p>Shifting from color emphasis to <b>shape signals</b> solved legibility without adding noise.</p></div>
+    <figure class="full6 rv"><h3 class="lab" style="margin-bottom:12px">Information hierarchy: robot card notes</h3><div class="frame6 zoomable" data-cap="Sorting must-have robot vitals from nice-to-haves."><img src="images/pgux/notes-on-robot-card-information-hierarch.webp" alt="Notes on robot card information hierarchy"></div></figure>
+  </div>
+</section>
+
+<section class="s6 tint6 long" id="routes">
+  <div class="c">
+    <p class="lab">Phase 01b · Navigation</p>
+    <h2 class="h2">Selecting work requests</h2>
+    <p class="p">We also wanted to show robots' routes from destination A to B. But the way the robots were configured, they don't have a fixed path from A to B, so we had to get creative.</p>
+    <div class="split6 rv">
+      <div><h3>The constraint that forced creativity</h3><p class="p">The initial design showed an intuitive, transparent path, but it didn't leave room for changing robot behavior. So I iterated on ways to convey that the path wasn't set in stone.</p></div>
+      <figure class="frame6 zoomable" data-cap="Work request flow sketches."><img src="images/pgux/work-request-flow-sketches.webp" alt="Work request flow sketches"></figure>
+    </div>
+    <figure class="full6 rv"><div class="frame6 zoomable" data-cap="1. The Flashlight  2. The Blur View  3. Blue Out the Area  4. Dashed and Connected Line with Waypoints"><img src="images/pgux/four-route-concepts.webp" alt="Four route visualization concepts"></div><figcaption class="cap6"><strong>4 route explorations:</strong> The Flashlight, Blur View, Blue Out the Area, and Dashed and Connected Line with Waypoints. We went with a variation of the fourth. Small changes to how information was displayed made it feasible for engineering while still fitting product needs.</figcaption></figure>
+    <div class="split6 rev rv">
+      <div><h3>Giving operators a path preview</h3><p class="p">The dashed line was paired with a Preview Path modal before task submission, so operators could review the planned route, add obstacles or adjust waypoints before committing.</p></div>
+      <figure class="frame6 zoomable" data-cap="Selected robot view with the projected path."><img src="images/pgux/selected-robot-view-with-projected-path.webp" alt="Selected robot view with projected path"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s6" id="bar">
+  <div class="c">
+    <p class="lab">Phase 02 · Main feature</p>
+    <h2 class="h2">Robot detail bar</h2>
+    <p class="p">The robot detail bar was the main feature I designed from scratch to final. The goal: view all the key data about each robot in one place.</p>
+    <div class="feat6">
+      <div class="card6 ft"><h3>Fleet at a glance</h3><p>Instantly see which robots are online, offline or flagged without clicking into each one.</p></div>
+      <div class="card6 ft"><h3>Task view by progress</h3><p>Changed the task view from a long list sorted only by state to one also sorted by task progress.</p></div>
+      <div class="card6 ft"><h3>Collapsible panel</h3><p>A bar that opens and closes depending on whether you need the information inside it.</p></div>
+    </div>
+    <div class="two6 rv long">
+      <figure><h3>What counts as key data?</h3><div class="frame6 zoomable" data-cap="Separating must-have vitals from nice-to-haves."><img src="images/pgux/notes-on-robot-card-information-hierarch.webp" alt="Robot card notes"></div><figcaption class="cap6">I started by gathering what would and wouldn't count as key information for the bottom bar, separating must-have vitals from nice-to-haves that would just add noise.</figcaption></figure>
+      <figure><h3>Lo-fi explorations</h3><div class="frame6 zoomable" data-cap="Open and collapsed bar explorations."><img src="images/pgux/lo-fi-wireframes-for-robot-bar.webp" alt="Lo-fi wireframes for robot bar"></div><figcaption class="cap6">Next I explored open and collapsed views of the bar. After a critique with the UX team, I removed the image from the card view and moved to high fidelity.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s6 tint6" id="final">
+  <div class="c">
+    <p class="lab">Final solutions</p>
+    <h2 class="h2">What shipped</h2>
+    <div class="split6 rv">
+      <div><h3 class="h3">Robot bar</h3><p class="p">Robots can be unpredictable. The robot bar lets users quickly see which robots are offline, online and other vital stats. It also shows the updated task view, now sorted by status, so users can navigate without getting lost in a never-ending to-do list.</p></div>
+      <figure class="zoomable blend" data-cap="Robot bar."><img src="images/pgux/robot-bar-ui.webp" alt="Robot Bar UI" style="width:100%;display:block"></figure>
+    </div>
+    <div class="split6 rev rv">
+      <div><h3 class="h3">Selected robot view</h3><p class="p">By selecting a robot on the map, users can quickly see what task it's doing, whether it's having issues, and a predicted route.</p></div>
+      <figure class="zoomable blend" data-cap="Selected robot view."><img src="images/pgux/selected-robot-view-ui.webp" alt="Selected Robot View UI" style="width:100%;display:block"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s6" id="learn">
+  <div class="c tk7">
+    <div>
+      <p class="lab">Takeaways</p>
+      <h2 class="h2">Takeaways &amp; reflections</h2>
+      <ol>
+        <li><b>It's better to do some things imperfectly.</b><span>Interning at Playground Global, I gained valuable experience and was continuously challenged. I learned that not everything needs to be done perfectly, especially when working with early-stage startups. If anything it's better not to be perfect and instead maximize your efficiency by utilizing your resources.</span></li>
+        <li><b>My passion for UX is never-ending.</b><span>Working at Playground Global was my first time immersing myself in HRI and user testing with 3D products. I learned that due to the infinite opportunities available, my passion for UX only grew stronger.</span></li>
+        <li><b>Gratitude for the experience.</b><span>Overall, I am incredibly thankful for my experience interning at Playground Global and can't wait for my next adventure in UX.</span></li>
+      </ol>
+    </div>
+    <figure class="rv"><img src="images/pgux/simran-holding-robust-ai-hackathon-troph.webp" alt="Simran holding Robust AI Hackathon trophies"><figcaption class="cap6">Winning People's Choice at the Robust AI Hackathon 2021, one of many unexpected moments from the Playground experience.</figcaption></figure>
+  </div>
+</section>
+
+<div class="zb" id="zb" hidden><div class="zb-card" role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" class="lb-x" aria-label="Close">×</button><img id="zbImg" alt=""><p id="zbCap"></p></div></div>
+
+</main>
+
+<div class="next-wrap">
+  <p class="next-label">Next case study</p>
+  <a class="next-card" href="samsung.html">
+    <div>
+      <p class="next-card-eyebrow">Samsung Research America</p>
+      <p class="next-card-title">Samsung Health Research Stack</p>
+      <p class="next-card-cta">View case study →</p>
+    </div>
+    <img loading="lazy" decoding="async" src="images/pgux/samsung.webp" alt="Samsung" onerror="this.parentElement.style.gridTemplateColumns='1fr'">
+  </a>
+</div>
+
+  <footer class="site-foot">
+    <div class="sf-inner">
+      <div>
+        <p class="sf-name">Simran Gunsi</p>
+        <p class="sf-note">Thanks for stopping by :)</p>
+      </div>
+      <div class="sf-links">
+        <a href="mailto:skgunsi@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://medium.com/@simrxnk" target="_blank" rel="noopener">Medium ↗</a>
+      </div>
+    </div>
+  </footer>
+<footer>
+  <div>
+    <p class="footer-label">Simran Gunsi</p>
+    <a href="mailto:skgunsi@gmail.com?subject=Reaching%20out%20from%20your%20portfolio&body=Hi%20Simran%2C%0A%0AWanted%20to%20reach%20out%20about%3A%0A%E2%80%94%20%5B%20%5D%20Job%20opportunity%0A%E2%80%94%20%5B%20%5D%20Freelance%20/%20collaboration%0A%E2%80%94%20%5B%20%5D%20A%20question%20about%20your%20work%0A%E2%80%94%20%5B%20%5D%20Just%20saying%20hi%0A%E2%80%94%20%5B%20%5D%20Nerd%20out%20about%20books%20or%20Lego%0A%0A" class="footer-email">skgunsi@gmail.com</a>
+  </div>
+  <div class="footer-right">
+    <p class="footer-note">Thanks for checking out my work 😊</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank">LinkedIn ↗</a>
+      <a href="https://medium.com/@simrxnk" target="_blank">Medium ↗</a>
+    </div>
+  </div>
+</footer>
+<script src="js/case-v2.js"></script>
+</body>
+</html>
