@@ -61,3 +61,13 @@ function cycle(){running=true;t.forEach(clearTimeout);f.classList.remove('go');s
     setTimeout(function(){if(vis)cycle();else running=false},8200)]}
 if(reduce){f.classList.add('go');set('done','Completed');return}
 new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!running)cycle()},{threshold:.3}).observe(f)})})();
+
+/* hero fleet7: slow loop */
+(function(){var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.fleet7').forEach(function(f){var inner=f.querySelector('.fleet7-in'),chip=f.querySelector('.f7-chip'),t=[],vis=false,running=false;
+function fit(){inner.style.transform='scale('+(f.clientWidth/945)+')'}fit();new ResizeObserver(fit).observe(f);
+function set(c,x){chip.className='f7-chip '+c;chip.textContent=x}
+function cycle(){running=true;t.forEach(clearTimeout);f.classList.remove('go');set('','Waiting 60s');
+ t=[setTimeout(function(){set('en','En route');f.classList.add('go')},2500),setTimeout(function(){set('done','Completed')},9700),setTimeout(function(){if(vis)cycle();else running=false},13500)]}
+if(reduce){f.classList.add('go');set('done','Completed');return}
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!running)cycle()},{threshold:.3}).observe(f)})})();
