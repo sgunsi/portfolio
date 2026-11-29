@@ -1172,6 +1172,32 @@ html,body,#page-content{background:#FFFFFF}
   .vt{grid-template-columns:1fr 1fr;gap:12px}.vt-card{padding:12px}
   .ppl6 li{grid-template-columns:1fr;gap:8px}
 }
+
+/* v7 */
+.hmw7{padding:0;height:240vh;background:#F5F7FB}
+.hmw7-pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;padding:84px 0 24px;box-sizing:border-box;overflow:hidden}
+.hmw7 .hmw{font-size:clamp(24px,2.8vw,36px);max-width:760px}
+.hmw7-stage{position:relative;flex:1;min-height:0;max-width:1100px;width:100%;margin:28px auto 0}
+#sift{position:absolute;inset:0;width:100%;height:100%}
+@media (max-width:900px){#sift{inset:0 0 auto 0;height:440px}}
+.hmw7-cap{position:absolute;bottom:34px;width:34%;text-align:center;transition:opacity .4s,transform .4s}
+.hmw7-cap[data-side="0"]{left:6%}.hmw7-cap[data-side="1"]{right:6%}
+.hmw7-cap h3{margin:0 0 6px;font-family:'Fraunces',serif;font-weight:360;font-size:26px;color:#2B2937}
+.hmw7-cap p{margin:0;font-size:15px;line-height:1.5;color:#4A4A52}
+.hmw7-cap.dim{opacity:.35;transform:scale(.97)}
+.hmw7-bar{position:absolute;left:50%;bottom:4px;width:160px;height:3px;margin-left:-80px;border-radius:9px;background:#E1DED6;overflow:hidden}
+.hmw7-bar i{display:block;height:100%;width:0;background:#2B2937}
+.vt-col{display:flex;flex-direction:column;gap:12px}
+.vt-col .vt-name{margin:0;font-size:15px;font-weight:600;color:#1C1C1C}
+.vt-card{padding:24px!important}
+.vt-card.mine::before{top:12px!important;left:auto!important;right:12px}
+.lb-card{width:min(400px,100%)!important}
+.lb-img{max-width:300px;margin:0 auto}
+.next-wrap{max-width:1040px!important;padding:56px 24px 0!important}
+.next-card{grid-template-columns:1fr 240px!important;gap:24px!important;padding:20px 24px!important}
+.next-card img{aspect-ratio:16/10!important}
+.next-card-title{font-size:22px!important;margin-bottom:6px!important}
+@media (max-width:900px){.hmw7{height:auto}.hmw7-pin{position:static;height:auto;padding:72px 0}.hmw7-stage{height:auto;flex:none;padding-top:440px}.hmw7-cap{position:static;width:auto;padding:0 24px;margin-top:14px}.hmw7-cap.dim{display:none}.hmw7-cap h3{font-size:22px}.hmw7-cap p{font-size:15px}.hmw7-bar{display:none}.next-card{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body class="case-page">
@@ -1265,11 +1291,17 @@ html,body,#page-content{background:#FFFFFF}
   </div>
 </section>
 
-<section class="s6 tint6" id="hmw">
-  <div class="c">
-    <p class="lab ctr">How might we</p>
-    <p class="hmw">How can we consolidate the data and help present the best filtering options based on the type of data?</p>
-    <img class="hmw-img" src="images/mode/framing-flow.webp" alt="Sifting through data: users are overwhelmed looking through data. New data filtering capabilities: allowing users more ways to transform and understand what's going on in their data.">
+<section class="s6 hmw7" id="hmw">
+  <div class="hmw7-pin">
+    <div class="c">
+      <p class="lab ctr">How might we</p>
+      <p class="hmw">How can we consolidate the data and help present the best filtering options based on the type of data?</p>
+    </div>
+    <div class="hmw7-stage"><canvas id="sift" aria-hidden="true"></canvas>
+      <div class="hmw7-cap" data-side="0"><h3>Sifting through data</h3><p>Users are <b>overwhelmed</b> looking through data and are unsure how to find more value in their findings.</p></div>
+      <div class="hmw7-cap" data-side="1"><h3>New data filtering capabilities</h3><p>Allowing users more ways to <b>transform</b> and <b>understand</b> what's going on in their data.</p></div>
+      <div class="hmw7-bar"><i id="siftBar"></i></div>
+    </div>
   </div>
 </section>
 
@@ -1335,8 +1367,8 @@ html,body,#page-content{background:#FFFFFF}
     <h2 class="h2">It came down to two main approaches</h2>
     <p class="p">After sharing these at a design review with mixed feedback, we ran user research for more input. Before you scroll on: which would you pick?</p>
     <div class="vt" id="vt">
-      <button type="button" class="vt-card" data-v="button"><span class="vt-name">Button approach</span><img src="images/mode/approach-1.webp" alt="Button approach: Edit date range button"><span class="vt-bar"><i></i></span><span class="vt-pct"></span></button>
-      <button type="button" class="vt-card" data-v="icon"><span class="vt-name">Icon approach</span><img src="images/mode/approach-2.webp" alt="Icon approach: calendar and slider icons"><span class="vt-bar"><i></i></span><span class="vt-pct"></span></button>
+      <div class="vt-col"><p class="vt-name">Button approach</p><button type="button" class="vt-card" data-v="button" aria-label="Pick the button approach"><img src="images/mode/approach-1.webp" alt="Button approach: Edit date range button"><span class="vt-bar"><i></i></span><span class="vt-pct"></span></button></div>
+      <div class="vt-col"><p class="vt-name">Icon approach</p><button type="button" class="vt-card" data-v="icon" aria-label="Pick the icon approach"><img src="images/mode/approach-2.webp" alt="Icon approach: calendar and slider icons"><span class="vt-bar"><i></i></span><span class="vt-pct"></span></button></div>
     </div>
     <p class="vt-you" id="vtBig" aria-live="polite"></p>
 
@@ -1514,6 +1546,33 @@ function closeLb(){lb.hidden=true;lastFocus&&lastFocus.focus()}
 lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.lb-x'))closeLb();var d=e.target.closest('.lb-nav button');if(d)openLb(li+(+d.dataset.d))});
 document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')openLb(li+1);if(e.key==='ArrowLeft')openLb(li-1)});
 
+
+/* ---------- sift visual ---------- */
+(function(){var cv=document.getElementById('sift');if(!cv)return;var ctx=cv.getContext('2d'),sec=document.getElementById('hmw'),bar=document.getElementById('siftBar'),caps=document.querySelectorAll('.hmw7-cap');
+var N=520,P=[],W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1),r=function(){return Math.random()};
+var COLS=4,COL=['#6E8BEF','#7FA6F5','#9AB8F7','#B9CCFA'];
+for(var i=0;i<N;i++){var a=r()*Math.PI*2,d=Math.pow(r(),.6);P.push({a:a,d:d,j:r(),keep:r()<.30,col:Math.floor(r()*COLS),row:0,ph:r()*6.28})}
+var rows=[0,0,0,0];P.forEach(function(p){if(p.keep)p.row=rows[p.col]++});
+function size(){var b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener('resize',size);
+var mob=matchMedia('(max-width:900px)'),t0=performance.now(),prog=0,shown=0;
+function target(){if(mob.matches){return Math.min(1,Math.max(0,(performance.now()-t0)/5000))}var b=sec.getBoundingClientRect(),span=b.height-innerHeight;return Math.min(1,Math.max(0,-b.top/span))}
+function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+var started=false;new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started){started=true;t0=performance.now()}},{threshold:.4}).observe(sec);
+function frame(now){prog=reduce?1:(started||!mob.matches?target():0);shown+=(prog-shown)*.12;var e=ease(Math.min(1,Math.max(0,(shown-.12)/.76)));
+ ctx.clearRect(0,0,W,H);var M=mob.matches,cx1=M?W*.5:W*.25,cy=M?H*.22:H*.42,R=M?Math.min(W*.36,H*.2):Math.min(W*.2,H*.36),cx2=M?W*.5:W*.75,base=M?H*.86:H*.70,colW=M?W*.07:Math.min(34,W*.035),gap=M?colW*1.25:colW*1.45,dot=Math.max(1.8,colW/5.2);
+ // network lines in chaos state
+ if(e<.6){ctx.strokeStyle='rgba(80,96,140,'+(0.10*(1-e/.6))+')';ctx.lineWidth=.6;ctx.beginPath();for(var k=0;k<160;k++){var p1=P[k],p2=P[(k*7+3)%N];var x1=cx1+Math.cos(p1.a)*p1.d*R,y1=cy+Math.sin(p1.a)*p1.d*R*.8,x2=cx1+Math.cos(p2.a)*p2.d*R,y2=cy+Math.sin(p2.a)*p2.d*R*.8;ctx.moveTo(x1,y1);ctx.lineTo(x2,y2)}ctx.stroke()}
+ // platform under columns
+ var pw=COLS*gap*2+40,pa=e;ctx.globalAlpha=pa;ctx.fillStyle='#F2B8D6';for(var L=0;L<3;L++){ctx.beginPath();var yy=base+10+L*7;ctx.moveTo(cx2-pw/2,yy);ctx.lineTo(cx2,yy-18);ctx.lineTo(cx2+pw/2,yy);ctx.lineTo(cx2,yy+18);ctx.closePath();ctx.fillStyle=L==0?'#F7CFE3':L==1?'#EFB3D1':'#E79BC1';ctx.fill()}ctx.globalAlpha=1;
+ // arrow
+ ctx.strokeStyle='rgba(43,41,55,'+(0.25+0.4*e)+')';ctx.lineWidth=1.5;if(M){var ay1=H*.44,ay2=H*.5;ctx.beginPath();ctx.moveTo(W/2,ay1);ctx.lineTo(W/2,ay2);ctx.moveTo(W/2-5,ay2-7);ctx.lineTo(W/2,ay2);ctx.lineTo(W/2+5,ay2-7);ctx.stroke()}else{var ax1=W*.47,ax2=W*.53,ay=cy;ctx.beginPath();ctx.moveTo(ax1,ay);ctx.lineTo(ax2,ay);ctx.moveTo(ax2-7,ay-5);ctx.lineTo(ax2,ay);ctx.lineTo(ax2-7,ay+5);ctx.stroke()}
+ for(var i=0;i<N;i++){var p=P[i],wob=(1-e)*3,x0=cx1+Math.cos(p.a+now/9000)*p.d*R+Math.sin(now/800+p.ph)*wob,y0=cy+Math.sin(p.a+now/9000)*p.d*R*.8+Math.cos(now/900+p.ph)*wob;
+  var x,y,al,c;if(p.keep){var colx=cx2+(p.col-(COLS-1)/2)*gap*2,perRow=4,rr=Math.floor(p.row/perRow),cc=p.row%perRow,tx=colx+(cc-1.5)*dot*2.3,ty=base-rr*dot*2.3;var k2=Math.min(1,Math.max(0,e*1.25-p.j*.25));x=x0+(tx-x0)*k2;y=y0+(ty-y0)*k2;al=.55+.45*k2;c=k2>.5?COL[p.col]:'#5A6B95'}else{x=x0+(e*30*(p.j-.5));y=y0+e*40*p.j;al=.55*(1-e);c='#5A6B95'}
+  if(al<.02)continue;ctx.globalAlpha=al;ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,p.keep&&e>.5?dot:1.8,0,6.283);ctx.fill()}
+ ctx.globalAlpha=Math.max(0,(e-.7)/.3);ctx.fillStyle='#4A4A52';ctx.font=(M?'500 10px':'500 12px')+' Inter,system-ui,sans-serif';ctx.textAlign='center';(M?['Set','Relative','Cascading','Relevant']:['Set dates','Relative dates','Cascading','Relevant values']).forEach(function(t,q){ctx.fillText(t,cx2+(q-(COLS-1)/2)*gap*2,base+(M?38:46))});ctx.globalAlpha=1;bar.style.width=(shown*100)+'%';caps[0].classList.toggle('dim',e>.5);caps[1].classList.toggle('dim',e<=.5);
+ requestAnimationFrame(frame)}
+requestAnimationFrame(frame)})();
 
 })();
 </script>
