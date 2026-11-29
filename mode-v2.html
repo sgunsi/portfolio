@@ -1399,6 +1399,26 @@ html,body,#page-content{background:#FFFFFF}
 .zb-card.proto .hero-panel>.np{flex:1;height:auto;border:0;border-radius:0;box-shadow:none}
 .zb-card.proto #zbCap b{color:#1C1C1C}
 .h9-fit::after{content:"⤢  Click to try it"!important}
+
+/* v14 demo */
+.hero-screen{position:relative}
+.hero-panel{display:flex;min-height:0;overflow:hidden}
+.hero-panel>.np{flex:1;height:auto!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.h9-fit .hero-panel{pointer-events:none}
+.fcur{position:absolute;left:0;top:0;z-index:20;pointer-events:none;opacity:0;transition:transform .7s cubic-bezier(.4,0,.2,1),opacity .4s;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.fcur i{position:absolute;left:-9px;top:-9px;width:22px;height:22px;border-radius:50%;background:rgba(88,92,230,.35);transform:scale(0);transition:transform .18s}
+.fcur.tap i{transform:scale(1.4)}
+.h9-fit::after{content:"⤢  Click to zoom in"!important}
+.ic-out{justify-content:flex-start!important;gap:4px}
+.ttl{position:relative;margin-top:16px;border-radius:10px;overflow:hidden;background:#FFF;border:1px solid #D6DEFC}
+.ttl img{display:block;width:100%}
+.ttl-mask{position:absolute;left:0;top:0;bottom:0;width:49%;}
+.ic-out .ttl-mask{width:72%}
+.ttl-mask{background:#FFF;opacity:1}
+.ttl.play .ttl-mask{animation:ttl 4.5s 0.4s ease-in-out infinite}
+@keyframes ttl{0%,15%{opacity:1}28%,78%{opacity:0}90%,100%{opacity:1}}
+.ttl-big{margin-top:0;border:0;border-radius:0}
+@media (prefers-reduced-motion:reduce){.ttl-mask{display:none}}
 </style>
 </head>
 <body class="case-page">
@@ -1538,7 +1558,7 @@ html,body,#page-content{background:#FFFFFF}
     <div class="ice">
       <h3 class="h3">Signalling which filters are "relevant"</h3>
       <p class="p">Cascading filters needed a visual cue so users knew this filter behaved differently. We explored five indicators.</p>
-      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><span class="ic-tag">Shipped, with a tooltip</span><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure><div class="ic-out"><p class="lab">Outcome</p><p>We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p></div></div>
+      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><span class="ic-tag">Shipped, with a tooltip</span><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure><div class="ic-out"><p class="lab">Outcome</p><p>We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p><div class="ttl"><img src="images/mode/tooltip-tight.webp" alt="Tooltip on the filter + link icon: this filter only shows relevant values based on other filter selections"><span class="ttl-mask"></span></div></div></div>
     </div>
   </div>
 </section>
@@ -1591,7 +1611,7 @@ html,body,#page-content{background:#FFFFFF}
       <div class="fin6-text"><h3 class="h3">Updated UI</h3><p class="p">Redesigned filters now match the product's visual and interaction patterns for seamless integration.</p></div>
     </div>
     <div class="fin6 rev">
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/relevant-values.webp" alt="Display relevant values tooltip"></figure>
+      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><div class="ttl ttl-big"><img src="images/mode/tooltip-crop.webp" alt="Display relevant values tooltip"><span class="ttl-mask"></span></div></figure>
       <div class="fin6-text"><h3 class="h3">Display relevant values</h3><p class="p">Users can dynamically adjust filters based on data point selections, giving business users the capabilities of the data analysts.</p></div>
     </div>
     <div class="fin6">
@@ -1775,10 +1795,39 @@ function buildNew(){
 }
 
 
-(function(){var f=document.getElementById('h9fit'),zb=document.getElementById('zb');if(!f)return;var card=zb.querySelector('.zb-card'),img=document.getElementById('zbImg'),cap=document.getElementById('zbCap'),win=f.querySelector('.h9-win'),home=win.parentNode,ph=document.createElement('div'),panel=win.querySelector('.hero-panel'),panelHTML=panel.innerHTML,last;
-function open(){last=document.activeElement;ph.style.height=win.offsetHeight+'px';home.insertBefore(ph,win);img.hidden=true;card.classList.add('mock','proto');card.insertBefore(win,cap);side=panel;side.innerHTML='';buildNew();cap.innerHTML='<b>Try it.</b> Open a filter, search, pick values or a relative date, then Apply Changes. Sample data.';zb.hidden=false;zb.querySelector('.lb-x').focus()}
-f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
-new MutationObserver(function(){if(zb.hidden&&card.classList.contains('proto')){home.insertBefore(win,ph);ph.remove();panel.innerHTML=panelHTML;card.classList.remove('mock','proto');img.hidden=false;applied=fresh();render();last&&last.focus()}}).observe(zb,{attributes:true,attributeFilter:['hidden']})})();
+
+/* ---------- hero auto demo ---------- */
+(function(){var f=document.getElementById('h9fit'),zb=document.getElementById('zb');if(!f)return;
+var win=f.querySelector('.h9-win'),scr=win.querySelector('.hero-screen'),panel=win.querySelector('.hero-panel'),card=zb.querySelector('.zb-card'),img=document.getElementById('zbImg'),cap=document.getElementById('zbCap'),home=win.parentNode,ph=document.createElement('div');
+side=panel;side.innerHTML='';buildNew();
+var cur=document.createElement('div');cur.className='fcur';cur.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 3l14 8-6 1.5L10 19z" fill="#1C1C1C" stroke="#FFF" stroke-width="1.5" stroke-linejoin="round"/></svg><i></i>';scr.appendChild(cur);
+var run=0,manual=false;function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function q(sel){return panel.querySelector(sel)}
+function k(){var r=win.getBoundingClientRect();return r.width/win.offsetWidth||1}
+async function move(el,id,dx,dy){if(id!==run)throw 0;var sr=scr.getBoundingClientRect(),r=el.getBoundingClientRect(),z=k();cur.style.transform='translate('+((r.left-sr.left+(dx==null?r.width*.6:dx))/z)+'px,'+((r.top-sr.top+(dy==null?r.height*.55:dy))/z)+'px)';await sleep(750);if(id!==run)throw 0}
+async function click(el,id){await move(el,id,el.tagName==='LABEL'?16:null);cur.classList.add('tap');await sleep(180);cur.classList.remove('tap');el.click();await sleep(350)}
+async function type(inp,txt,id){for(var i=1;i<=txt.length;i++){if(id!==run)throw 0;inp.value=txt.slice(0,i);inp.dispatchEvent(new Event('input',{bubbles:true}));await sleep(160)}}
+async function loop(){var id=++run;try{
+ applied=fresh();render();side.innerHTML='';buildNew();cur.style.opacity=1;await sleep(900);
+ var rf=q('.np-f[data-k="region_2"]');await click(rf.querySelector('.np-dd'),id);
+ await move(rf.querySelector('.np-search'),id);await type(rf.querySelector('.np-search'),'nap',id);await sleep(300);
+ await click(rf.querySelector('[data-all="region_2"]').parentNode,id);
+ await click(rf.querySelector('input[value="Napa"]').parentNode,id);await sleep(300);
+ await click(q('.np-apply'),id);await sleep(1600);
+ var df=q('.np-date');await click(df.querySelector('.np-dd'),id);await sleep(300);
+ await click(df.querySelector('input[value="past30"]').parentNode,id);await sleep(900);
+ await click(q('.np-apply'),id);await sleep(2600);
+ cur.style.opacity=0;await sleep(600);if(id===run&&!manual)loop()}catch(e){}}
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce)new IntersectionObserver(function(es){if(es[0].isIntersecting&&!manual&&!run)loop()},{threshold:.3}).observe(f);
+panel.addEventListener('pointerdown',function(e){if(!e.isTrusted||!card.contains(win))return;if(!manual){manual=true;run++;cur.style.opacity=0;cap.innerHTML='<b>Your turn.</b> Open a filter, search, pick values or a relative date, then Apply Changes. Sample data.'}},true);
+function open(){ph.style.height=win.offsetHeight*k()+'px';home.insertBefore(ph,win);img.hidden=true;card.classList.add('mock','proto');card.insertBefore(win,cap);cap.innerHTML='Watching the filters in action. <b>Click the panel to take over.</b> Sample data.';zb.hidden=false;zb.querySelector('.lb-x').focus();if(!reduce){manual=false;loop()}}
+f.addEventListener('click',function(e){if(e.isTrusted&&!card.contains(win))open()});f.addEventListener('keydown',function(e){if(e.target===f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open()}});
+new MutationObserver(function(){if(zb.hidden&&card.classList.contains('proto')){home.insertBefore(win,ph);ph.remove();card.classList.remove('mock','proto');img.hidden=false;manual=false;if(!reduce)loop();f.focus()}}).observe(zb,{attributes:true,attributeFilter:['hidden']});
+})();
+/* tooltip loops */
+document.querySelectorAll('.ttl').forEach(function(el){new IntersectionObserver(function(es){el.classList.toggle('play',es[0].isIntersecting)},{threshold:.4}).observe(el)});
+
 
 
 })();
