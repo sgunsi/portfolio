@@ -1233,6 +1233,38 @@ html,body,#page-content{background:#FFFFFF}
 .ice-out{margin-top:20px}
 .hmw7-cloud,.hmw7-stack{position:absolute;pointer-events:none;transition:opacity .2s}
 @media (max-width:900px){.ba5{grid-template-columns:1fr 1fr!important}}
+
+/* v10 */
+.h6{padding:128px 0 72px!important}
+.h9{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.h9-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.h9-brand{margin:0;display:flex;align-items:center;gap:10px;font-size:17px;color:#6B6A73}
+.h9-brand b{font-weight:700;color:#1C6B4B;letter-spacing:-.01em;font-size:20px}
+.h9-brand span{color:#D5D2CA}
+.h9 .h6-title{font-size:clamp(40px,4.8vw,64px);margin-top:20px}
+.h9 .meta6{grid-template-columns:auto auto;gap:18px 48px;margin:32px 0 0;padding-top:28px;border-top:1px solid #DFE2EA}
+.h9-art{position:relative;height:520px}
+.h9-glow{position:absolute;left:10%;right:0;top:15%;bottom:5%;border-radius:50%;background:radial-gradient(closest-side,rgba(198,240,105,.35),rgba(120,150,240,.18),transparent);filter:blur(10px)}
+.h9-panel{position:absolute;margin:0;right:4%;top:0;width:290px;border-radius:14px;overflow:hidden;background:#FFF;box-shadow:0 30px 70px rgba(30,40,80,.16),0 0 0 1px rgba(30,40,80,.06);animation:up4 1s .3s both}
+.h9-panel img,.h9-date{display:block;width:100%}
+.h9-date{position:absolute;left:0;bottom:30px;z-index:2;width:300px;border-radius:12px;box-shadow:0 24px 50px rgba(30,40,80,.14),0 0 0 1px rgba(30,40,80,.06);animation:up4 1s .55s both}
+.h9-nums{margin-top:64px!important;border-bottom:1px solid #DFE2EA;padding-bottom:28px}
+.fr8{display:grid;grid-template-columns:1fr 120px 1fr;gap:24px;align-items:center;margin-top:48px}
+.fr8-side{text-align:center}
+.fr8-side img{height:160px;object-fit:contain;width:auto;margin:0 auto 18px;mix-blend-mode:multiply;transition:transform .6s}
+.fr8-side h3{margin:0 0 8px;font-family:'Fraunces',serif;font-weight:360;font-size:26px;color:#2B2937}
+.fr8-side p{margin:0 auto;max-width:340px;font-size:15px;line-height:1.55;color:#4A4A52}
+.fr8-side h3{min-height:0}.fr8{align-items:start}.fr8-arrow{width:100%;height:20px;margin-top:70px}
+.fr8-arrow path{stroke-dasharray:140;stroke-dashoffset:140;transition:stroke-dashoffset 1s .3s}
+.fr8.in .fr8-arrow path{stroke-dashoffset:0}
+.fr8-cloud{opacity:.6;transition:opacity .8s!important}
+.fr8.in .fr8-cloud{opacity:.85}
+.fr8-stack{transform:translateY(10px)}
+.fr8.in .fr8-stack{animation:bob 4s 1s ease-in-out infinite;transform:none}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.fr8-side:hover img{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.fr8 *{animation:none!important;transition:none!important}.fr8-arrow path{stroke-dashoffset:0}}
+@media (max-width:900px){.h9{grid-template-columns:1fr}.h9-art{height:430px}.h9-panel{width:230px;right:0}.h9-date{width:230px}.fr8{grid-template-columns:1fr}.fr8-arrow{transform:rotate(90deg);width:80px;margin:0 auto}}
 </style>
 </head>
 <body class="case-page">
@@ -1261,30 +1293,29 @@ html,body,#page-content{background:#FFFFFF}
 
 <header class="h6" id="top">
   <div class="c">
-    <div class="h6-top">
-      <p class="lab">Mode + ThoughtSpot · Mode Report Filters</p>
-      <div class="tldr" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TL;DR</button></div>
+    <div class="h9">
+      <div class="h9-text">
+        <div class="h9-top"><p class="h9-brand"><b>Mode</b><span>|</span>Report Filters</p>
+          <div class="tldr" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TL;DR</button></div></div>
+        <h1 class="h6-title">Rethinking report filters</h1>
+        <p class="h6-lede">Helping business users easily navigate, refine and coordinate data insights in Mode, an analytics tool from ThoughtSpot.</p>
+        <dl class="meta6">
+          <div><dt>Role</dt><dd>Product Designer</dd></div>
+          <div><dt>Timeline</dt><dd>Aug 2023 – Jan 2024</dd></div>
+          <div><dt>Tools</dt><dd>Figma · FigJam</dd></div>
+          <div><dt>Team</dt><dd>1 PM · 1 Eng Manager · Engineers</dd></div>
+        </dl>
+      </div>
+      <div class="h9-art">
+        <div class="h9-glow"></div>
+        <img class="h9-date" src="images/mode/final-date.webp" alt="">
+        <figure class="h9-panel"><img src="images/mode/final-panel.webp" alt="The redesigned Mode report filter panel"></figure>
+      </div>
     </div>
-    <h1 class="h6-title">Rethinking report filters</h1>
-    <p class="h6-lede">Allowing users to easily navigate, refine and coordinate data insights.</p>
-    <div class="nums">
+    <div class="nums h9-nums">
       <div><b><span data-count="3.9" data-dec="1">3.9</span> → <span data-count="4.3" data-dec="1">4.3</span></b><span>user satisfaction score after launch (out of 5)</span></div>
       <div><b>Prevented churn</b><span>of a top customer by addressing key filtering pain points</span></div>
       <div><b>Set the pattern</b><span>for filter design that shipped across future reports</span></div>
-    </div>
-    <dl class="meta6">
-      <div><dt>Role</dt><dd>Product Designer</dd></div>
-      <div><dt>Timeline</dt><dd>Aug 2023 – Jan 2024 · 4 months</dd></div>
-      <div><dt>Team</dt><dd>1 PM · 1 Eng Manager · Engineers</dd></div>
-      <div><dt>Tools</dt><dd>Figma · FigJam</dd></div>
-    </dl>
-  </div>
-  <div class="c">
-    <div class="hc">
-      <figure class="hc-old"><span class="hc-tag">Before</span><img src="images/mode/old-filters.webp" alt="Original filter panel with long checkbox lists"></figure>
-      <figure class="hc-main"><span class="hc-tag hc-new">After</span><img src="images/mode/final-panel.webp" alt="Redesigned filter panel with relative dates and searchable dropdowns"></figure>
-      <figure class="hc-date"><img src="images/mode/final-date.webp" alt="Relative date filter: previous month to this week"></figure>
-      <figure class="hc-rv"><img src="images/mode/relevant-values-hd.webp" alt="Tooltip: this filter only shows relevant values based on other filter selections"></figure>
     </div>
   </div>
 </header>
@@ -1310,16 +1341,14 @@ html,body,#page-content{background:#FFFFFF}
   </div>
 </section>
 
-<section class="s6 hmw7" id="hmw">
-  <div class="hmw7-pin">
-    <div class="c">
-      <p class="lab ctr">How might we</p>
-      <p class="hmw">How can we consolidate the data and help present the best filtering options based on the type of data?</p>
-    </div>
-    <div class="hmw7-stage"><canvas id="sift" aria-hidden="true"></canvas>
-      <div class="hmw7-cap" data-side="0"><h3>Sifting through data</h3><p>Users are <b>overwhelmed</b> looking through data and are unsure how to find more value in their findings.</p></div>
-      <div class="hmw7-cap" data-side="1"><h3>New data filtering capabilities</h3><p>Allowing users more ways to <b>transform</b> and <b>understand</b> what's going on in their data.</p></div>
-      <div class="hmw7-bar"><i id="siftBar"></i></div>
+<section class="s6 tint6" id="hmw">
+  <div class="c">
+    <p class="lab ctr">How might we</p>
+    <p class="hmw">How can we consolidate the data and help present the best filtering options based on the type of data?</p>
+    <div class="fr8" id="fr8">
+      <div class="fr8-side"><img class="fr8-cloud" src="images/mode/cloud.webp" alt=""><h3>Sifting through data</h3><p>Users are <b>overwhelmed</b> looking through data and are unsure how to find more value in their findings.</p></div>
+      <svg class="fr8-arrow" viewBox="0 0 120 20" aria-hidden="true"><path d="M2 10H112M104 3l9 7-9 7" fill="none" stroke="#8A8892" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="fr8-side"><img class="fr8-stack" src="images/mode/stack.webp" alt=""><h3>New data filtering capabilities</h3><p>Allowing users more ways to <b>transform</b> and <b>understand</b> what's going on in their data.</p></div>
     </div>
   </div>
 </section>
@@ -1366,7 +1395,7 @@ html,body,#page-content{background:#FFFFFF}
         <h3 class="h3">Display relevant values</h3>
         <p class="p">Display relevant values filters dynamically adjust the available filter options based on the current data set, so users only see choices that are pertinent to their other filter selections. We did extensive whiteboarding and brainstorming to understand how the filters interact behind the scenes and decide what should or shouldn't be displayed to users.</p>
       </div>
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">FigJam</span></div><img src="images/mode/logic-flow-hd.webp" alt="Flow diagram of how cascading filters update each other"></figure>
+      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">FigJam</span></div><img src="images/mode/logic-flow.webp" alt="Flow diagram of how cascading filters update each other"></figure>
     </div>
     <div class="ice">
       <h3 class="h3">Signalling which filters are "relevant"</h3>
@@ -1382,7 +1411,7 @@ html,body,#page-content{background:#FFFFFF}
     <p class="lab">Exploration</p>
     <h2 class="h2">And then we iterated, iterated, iterated</h2>
     <p class="p">28 versions of the date filter, each tagged with what worked and what didn't. Click any version to enlarge it. <span class="chip" id="wallCount">0 of 28 explored</span></p>
-    <div class="wall" id="wallGrid"><img src="images/mode/iterations-hd.webp" alt="Grid of 28 date filter explorations with notes"></div>
+    <div class="wall" id="wallGrid"><img src="images/mode/iterations.webp" alt="Grid of 28 date filter explorations with notes"></div>
   </div>
 </section>
 
@@ -1425,7 +1454,7 @@ html,body,#page-content{background:#FFFFFF}
       <div class="fin6-text"><h3 class="h3">Updated UI</h3><p class="p">Redesigned filters now match the product's visual and interaction patterns for seamless integration.</p></div>
     </div>
     <div class="fin6 rev">
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/relevant-values-hd.webp" alt="Display relevant values tooltip"></figure>
+      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><img src="images/mode/relevant-values.webp" alt="Display relevant values tooltip"></figure>
       <div class="fin6-text"><h3 class="h3">Display relevant values</h3><p class="p">Users can dynamically adjust filters based on data point selections, giving business users the capabilities of the data analysts.</p></div>
     </div>
     <div class="fin6">
@@ -1561,8 +1590,8 @@ vt.addEventListener('click',function(e){var card=e.target.closest('.vt-card');if
   document.getElementById('vtBig').textContent=pick==='button'?'You agreed with 4 of 6 users, and with what shipped.':'You sided with 2 of 6 users. We shipped the button.';});
 /* ---------- iteration wall ---------- */
 var NOTES={'0,0':['g','Saves a lot of space that can be redundant with callouts, but could be difficult for date edits'],'1,1':['r','Reuses the dropdown pattern already used'],'1,2':['g','Allows easy date editing but also more complex edits as well'],'0,5':['g','Allows easy date editing but also more complex edits as well'],'1,4':['r','A lot of empty space + redundancy'],'1,6':['r','Introduces a new callout text pattern that\'s not found here'],'2,2':['g','Redundant for complex edits but easy to parse for standard dates'],'3,0':['r','A lot of empty space + redundancy'],'3,2':['r','Introduces a new callout text pattern that\'s not found here'],'2,4':['g','Redundant for complex edits but easy to parse for standard dates'],'2,5':['r','Hard to read callout text under inputs']};
-var XS=[0,534,1136,1711,2285,2859,3433,3964],YS=[0,505,1105,1655,2150],grid=document.getElementById('wallGrid'),seen=new Set(),tiles=[],lb=document.getElementById('lb'),li=0,lastFocus=null;
-for(var r=0;r<4;r++)for(var c=0;c<7;c++){(function(r,c){var i=r*7+c,b=document.createElement('button');b.type='button';b.className='wall-t';b.style.cssText='left:'+(XS[c]/3964*100)+'%;top:'+(YS[r]/2150*100)+'%;width:'+((XS[c+1]-XS[c])/3964*100)+'%;height:'+((YS[r+1]-YS[r])/2150*100)+'%';b.setAttribute('aria-label','Version '+(i+1));b.addEventListener('click',function(){openLb(i)});grid.appendChild(b);tiles.push(b)})(r,c)}
+var TX=[9,159,308,458,606,751,899],TY=[12,142,295,440],grid=document.getElementById('wallGrid'),seen=new Set(),tiles=[],lb=document.getElementById('lb'),li=0,lastFocus=null;
+for(var r=0;r<4;r++)for(var c=0;c<7;c++){(function(r,c){var i=r*7+c,b=document.createElement('button');b.type='button';b.className='wall-t';b.style.cssText='left:'+(TX[c]/1056*100)+'%;top:'+(TY[r]/592*100)+'%;width:'+(148/1056*100)+'%;height:'+(148/592*100)+'%';b.setAttribute('aria-label','Version '+(i+1));b.addEventListener('click',function(){openLb(i)});grid.appendChild(b);tiles.push(b)})(r,c)}
 function openLb(i){li=(i+28)%28;var r=Math.floor(li/7),c=li%7,n=NOTES[r+','+c];seen.add(li);tiles[li].classList.add('seen');document.getElementById('wallCount').textContent=seen.size===28?'All 28 explored ✓':seen.size+' of 28 explored';
   document.getElementById('lbN').textContent='Version '+(li+1)+' of 28';document.getElementById('lbImg').innerHTML='<img src="images/mode/iter/v'+String(li+1).padStart(2,'0')+'.webp" alt="Date filter version '+(li+1)+'">';
   var note=document.getElementById('lbNote');note.className='lb-note'+(n?' '+n[0]:'');note.textContent=n?n[1]:'No notes on this one, just another way in.';
@@ -1572,31 +1601,7 @@ lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.lb-
 document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')openLb(li+1);if(e.key==='ArrowLeft')openLb(li-1)});
 
 
-/* ---------- sift visual ---------- */
-(function(){var cv=document.getElementById('sift');if(!cv)return;var ctx=cv.getContext('2d'),sec=document.getElementById('hmw'),caps=document.querySelectorAll('.hmw7-cap');
-var cloud=new Image(),stack=new Image();cloud.src='images/mode/cloud.webp';stack.src='images/mode/stack.webp';
-var N=260,P=[],W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1),r=Math.random;
-for(var i=0;i<N;i++){var a=r()*6.283,d=Math.pow(r(),.7);P.push({a:a,d:d,j:r(),tx:r(),ty:r(),ph:r()*6.28,c:['#5B79C9','#7FA0E8','#8FB2F2','#B6C9F6'][i%4]})}
-function size(){var bb=cv.getBoundingClientRect();W=bb.width;H=bb.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
-size();addEventListener('resize',size);
-var mob=matchMedia('(max-width:900px)'),t0=0,started=false,shown=0;
-new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started){started=true;t0=performance.now()}},{threshold:.35}).observe(sec);
-function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
-function frame(now){var prog=reduce?1:(started?Math.min(1,Math.max(0,(now-t0-500)/3400)):0);shown+=(prog-shown)*.1;var e=ease(shown);
- ctx.clearRect(0,0,W,H);var M=mob.matches;
- var cs=M?Math.min(W*.8,H*.42):Math.min(W*.36,H*.72),cx=M?W/2:W*.26,cy=M?H*.24:H*.42;
- var ss=M?Math.min(W*.6,H*.4):Math.min(W*.3,H*.66),sx=M?W/2:W*.74,sy=M?H*.74:H*.42;
- if(cloud.complete&&cloud.naturalWidth){var ch=cs*cloud.naturalHeight/cloud.naturalWidth;ctx.globalAlpha=1-.8*e;ctx.drawImage(cloud,cx-cs/2,cy-ch/2,cs,ch)}
- if(stack.complete&&stack.naturalWidth){ctx.globalAlpha=Math.max(0,(e-.55)/.45);var k=.9+.1*ctx.globalAlpha;ctx.drawImage(stack,sx-ss*k/2,sy-ss*k/2,ss*k,ss*k)}
- ctx.globalAlpha=.25+.4*e;ctx.strokeStyle='#2B2937';ctx.lineWidth=1.5;ctx.beginPath();
- if(M){ctx.moveTo(W/2,H*.47);ctx.lineTo(W/2,H*.53);ctx.moveTo(W/2-5,H*.53-7);ctx.lineTo(W/2,H*.53);ctx.lineTo(W/2+5,H*.53-7)}else{ctx.moveTo(W*.47,cy);ctx.lineTo(W*.53,cy);ctx.moveTo(W*.53-7,cy-5);ctx.lineTo(W*.53,cy);ctx.lineTo(W*.53-7,cy+5)}ctx.stroke();
- for(var i=0;i<N;i++){var p=P[i],x0=cx+Math.cos(p.a)*p.d*cs*.34,y0=cy+Math.sin(p.a)*p.d*cs*.26,tx=sx+(p.tx-.5)*ss*.55,ty=sy+(p.ty-.6)*ss*.5;
-  var k2=Math.min(1,Math.max(0,e*1.35-p.j*.35)),arc=Math.sin(k2*3.1416)*(M?30:60)*(p.j-.5);
-  var x=x0+(tx-x0)*k2+(M?arc:0),y=y0+(ty-y0)*k2+(M?0:arc);
-  var al=Math.sin(k2*3.1416)*.9;if(al<.03)continue;ctx.globalAlpha=al;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(x,y,2.6,0,6.283);ctx.fill()}
- ctx.globalAlpha=1;caps[0].classList.toggle('dim',e>.5);caps[1].classList.toggle('dim',e<=.5);
- requestAnimationFrame(frame)}
-requestAnimationFrame(frame)})();
+new IntersectionObserver(function(es){if(es[0].isIntersecting)document.getElementById('fr8').classList.add('in')},{threshold:.4}).observe(document.getElementById('fr8'));
 
 })();
 </script>
