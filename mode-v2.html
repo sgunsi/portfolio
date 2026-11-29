@@ -1419,6 +1419,51 @@ html,body,#page-content{background:#FFFFFF}
 @keyframes ttl{0%,15%{opacity:1}28%,78%{opacity:0}90%,100%{opacity:1}}
 .ttl-big{margin-top:0;border:0;border-radius:0}
 @media (prefers-reduced-motion:reduce){.ttl-mask{display:none}}
+
+/* v15 real panel */
+.rp{flex:1;display:flex;flex-direction:column;background:#FFF;font:13px/1.4 Inter,system-ui,sans-serif;color:#1F1F23;min-height:0}
+.rp-top{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:10px 12px;border-bottom:1px solid #EFEFEF}
+.rp-add{display:inline-flex;align-items:flex-start;color:#55555C}.rp-add b{color:#7CC243;font-size:13px;line-height:.6;margin-left:-2px}
+.rp-hide{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid #DDD;border-radius:999px;font-weight:600;font-size:12.5px}
+.rp-body{flex:1;overflow:hidden;padding:4px 14px}
+.rp-f{padding:12px 0;border-bottom:1px solid #EAEAEA}
+.rp-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.rp-h b{font-weight:600;font-size:13.5px}
+.rp-lk{display:inline-flex;align-items:center;gap:5px;color:#1F1F23}
+.rp-se{margin:0 0 8px;font-size:13px;line-height:1.5}
+.rp-range{margin:0 0 8px;padding:9px 11px;border-radius:8px;background:#F4F4F2;font-size:12px;line-height:1.45;color:#3A3A40}
+.rp-btn{width:100%;border:1px solid #D9D9D9;background:#FFF;border-radius:8px;padding:7px 10px;font:600 12.5px Inter,sans-serif;color:#1F1F23;cursor:pointer}
+.rp-opts{max-height:0;overflow:hidden;transition:max-height .35s}
+.rp-date.open .rp-opts{max-height:140px;margin-top:6px}
+.rp-opts label,.rp-list label{display:flex;align-items:center;gap:8px;padding:3px 2px;cursor:pointer;font-size:13px}
+.rp input[type=checkbox],.rp input[type=radio]{margin:0;width:14px;height:14px;accent-color:#6B6A73}
+.rp-search{display:flex;align-items:center;border:1px solid #D9D9D9;border-radius:8px;padding:0 9px;margin-bottom:6px}
+.rp-search input{flex:1;border:0;outline:0;padding:7px 0;font:13px Inter,sans-serif;background:transparent;min-width:0}
+.rp-list{max-height:122px;overflow:hidden}
+.rp-count{margin:6px 0 0;padding:7px;border-radius:7px;background:#F4F4F2;text-align:center;font-size:12.5px}
+.rp-dd{display:flex;justify-content:space-between;align-items:center;border:1px solid #D9D9D9;border-radius:8px;padding:7px 10px}
+.rp-dd i{font-style:normal;color:#55555C;font-size:11px}
+.rp-bot{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-top:1px solid #EAEAEA}
+.rp-bot .rp-btn{width:auto}
+.rp-apply{background:#C6F069!important;border-color:#B4DC5A!important}
+.zb-card.proto .hero-panel>.rp{pointer-events:auto}
+.zb-card.proto .rp-list{overflow:auto}
+.tt5{display:flex;align-items:flex-start;gap:0;padding:18px 16px;background:#FFF;border:1px solid #D6DEFC;border-radius:10px;margin-top:16px}
+.tt5-bubble{position:relative;flex:0 0 52%;padding:10px 12px;border-radius:6px;background:#3A3A3C;color:#FFF;font-size:12.5px;line-height:1.4;text-align:center;margin-top:2px}
+.tt5-bubble::after{content:"";position:absolute;right:-6px;top:14px;border:6px solid transparent;border-left-color:#3A3A3C;border-right:0}
+.tt5-field{flex:1;margin-left:14px;min-width:0}
+.tt5-field p{display:flex;align-items:center;gap:5px;margin:4px 0 8px;font-size:13px;font-weight:600;color:#1F1F23}
+.tt5-ic{display:inline-flex;padding:3px;border-radius:50%;background:rgba(88,92,230,.18);color:#3A3A40}
+.tt5-dd{display:flex;justify-content:space-between;align-items:center;border:1px solid #D9D9D9;border-radius:8px;padding:6px 9px;font-size:12.5px;white-space:nowrap;overflow:hidden}
+.tt5-dd i{font-style:normal;color:#55555C;font-size:10px;margin-left:6px}
+.tt5-big{margin:0;border:0;border-radius:0;padding:28px 26px}
+.tt5-big .tt5-bubble{font-size:14px;padding:12px 16px}
+.tt5-big .tt5-field p{font-size:14px}.tt5-big .tt5-dd{font-size:13.5px;padding:8px 11px}
+
+.ic-out .tt5{flex-direction:column-reverse;align-items:stretch;padding:14px}
+.ic-out .tt5-field{margin:0 0 12px}
+.ic-out .tt5-bubble{flex:none;margin:0}
+.ic-out .tt5-bubble::after{right:auto;left:22px;top:-6px;border:6px solid transparent;border-bottom-color:#3A3A3C;border-top:0}
 </style>
 </head>
 <body class="case-page">
@@ -1558,7 +1603,7 @@ html,body,#page-content{background:#FFFFFF}
     <div class="ice">
       <h3 class="h3">Signalling which filters are "relevant"</h3>
       <p class="p">Cascading filters needed a visual cue so users knew this filter behaved differently. We explored five indicators.</p>
-      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><span class="ic-tag">Shipped, with a tooltip</span><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure><div class="ic-out"><p class="lab">Outcome</p><p>We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p><div class="ttl"><img src="images/mode/tooltip-tight.webp" alt="Tooltip on the filter + link icon: this filter only shows relevant values based on other filter selections"><span class="ttl-mask"></span></div></div></div>
+      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><span class="ic-tag">Shipped, with a tooltip</span><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure><div class="ic-out"><p class="lab">Outcome</p><p>We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p><div class="tt5" role="img" aria-label="Tooltip on the filter + link icon: this filter only shows relevant values based on other filter selections"><div class="tt5-bubble">This filter only shows relevant values based on other filter selections</div><div class="tt5-field"><p><span class="tt5-ic"><svg viewBox="0 0 18 16" width="16" height="15"><path d="M1.5 3h10l-4 4.6V12l-2.4-1.2V7.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M12.5 2.2l1.2-1.2a1.6 1.6 0 012.3 2.3l-1.2 1.2M14.3 5.3l-.9.9a1.6 1.6 0 01-2.3-2.3l.9-.9" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg></span>Reviewer</p><div class="tt5-dd">3 relevant reviewers<i>▾</i></div></div></div></div></div>
     </div>
   </div>
 </section>
@@ -1611,7 +1656,7 @@ html,body,#page-content{background:#FFFFFF}
       <div class="fin6-text"><h3 class="h3">Updated UI</h3><p class="p">Redesigned filters now match the product's visual and interaction patterns for seamless integration.</p></div>
     </div>
     <div class="fin6 rev">
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><div class="ttl ttl-big"><img src="images/mode/tooltip-crop.webp" alt="Display relevant values tooltip"><span class="ttl-mask"></span></div></figure>
+      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span></div><div class="tt5 tt5-big" role="img" aria-label="Tooltip on the filter + link icon: this filter only shows relevant values based on other filter selections"><div class="tt5-bubble">This filter only shows relevant values based on other filter selections</div><div class="tt5-field"><p><span class="tt5-ic"><svg viewBox="0 0 18 16" width="16" height="15"><path d="M1.5 3h10l-4 4.6V12l-2.4-1.2V7.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M12.5 2.2l1.2-1.2a1.6 1.6 0 012.3 2.3l-1.2 1.2M14.3 5.3l-.9.9a1.6 1.6 0 01-2.3-2.3l.9-.9" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg></span>Reviewer</p><div class="tt5-dd">3 relevant reviewers<i>▾</i></div></div></div></figure>
       <div class="fin6-text"><h3 class="h3">Display relevant values</h3><p class="p">Users can dynamically adjust filters based on data point selections, giving business users the capabilities of the data analysts.</p></div>
     </div>
     <div class="fin6">
@@ -1796,37 +1841,59 @@ function buildNew(){
 
 
 
-/* ---------- hero auto demo ---------- */
+/* ---------- hero auto demo (matches shipped UI) ---------- */
+var FUN='<svg viewBox="0 0 16 16" width="13" height="13"><path d="M2 3h12l-4.6 5.4V13l-2.8-1.4V8.4z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>';
+var GEAR='<svg viewBox="0 0 16 16" width="15" height="15"><circle cx="8" cy="8" r="2.2" fill="none" stroke="#8A8892" stroke-width="1.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4" stroke="#8A8892" stroke-width="1.2" stroke-linecap="round"/></svg>';
+var LINKF='<svg viewBox="0 0 18 16" width="15" height="14"><path d="M1.5 3h10l-4 4.6V12l-2.4-1.2V7.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M12.5 2.2l1.2-1.2a1.6 1.6 0 012.3 2.3l-1.2 1.2M14.3 5.3l-.9.9a1.6 1.6 0 01-2.3-2.3l.9-.9" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>';
+function buildReal(){
+  pend=clone(applied);
+  var h='<div class="rp"><div class="rp-top"><span class="rp-add">'+FUN+'<b>+</b></span><span class="rp-hide">'+FUN+' Hide Report Filters</span></div><div class="rp-body">';
+  h+='<div class="rp-f rp-date"><div class="rp-h"><b>Review date</b>'+GEAR+'</div><p class="rp-se"></p><p class="rp-range"></p><button type="button" class="rp-btn rp-edit">Edit date filter</button><div class="rp-opts">'+Object.keys(DATES).map(function(m){return '<label><input type="radio" name="rpd" value="'+m+'"><span>'+DATES[m][0]+'</span></label>'}).join('')+'</div></div>';
+  h+='<div class="rp-f rp-reg"><div class="rp-h"><b>Region</b>'+GEAR+'</div><div class="rp-search"><input type="text" placeholder="Search..." aria-label="Search regions"><svg viewBox="0 0 16 16" width="14" height="14"><circle cx="7" cy="7" r="4.5" fill="none" stroke="#55555C" stroke-width="1.4"/><path d="M10.5 10.5l3 3" stroke="#55555C" stroke-width="1.4" stroke-linecap="round"/></svg></div><div class="rp-list"><label class="rp-all"><input type="checkbox" data-all="region_2"><span>Select all</span></label>'+D.region_2.map(function(v){return '<label><input type="checkbox" value="'+esc(v)+'"><span>'+esc(v)+'</span></label>'}).join('')+'</div><p class="rp-count"></p></div>';
+  h+='<div class="rp-f rp-rev"><div class="rp-h"><b class="rp-lk">'+LINKF+' Reviewer</b>'+GEAR+'</div><div class="rp-dd"><span></span><i>▾</i></div></div>';
+  side.innerHTML=h+'</div><div class="rp-bot"><button type="button" class="rp-btn">Set as Default</button><button type="button" class="rp-btn rp-apply">Apply Changes</button></div></div>';
+  var p=side.firstChild,reg=p.querySelector('.rp-reg');
+  function rel(){var x=new Set();filt(pend,'rev').forEach(function(w){x.add(w.h)});return x}
+  function syncDate(){var m=pend.date.mode==='set'?'all':pend.date.mode,rg=DATES[m];p.querySelector('.rp-se').innerHTML=m==='all'?'Start: Jul 1, 2023<br>End: Today':m==='prevmonth'?'Start: Previous month<br>End: This week':(m==='past7'?'Start: 7 days ago':'Start: 30 days ago')+'<br>End: Today';p.querySelector('.rp-range').textContent='This will display data from '+md(rg[1])+', '+rg[1].getFullYear()+' 12:00am to '+md(rg[2])+', '+rg[2].getFullYear()+' 11:59pm.';p.querySelectorAll('.rp-opts input').forEach(function(r){r.checked=r.value===m})}
+  function syncReg(){var q=reg.querySelector('.rp-search input').value.toLowerCase(),n=pend.region_2.size,t=D.region_2.length;reg.querySelectorAll('.rp-list label:not(.rp-all)').forEach(function(l){var v=l.querySelector('input').value;l.querySelector('input').checked=pend.region_2.has(v);l.style.display=v.toLowerCase().indexOf(q)>-1?'':'none'});reg.querySelector('[data-all]').checked=n===t;reg.querySelector('.rp-count').textContent=n+' of '+t+' selected';var r=rel(),rv=pend.taster_twitter_handle;p.querySelector('.rp-rev .rp-dd span').textContent=r.size<D.taster_twitter_handle.length?r.size+' relevant reviewers':'All selected'}
+  syncDate();syncReg();
+  p.querySelector('.rp-edit').addEventListener('click',function(){p.querySelector('.rp-date').classList.toggle('open')});
+  p.querySelectorAll('.rp-opts input').forEach(function(r){r.addEventListener('change',function(){pend.date.mode=r.value;syncDate()})});
+  reg.querySelector('.rp-search input').addEventListener('input',syncReg);
+  reg.addEventListener('change',function(e){var c=e.target;if(c.dataset.all){pend.region_2=c.checked?new Set(D.region_2):new Set()}else if(c.type==='checkbox'){c.checked?pend.region_2.add(c.value):pend.region_2.delete(c.value)}syncReg()});
+  p.querySelector('.rp-apply').addEventListener('click',function(){p.querySelector('.rp-date').classList.remove('open');applied=clone(pend);render()});
+}
 (function(){var f=document.getElementById('h9fit'),zb=document.getElementById('zb');if(!f)return;
 var win=f.querySelector('.h9-win'),scr=win.querySelector('.hero-screen'),panel=win.querySelector('.hero-panel'),card=zb.querySelector('.zb-card'),img=document.getElementById('zbImg'),cap=document.getElementById('zbCap'),home=win.parentNode,ph=document.createElement('div');
-side=panel;side.innerHTML='';buildNew();
+side=panel;buildReal();
 var cur=document.createElement('div');cur.className='fcur';cur.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 3l14 8-6 1.5L10 19z" fill="#1C1C1C" stroke="#FFF" stroke-width="1.5" stroke-linejoin="round"/></svg><i></i>';scr.appendChild(cur);
-var run=0,manual=false;function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+var run=0,manual=false,vis=false;function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
 function q(sel){return panel.querySelector(sel)}
 function k(){var r=win.getBoundingClientRect();return r.width/win.offsetWidth||1}
-async function move(el,id,dx,dy){if(id!==run)throw 0;var sr=scr.getBoundingClientRect(),r=el.getBoundingClientRect(),z=k();cur.style.transform='translate('+((r.left-sr.left+(dx==null?r.width*.6:dx))/z)+'px,'+((r.top-sr.top+(dy==null?r.height*.55:dy))/z)+'px)';await sleep(750);if(id!==run)throw 0}
-async function click(el,id){await move(el,id,el.tagName==='LABEL'?16:null);cur.classList.add('tap');await sleep(180);cur.classList.remove('tap');el.click();await sleep(350)}
-async function type(inp,txt,id){for(var i=1;i<=txt.length;i++){if(id!==run)throw 0;inp.value=txt.slice(0,i);inp.dispatchEvent(new Event('input',{bubbles:true}));await sleep(160)}}
+async function move(el,id,dx){while(!vis&&!card.contains(win)){await sleep(300);if(id!==run)throw 0}if(id!==run)throw 0;var sr=scr.getBoundingClientRect(),r=el.getBoundingClientRect(),z=k();cur.style.transform='translate('+((r.left-sr.left+(dx==null?r.width*.55:dx))/z)+'px,'+((r.top-sr.top+r.height*.55)/z)+'px)';await sleep(800);if(id!==run)throw 0}
+async function tap(el,id,dx,act){await move(el,id,dx);cur.classList.add('tap');await sleep(170);cur.classList.remove('tap');act();await sleep(380)}
+function press(b){b.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
+function check(inp,val){inp.checked=val;inp.dispatchEvent(new Event('change',{bubbles:true}))}
+async function type(inp,txt,id){for(var i=1;i<=txt.length;i++){if(id!==run)throw 0;inp.value=txt.slice(0,i);inp.dispatchEvent(new Event('input',{bubbles:true}));await sleep(170)}}
 async function loop(){var id=++run;try{
- applied=fresh();render();side.innerHTML='';buildNew();cur.style.opacity=1;await sleep(900);
- var rf=q('.np-f[data-k="region_2"]');await click(rf.querySelector('.np-dd'),id);
- await move(rf.querySelector('.np-search'),id);await type(rf.querySelector('.np-search'),'nap',id);await sleep(300);
- await click(rf.querySelector('[data-all="region_2"]').parentNode,id);
- await click(rf.querySelector('input[value="Napa"]').parentNode,id);await sleep(300);
- await click(q('.np-apply'),id);await sleep(1600);
- var df=q('.np-date');await click(df.querySelector('.np-dd'),id);await sleep(300);
- await click(df.querySelector('input[value="past30"]').parentNode,id);await sleep(900);
- await click(q('.np-apply'),id);await sleep(2600);
+ applied=fresh();render();buildReal();cur.style.opacity=1;await sleep(900);
+ var reg=q('.rp-reg'),si=reg.querySelector('.rp-search input');await tap(si,id,40,function(){});await type(si,'nap',id);await sleep(350);
+ var all=reg.querySelector('[data-all]');await tap(all.parentNode,id,8,function(){check(all,false)});
+ var napa=reg.querySelector('input[value="Napa"]');await tap(napa.parentNode,id,8,function(){check(napa,true)});await sleep(300);
+ await tap(q('.rp-apply'),id,null,function(){press(q('.rp-apply'))});await sleep(1700);
+ await tap(q('.rp-edit'),id,null,function(){press(q('.rp-edit'))});await sleep(300);
+ var r30=q('.rp-opts input[value="past30"]');await tap(r30.parentNode,id,8,function(){check(r30,true)});await sleep(900);
+ await tap(q('.rp-apply'),id,null,function(){press(q('.rp-apply'))});await sleep(2800);
  cur.style.opacity=0;await sleep(600);if(id===run&&!manual)loop()}catch(e){}}
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!reduce)new IntersectionObserver(function(es){if(es[0].isIntersecting&&!manual&&!run)loop()},{threshold:.3}).observe(f);
-panel.addEventListener('pointerdown',function(e){if(!e.isTrusted||!card.contains(win))return;if(!manual){manual=true;run++;cur.style.opacity=0;cap.innerHTML='<b>Your turn.</b> Open a filter, search, pick values or a relative date, then Apply Changes. Sample data.'}},true);
-function open(){ph.style.height=win.offsetHeight*k()+'px';home.insertBefore(ph,win);img.hidden=true;card.classList.add('mock','proto');card.insertBefore(win,cap);cap.innerHTML='Watching the filters in action. <b>Click the panel to take over.</b> Sample data.';zb.hidden=false;zb.querySelector('.lb-x').focus();if(!reduce){manual=false;loop()}}
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!manual&&!run&&!reduce)loop()},{threshold:.3}).observe(f);
+panel.addEventListener('pointerdown',function(e){if(!e.isTrusted||!card.contains(win))return;if(!manual){manual=true;run++;cur.style.opacity=0;cap.innerHTML='<b>Your turn.</b> Search regions, pick values, edit the date filter, then Apply Changes. Sample data.'}},true);
+function open(){ph.style.height=win.offsetHeight*k()+'px';home.insertBefore(ph,win);img.hidden=true;card.classList.add('mock','proto');card.insertBefore(win,cap);cap.innerHTML='Watching the filters in action. <b>Click the panel to take over.</b> Sample data.';zb.hidden=false;zb.querySelector('.lb-x').focus({preventScroll:true});if(!reduce){manual=false;loop()}}
 f.addEventListener('click',function(e){if(e.isTrusted&&!card.contains(win))open()});f.addEventListener('keydown',function(e){if(e.target===f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open()}});
-new MutationObserver(function(){if(zb.hidden&&card.classList.contains('proto')){home.insertBefore(win,ph);ph.remove();card.classList.remove('mock','proto');img.hidden=false;manual=false;if(!reduce)loop();f.focus()}}).observe(zb,{attributes:true,attributeFilter:['hidden']});
+new MutationObserver(function(){if(zb.hidden&&card.classList.contains('proto')){home.insertBefore(win,ph);ph.remove();card.classList.remove('mock','proto');img.hidden=false;manual=false;if(!reduce)loop();f.focus({preventScroll:true})}}).observe(zb,{attributes:true,attributeFilter:['hidden']});
 })();
 /* tooltip loops */
-document.querySelectorAll('.ttl').forEach(function(el){new IntersectionObserver(function(es){el.classList.toggle('play',es[0].isIntersecting)},{threshold:.4}).observe(el)});
+
 
 
 
