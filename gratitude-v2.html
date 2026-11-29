@@ -207,7 +207,7 @@ footer{padding:64px 56px;border-top:1px solid var(--border);position:relative;z-
 
 <header class="h6" id="top">
   <div class="c">
-    <div class="h9">
+    <div class="h9 big">
       <div class="h9-text">
         <div class="h9-top"><p class="brand6"><b>Tech4Good Lab</b><i>|</i>UC Santa Cruz</p>
           <div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
@@ -232,7 +232,7 @@ footer{padding:64px 56px;border-top:1px solid var(--border);position:relative;z-
 
 <div class="rail" id="rail" role="navigation" aria-label="Case study sections">
   <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
-  <a href="#overview">Overview</a><a href="#define">Define</a><a href="#ideate" class="long">Ideate</a><a href="#evaluate">Evaluate</a><a href="#iterate" class="long">Iterate</a><a href="#final">Final</a><a href="#learn">Reflections</a>
+  <a href="#overview">Overview</a><a href="#define">Define</a><a href="#ideate">Ideate</a><a href="#evaluate">Evaluate</a><a href="#iterate" class="long">Iterate</a><a href="#final">Final</a><a href="#learn">Reflections</a>
 </div>
 
 <section class="s6" id="overview">
@@ -268,23 +268,19 @@ footer{padding:64px 56px;border-top:1px solid var(--border);position:relative;z-
   </div>
 </section>
 
-<section class="s6 long" id="ideate">
+<section class="s6" id="ideate">
   <div class="c">
     <p class="lab">Step two · Ideate</p>
     <h2 class="h2">From sketches to visual systems</h2>
     <p class="p">With our key focuses defined, we started with user flow sketches, playing into the idea of a stack of cards waiting to be discovered.</p>
     <figure class="full6 rv"><div class="frame6 zoomable" data-cap="Early user flow sketches exploring the card stack metaphor."><img src="images/gratitude-user-flow-sketches.webp" alt="Initial user flow sketches"></div><figcaption class="cap6">Early user flow sketches exploring the card stack metaphor</figcaption></figure>
-    <div class="split6 rv">
-      <div><span class="pill6">Visual designs · V1</span><p class="p">The first designs used Santa Cruz's most iconic landmark, the beach, as a background. We wanted users to feel <strong>excited and welcomed</strong>.</p><p class="p">Though they represented Santa Cruz well, they were missing a sense of human touch, and the beach theme created hard constraints for customization. Time to iterate.</p></div>
-      <figure><div class="frame6 zoomable" data-cap="V1: lively but overpowering. Limited customizability."><img src="images/gratitude-v1-visual-design.webp" alt="V1 visual design with beach theme"></div><figcaption class="cap6">V1: Lively but overpowering. Limited customizability.</figcaption></figure>
-    </div>
-    <div class="split6 rev rv">
-      <div><span class="pill6">Visual designs · V2</span><p class="p">Next, we added customizable header images to each thank-you card. Users could add elements that felt personal, showing receivers the diversity within each deck.</p><p class="p">Dropping the beach theme removed the constraint and opened the design up to feel genuinely tailored to each sender.</p></div>
-      <figure><div class="frame6 zoomable" data-cap="V2: customizable card headers. Personal and flexible."><img src="images/gratitude-v2-visual-design.webp" alt="V2 visual design with customizable headers"></div><figcaption class="cap6">V2: Customizable card headers. Personal and flexible.</figcaption></figure>
-    </div>
-    <div class="split6 rv">
-      <div><span class="pill6">Onboarding experience</span><p class="p">In times when we are socially distanced, we wanted to show that emotionally we're still close. To bring as much of the emotion of a physical thank-you as possible into receiving a card, we created an animation that combines the feeling of opening a present with being flooded with notifications on social media.</p></div>
-      <figure style="max-width:420px;justify-self:center"><div class="frame6 zoomable" data-cap="Onboarding animation, designed in Figma, animated in After Effects."><img src="images/gratitude-onboarding-frames.webp" alt="Onboarding animation frames"></div><figcaption class="cap6">Onboarding animation, designed in Figma, animated in After Effects</figcaption></figure>
+    <div class="tabs6 tabs6-split" data-auto="7000">
+      <div class="tabs6-nav" role="tablist" aria-label="Visual design iterations"><button type="button" role="tab">V1 · Beach theme</button><button type="button" role="tab">V2 · Custom headers</button><button type="button" role="tab">Onboarding animation</button></div>
+      <div class="tabs6-panes">
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="V1: lively but overpowering. Limited customizability."><img src="images/gratitude-v1-visual-design.webp" alt="V1 visual design with beach theme"></div><figcaption><b>V1: lively but overpowering</b><span>The first designs used Santa Cruz's most iconic landmark, the beach, so users felt <strong>excited and welcomed</strong>. But they lacked a human touch, and the theme made customization hard.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="V2: customizable card headers. Personal and flexible."><img src="images/gratitude-v2-visual-design.webp" alt="V2 visual design with customizable headers"></div><figcaption><b>V2: personal and flexible</b><span>Customizable header images let each sender add something personal, showing receivers the diversity within each deck. Dropping the beach removed the constraint.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" style="max-width:420px;justify-self:center" data-cap="Onboarding animation, designed in Figma, animated in After Effects."><img src="images/gratitude-onboarding-frames.webp" alt="Onboarding animation frames"></div><figcaption><b>Opening a gift, digitally</b><span>To bring the emotion of a physical thank-you into receiving a card, the animation combines opening a present with the rush of social media notifications. Designed in Figma, animated in After Effects.</span></figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
@@ -328,17 +324,13 @@ footer{padding:64px 56px;border-top:1px solid var(--border);position:relative;z-
   <div class="c">
     <p class="lab">Final solutions</p>
     <h2 class="h2">Three features that defined the experience</h2>
-    <div class="split6 rv">
-      <div><span class="pill6">Solution 01</span><h3 class="h3">Onboarding experience</h3><p class="p">Most of this project happened during the COVID-19 pandemic. We wanted to replicate the feeling of opening an unexpected gift from a friend as closely as we could virtually. What better way than an extravagant opening animation!</p></div>
-      <figure class="zoomable blend" data-cap="Onboarding experience."><img src="images/grat/sol-onboarding.webp" alt="Onboarding experience final design" style="width:100%;display:block"></figure>
-    </div>
-    <div class="split6 rev rv">
-      <div><span class="pill6">Solution 02</span><h3 class="h3">Customizable views</h3><p class="p">We wanted the viewing experience to be as tailored to the receiver as the cards themselves. With three different views, receivers can skim a large deck or individually read and cherish each card.</p></div>
-      <figure class="zoomable blend" data-cap="Customizable views."><img src="images/grat/sol-views.webp" alt="Customizable views" style="width:100%;display:block"></figure>
-    </div>
-    <div class="split6 rv">
-      <div><span class="pill6">Solution 03</span><h3 class="h3">Cherishing old decks</h3><p class="p">One new feature we added after user testing is a received decks page: a space to view all the decks you've received and think back to all the times you've been appreciated for your hard work.</p></div>
-      <figure class="zoomable blend" data-cap="Received decks."><img src="images/grat/sol-decks.webp" alt="Received Decks UI" style="width:100%;display:block"></figure>
+    <div class="tabs6" data-auto="7000">
+      <div class="tabs6-nav" role="tablist" aria-label="Final features"><button type="button" role="tab">01 · Onboarding</button><button type="button" role="tab">02 · Customizable views</button><button type="button" role="tab">03 · Cherishing old decks</button></div>
+      <div class="tabs6-panes">
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage bare zoomable" data-cap="Onboarding experience."><img src="images/grat/sol-onboarding.webp" alt="Onboarding experience on a laptop" style="max-width:700px"></div><figcaption><b>Onboarding experience</b><span>Most of this project happened during the pandemic. We replicated the feeling of opening an unexpected gift from a friend with an extravagant opening animation.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage bare zoomable" data-cap="Customizable views."><img src="images/grat/sol-views.webp" alt="Customizable card views on a laptop"></div><figcaption><b>Customizable views</b><span>Three views let receivers skim a large deck or read and cherish each card individually, tailored to them like the cards themselves.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage bare zoomable" data-cap="Received decks."><img src="images/grat/sol-decks.webp" alt="Received decks page on a laptop"></div><figcaption><b>Cherishing old decks</b><span>Added after user testing: a received decks page to look back on every time you've been appreciated for your hard work.</span></figcaption></figure>
+      </div>
     </div>
   </div>
 </section>

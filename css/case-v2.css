@@ -909,3 +909,33 @@ html,body,#page-content{background:#FFFFFF}
 .fin-plain img{display:block;width:100%}
 .fin-plain.fin6-tall{max-width:340px;justify-self:center}
 @media (prefers-reduced-motion:reduce){.chat6{opacity:1;transform:none}}
+
+/* ===== immersive showcase (tabs) ===== */
+.tabs6{margin-top:40px}
+.tabs6-nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.tabs6-nav button{position:relative;overflow:hidden;border:1px solid #E1DED6;background:#FFF;border-radius:999px;padding:8px 16px;font:500 14px Inter,sans-serif;color:#4A4A52;cursor:pointer;transition:all .2s}
+.tabs6-nav button:hover{border-color:#B9B5AA}
+.tabs6-nav button[aria-selected="true"]{background:#2B2937;border-color:#2B2937;color:#FFF}
+.tabs6-nav button i{position:absolute;left:0;bottom:0;height:2px;width:0;background:#C6F069}
+.tabs6.auto .tabs6-nav button[aria-selected="true"] i{animation:tbar var(--t,6s) linear forwards}
+@keyframes tbar{to{width:100%}}
+.tabs6-nav .tag{margin-left:6px;padding:1px 7px;border-radius:999px;background:#C6F069;color:#1C1C1C;font-size:11px}
+.tabs6-panes{display:grid}
+.tabs6-pane{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transform:scale(.985);transition:opacity .45s,transform .45s,visibility 0s .45s}
+.tabs6-pane.on{opacity:1;visibility:visible;transform:none;transition:opacity .45s,transform .45s}
+.tabs6-stage{border-radius:16px;overflow:hidden;background:#FFF;box-shadow:0 30px 70px rgba(30,40,80,.12),0 0 0 1px rgba(30,40,80,.06)}
+.tabs6-stage img{display:block;width:100%}
+.tabs6-stage.bare{background:none;box-shadow:none;border-radius:0}
+.tabs6-pane figcaption{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;margin-top:20px;align-items:start}
+.tabs6-pane figcaption b{font-family:'Fraunces',serif;font-weight:360;font-size:24px;line-height:1.2;color:#2B2937}
+.tabs6-pane figcaption span{font-size:16px;line-height:1.65;color:#4A4A52}
+.tabs6-split .tabs6-pane{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:center}
+.tabs6-split .tabs6-pane figcaption{display:block;margin:0}
+.tabs6-split .tabs6-pane figcaption b{display:block;margin-bottom:10px}
+.tabs6-split .tabs6-pane figcaption .list6{margin-top:14px}
+.wide6{max-width:1240px}
+@media (max-width:900px){.tabs6-pane figcaption,.tabs6-split .tabs6-pane{grid-template-columns:1fr;gap:12px}}
+.h9.big{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)!important;gap:32px!important}
+.h9.big .hero-shot{transform:scale(1.08);transform-origin:left center}
+@media (max-width:900px){.h9.big .hero-shot{transform:none}}
+.tabs6-stage.bare img{max-width:920px;margin:0 auto}

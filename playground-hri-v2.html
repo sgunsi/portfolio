@@ -167,7 +167,7 @@ footer{padding:64px 56px;border-top:1px solid var(--border);position:relative;z-
 
 <header class="h6" id="top">
   <div class="c">
-    <div class="h9">
+    <div class="h9 big">
       <div class="h9-text">
         <div class="h9-top"><p class="brand6"><b>Playground Global</b><i>|</i>Human-Robot Interaction</p>
           <div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
@@ -217,28 +217,14 @@ footer{padding:64px 56px;border-top:1px solid var(--border);position:relative;z-
   <div class="c">
     <p class="lab">Product research</p>
     <h2 class="h2">Understanding the warehouse space</h2>
-    <p class="p">Warehouses are in a unique position. COVID-19, worker shortages and supply chain issues cause them to struggle, while the rise of e-commerce raises demand exponentially. There's a clear need for a solution, but varied ideas of what that solution could be.</p>
-    <p class="p">I researched three main areas: literature analysis, informal user research and industry research. The goal was to explore proposed ideas and better understand our potential target users.</p>
-
-    <div class="split6 rv">
-      <div><span class="pill6">01 · Literature analysis</span><h3>Robotics research &amp; semantic mapping</h3>
-        <p class="p">One proposed solution I explored was <strong>semantic mapping in warehouse settings</strong>: robots storing information in models similar to how humans perceive space. If robots can create mental models like ours, they'd be more relatable and helpful.</p>
-        <p class="p">I read a series of papers on semantic mapping and how it can improve human-robot interaction. <strong>Conclusion:</strong> exciting research, but current technology limitations make it more of a future solution than a present reality.</p></div>
-      <figure class="frame6 zoomable" style="max-width:380px;justify-self:center" data-cap="Flow proposal for semantic models from Saeed Gholami Shahbandi's paper on Semi-Supervised Semantic Labeling."><img src="images/playground-hri-semantic-mapping.webp" alt="Semantic mapping diagram"><figcaption class="cap6" style="padding:0 14px 12px">Flow proposal for semantic models from Saeed Gholami Shahbandi's paper on Semi-Supervised Semantic Labeling</figcaption></figure>
-    </div>
-
-    <div class="split6 rev rv">
-      <div><span class="pill6">02 · Informal user research</span><h3>Understanding the warehouse worker</h3>
-        <p class="p">To understand workers' everyday lives, challenges and achievements, I explored a community of online creators sharing their experiences working in warehouses.</p>
-        <ul class="list6"><li>Jobs were repetitive with long hours, though some workers <strong>enjoyed the rhythm</strong> it created</li><li>High turnover meant <strong>limited coworker relationships</strong></li><li>Online sentiment toward automation and robotics was largely <strong>open or neutral</strong>, not opposed</li></ul></div>
-      <figure class="photo6" style="max-width:420px;justify-self:center"><img src="images/playground-hri-warehouse-research.webp" alt="Warehouse worker picking next to a mobile robot"></figure>
-    </div>
-
-    <div class="split6 rv">
-      <div><span class="pill6">03 · Industry research</span><h3>What are other companies thinking?</h3>
-        <p class="p">I virtually attended the 6 River Systems Flow conference, where companies shared perspectives on worker satisfaction, throughput and the efficacy of collaborative robots.</p>
-        <ul class="list6"><li><strong>Gamification:</strong> incentivizing workers with in-app badges for picking tasks</li><li><strong>Optimization vs. retention:</strong> maximum throughput often comes at the cost of worker wellbeing</li><li><strong>Robots for satisfaction:</strong> having robots do the "dirty work" so workers feel the robot is working for them, not the other way around</li></ul></div>
-      <figure class="photo6"><img src="images/playground-hri-industry-research.webp" alt="6 River Systems Flow 2020 conference"></figure>
+    <p class="p">COVID-19, worker shortages and supply chain issues had warehouses struggling while e-commerce demand grew exponentially. Everyone agreed on the need, not the solution, so I researched three areas to explore ideas and understand our users.</p>
+    <div class="tabs6 tabs6-split" data-auto="8000">
+      <div class="tabs6-nav" role="tablist" aria-label="Research tracks"><button type="button" role="tab">01 · Literature</button><button type="button" role="tab">02 · Warehouse workers</button><button type="button" role="tab">03 · Industry</button></div>
+      <div class="tabs6-panes">
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" style="max-width:420px;justify-self:center;padding:16px" data-cap="Flow proposal for semantic models from Saeed Gholami Shahbandi's paper on Semi-Supervised Semantic Labeling."><img src="images/playground-hri-semantic-mapping.webp" alt="Semantic mapping diagram"></div><figcaption><b>Robotics research &amp; semantic mapping</b><span>I explored <strong>semantic mapping</strong>: robots storing information in models similar to how humans perceive space, which would make them more relatable and helpful. <strong>Conclusion:</strong> exciting research, but current tech makes it a future solution rather than a present one.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Warehouse worker research."><img src="images/playground-hri-warehouse-research.webp" alt="Warehouse worker picking next to a mobile robot"></div><figcaption><b>Understanding the warehouse worker</b><span>I explored online communities of warehouse workers sharing their experiences.</span><ul class="list6"><li>Repetitive, long hours, though some <strong>enjoyed the rhythm</strong></li><li>High turnover meant <strong>limited coworker relationships</strong></li><li>Sentiment toward robots was largely <strong>open or neutral</strong></li></ul></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="6 River Systems Flow conference."><img src="images/playground-hri-industry-research.webp" alt="6 River Systems Flow 2020 conference"></div><figcaption><b>What are other companies thinking?</b><span>I virtually attended the 6 River Systems Flow conference on worker satisfaction, throughput and collaborative robots.</span><ul class="list6"><li><strong>Gamification:</strong> in-app badges for picking tasks</li><li><strong>Optimization vs. retention:</strong> max throughput can cost worker wellbeing</li><li><strong>Robots for satisfaction:</strong> robots do the "dirty work" so they work for workers</li></ul></figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
@@ -247,9 +233,8 @@ footer{padding:64px 56px;border-top:1px solid var(--border);position:relative;z-
   <div class="c">
     <p class="lab">Competitive analysis</p>
     <h2 class="h2">Mapping what's already in the market</h2>
-    <div class="split6 rv" style="margin-top:24px">
-      <div><p class="p">We found many robot bases with interchangeable additions, but not many cart-like robots, so we decided to focus on prototyping a <strong>cart-style warehouse AMR</strong>.</p>
-        <p class="p">Before designing, I built a spreadsheet of every collaborative mobile warehouse robot and its specs (weight, size, charge time) to find meaningful averages that guided our design decisions.</p></div>
+    <p class="p">I catalogued every collaborative mobile warehouse robot and its specs (weight, size, charge time) to find averages that guided our design. Lots of robot bases, very few cart-like robots, so we focused on a <strong>cart-style warehouse AMR</strong>.</p>
+    <div class="full6 rv">
       <figure class="frame6 zoomable" data-cap="Competitive analysis of collaborative mobile warehouse robots and their specs."><img src="images/playground-hri-competitive-analysis.webp" alt="Competitive analysis spreadsheet of warehouse robots"></figure>
     </div>
   </div>

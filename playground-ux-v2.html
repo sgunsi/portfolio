@@ -188,7 +188,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 
 <header class="h6" id="top">
   <div class="c">
-    <div class="h9">
+    <div class="h9 big">
       <div class="h9-text">
         <div class="h9-top"><p class="brand6"><b>Playground Global</b><i>|</i>Robot Fleet UI</p>
           <div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
@@ -206,14 +206,14 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <div class="nums h9-nums">
       <div><b><span data-count="4">4</span> concepts</b><span>explored to show robot routes that aren't fixed</span></div>
       <div><b class="wr"><span>0</span> <span>→</span> <span>1</span></b><span>designed the robot detail bar, the main feature, from scratch</span></div>
-      <div><b class="wr"><span>People's</span> <span>Choice</span></b><span>at the Robust AI Hackathon 2021</span></div>
+      <div><b><span data-count="6">6</span> months</b><span>embedded with a robotics portfolio company</span></div>
     </div>
   </div>
 </header>
 
 <div class="rail" id="rail" role="navigation" aria-label="Case study sections">
   <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
-  <a href="#overview">Overview</a><a href="#framing">Framing</a><a href="#states" class="long">Robot states</a><a href="#routes" class="long">Routes</a><a href="#bar">Robot bar</a><a href="#final">Final</a><a href="#learn">Takeaways</a>
+  <a href="#overview">Overview</a><a href="#framing">Framing</a><a href="#states" class="long">Robot states</a><a href="#routes">Routes</a><a href="#bar">Robot bar</a><a href="#final">Final</a><a href="#learn">Takeaways</a>
 </div>
 
 <section class="s6" id="overview">
@@ -221,8 +221,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <div>
       <p class="lab">Overview</p>
       <h2 class="h2">The background</h2>
-      <p class="p">Playground Global is an early-stage venture capital firm that invests in deep tech and helps startups with software, hardware, machine learning, marketing, talent and design. I worked within the <strong>internal software team</strong>, which supported portfolio companies with diverse needs.</p>
-      <p class="p">As a UX design intern, I worked closely with a portfolio company to explore the warehouse automation space from a UX perspective.</p>
+      <p class="p">Playground Global is an early-stage VC firm that helps deep tech startups with software, hardware, design and more. As a UX design intern on the <strong>internal software team</strong>, I worked closely with a robotics portfolio company on warehouse automation.</p>
       <p class="chips6"><span>Robotics &amp; Automation</span><span>Fleet Management</span><span>HRI Design</span></p>
     </div>
     <figure class="photo6 rv" style="margin:0;max-width:340px;justify-self:center"><img src="images/pgux/working-session-at-playground-with-robot.webp" alt="Working session at Playground with robots present"><figcaption class="cap6" style="text-align:left">Working at Playground meant being surrounded by real robots, from home bots like Kuri roaming the office to sessions brainstorming warehouse automation from first principles.</figcaption></figure>
@@ -258,23 +257,22 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <figure><h3>v1 to v2: state map</h3><div class="frame6 zoomable" data-cap="v1 used heavy color. v2 moved to quieter shape changes so state is noticeable without stealing focus."><img src="images/pgux/robot-state-map-before-and-after.webp" alt="Robot state map before and after"></div><figcaption class="cap6">I learned there was a sweet spot. A change should be apparent, but too much information was distracting inside a larger map. After feedback, I shifted to less color and more minimal changes.</figcaption></figure>
     </div>
     <div class="callout6 rv"><p class="lab">The insight</p><p>There is a <b>sweet spot</b>. Apparent enough to notice a state change. Quiet enough not to steal focus from the full fleet view.</p><p>Shifting from color emphasis to <b>shape signals</b> solved legibility without adding noise.</p></div>
-    <figure class="full6 rv"><h3 class="lab" style="margin-bottom:12px">Information hierarchy: robot card notes</h3><div class="frame6 zoomable" data-cap="Sorting must-have robot vitals from nice-to-haves."><img src="images/pgux/notes-on-robot-card-information-hierarch.webp" alt="Notes on robot card information hierarchy"></div></figure>
   </div>
 </section>
 
-<section class="s6 tint6 long" id="routes">
+<section class="s6 tint6" id="routes">
   <div class="c">
     <p class="lab">Phase 01b · Navigation</p>
-    <h2 class="h2">Selecting work requests</h2>
-    <p class="p">We also wanted to show robots' routes from destination A to B. But the way the robots were configured, they don't have a fixed path from A to B, so we had to get creative.</p>
-    <div class="split6 rv">
-      <div><h3>The constraint that forced creativity</h3><p class="p">The initial design showed an intuitive, transparent path, but it didn't leave room for changing robot behavior. So I iterated on ways to convey that the path wasn't set in stone.</p></div>
-      <figure class="frame6 zoomable" data-cap="Work request flow sketches."><img src="images/pgux/work-request-flow-sketches.webp" alt="Work request flow sketches"></figure>
-    </div>
-    <figure class="full6 rv"><div class="frame6 zoomable" data-cap="1. The Flashlight  2. The Blur View  3. Blue Out the Area  4. Dashed and Connected Line with Waypoints"><img src="images/pgux/four-route-concepts.webp" alt="Four route visualization concepts"></div><figcaption class="cap6"><strong>4 route explorations:</strong> The Flashlight, Blur View, Blue Out the Area, and Dashed and Connected Line with Waypoints. We went with a variation of the fourth. Small changes to how information was displayed made it feasible for engineering while still fitting product needs.</figcaption></figure>
-    <div class="split6 rev rv">
-      <div><h3>Giving operators a path preview</h3><p class="p">The dashed line was paired with a Preview Path modal before task submission, so operators could review the planned route, add obstacles or adjust waypoints before committing.</p></div>
-      <figure class="frame6 zoomable" data-cap="Selected robot view with the projected path."><img src="images/pgux/selected-robot-view-with-projected-path.webp" alt="Selected robot view with projected path"></figure>
+    <h2 class="h2">Showing a route that isn't fixed</h2>
+    <p class="p">Operators wanted to see where a robot was headed, but our robots don't follow a fixed path from A to B. I explored four ways to show intent without promising an exact route.</p>
+    <div class="tabs6" data-auto="5500">
+      <div class="tabs6-nav" role="tablist" aria-label="Route concepts"><button type="button" role="tab">1 · Flashlight</button><button type="button" role="tab">2 · Blur view</button><button type="button" role="tab">3 · Blue out the area</button><button type="button" role="tab">4 · Dashed line + waypoints<span class="tag">Chosen</span></button></div>
+      <div class="tabs6-panes">
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Concept 1: The Flashlight."><img src="images/pgux/route-1.webp" alt="Flashlight concept: a cone of light shows where the robot may go"></div><figcaption><b>The Flashlight</b><span>A cone projects the general direction the robot is heading, hinting at intent without drawing an exact path.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Concept 2: The Blur View."><img src="images/pgux/route-2.webp" alt="Blur view concept: a blurred region shows the likely route"></div><figcaption><b>The Blur View</b><span>A soft, blurred zone marks where the robot is likely to travel, so the route reads as approximate.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Concept 3: Blue Out the Area."><img src="images/pgux/route-3.webp" alt="Blue out the area concept: the destination region is shaded"></div><figcaption><b>Blue Out the Area</b><span>Shades the destination region instead of a line, focusing on where the robot ends up rather than how it gets there.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage zoomable" data-cap="Concept 4: Dashed and Connected Line with Waypoints."><img src="images/pgux/route-4.webp" alt="Dashed and connected line with waypoints concept"></div><figcaption><b>Dashed line + waypoints</b><span>We went with a variation of this one. Small changes to how information was displayed made it feasible for engineering, and it paired with a Preview Path modal so operators could review the route, add obstacles or adjust waypoints before committing.</span></figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
@@ -299,14 +297,13 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 <section class="s6 tint6" id="final">
   <div class="c">
     <p class="lab">Final solutions</p>
-    <h2 class="h2">What shipped</h2>
-    <div class="split6 rv">
-      <div><h3 class="h3">Robot bar</h3><p class="p">Robots can be unpredictable. The robot bar lets users quickly see which robots are offline, online and other vital stats. It also shows the updated task view, now sorted by status, so users can navigate without getting lost in a never-ending to-do list.</p></div>
-      <figure class="zoomable blend" data-cap="Robot bar."><img src="images/pgux/robot-bar-ui.webp" alt="Robot Bar UI" style="width:100%;display:block"></figure>
-    </div>
-    <div class="split6 rev rv">
-      <div><h3 class="h3">Selected robot view</h3><p class="p">By selecting a robot on the map, users can quickly see what task it's doing, whether it's having issues, and a predicted route.</p></div>
-      <figure class="zoomable blend" data-cap="Selected robot view."><img src="images/pgux/selected-robot-view-ui.webp" alt="Selected Robot View UI" style="width:100%;display:block"></figure>
+    <h2 class="h2">Seamlessly interact, oversee and manage robot fleets</h2>
+    <div class="tabs6" data-auto="7000">
+      <div class="tabs6-nav" role="tablist" aria-label="Final screens"><button type="button" role="tab">Robot bar</button><button type="button" role="tab">Selected robot view</button></div>
+      <div class="tabs6-panes">
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage bare zoomable" data-cap="Robot bar."><img src="images/pgux/robot-bar-ui.webp" alt="Robot bar UI on a laptop"></div><figcaption><b>Robot bar</b><span>Quickly see which robots are offline, online and other vital stats, with tasks now sorted by status, so users can navigate without getting lost in a never-ending to-do list.</span></figcaption></figure>
+        <figure class="tabs6-pane" role="tabpanel"><div class="tabs6-stage bare zoomable" data-cap="Selected robot view."><img src="images/pgux/selected-robot-view-ui.webp" alt="Selected robot view UI on a laptop"></div><figcaption><b>Selected robot view</b><span>Select a robot on the map to see what task it's doing, whether it's having issues, and a predicted route.</span></figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
