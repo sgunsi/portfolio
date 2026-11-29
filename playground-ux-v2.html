@@ -202,14 +202,14 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
           <div><dt>Team</dt><dd>Software Team · UX Team</dd></div>
         </dl>
       </div>
-      <div class="hero-fleet"><div class="mon"><div class="mon-screen"><div class="fleet7" aria-label="Animated demo: a robot travels from Station C to Station D while its delivery status updates">
+      <div class="hero-fleet" id="heroFleet" role="button" tabindex="0" aria-label="Enlarge the fleet demo"><div class="lap"><div class="lap-screen"><div class="fleet7" aria-label="Animated demo: a robot travels from Station C to Station D while its delivery status updates">
   <div class="fleet7-in">
     <img src="images/pgux/hero-screen.webp" alt="Robot fleet UI with delivery list, warehouse map and robot bar">
     <svg viewBox="0 0 945 585" aria-hidden="true"><path class="f7-solid" pathLength="1" d="M473 418 L548 350 L615 272 Q 650 225 715 210 L800 209 L803 58"/></svg>
     <div class="f7-bot" aria-hidden="true"><div><span></span></div></div>
     <span class="f7-chip" aria-hidden="true">Waiting 60s</span>
   </div>
-</div></div><div class="mon-neck"></div><div class="mon-foot"></div></div></div>
+</div></div><div class="lap-base"></div></div></div>
     </div>
     <div class="nums h9-nums">
       <div><b><span data-count="4">4</span> concepts</b><span>explored to show robot routes that aren't fixed</span></div>
@@ -247,8 +247,8 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 
 <section class="s6 tint6" id="framing">
   <div class="c">
-    <p class="lab ctr">Framing</p>
-    <p class="hmw">Providing transparency and control to oversee robots like every other production in a warehouse</p>
+    <p class="lab ctr">How might we</p>
+    <p class="hmw">How might we provide transparency and control to oversee robots like every other production in a warehouse?</p>
     <div class="flow6 rv">
       <div class="card6"><p class="lab">Challenge</p><h3>Unpredictable by nature</h3><p>Robots don't follow fixed paths, so their intent is hard to read.</p></div>
       <svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10H24M18 4l6 6-6 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -276,8 +276,9 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
   <div class="c">
     <p class="lab">Phase 01b · Navigation</p>
     <h2 class="h2">Showing a route that isn't fixed</h2>
-    <p class="p">Operators wanted to see where a robot was headed, but our robots don't follow a fixed path from A to B. I explored four ways to show intent without promising an exact route.</p>
-    <div class="rt6-grid rv"><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 1: The Flashlight."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="1" x2=".6" y2="0"><stop offset="0" stop-color="#5578E6" stop-opacity=".55"/><stop offset="1" stop-color="#5578E6" stop-opacity="0"/></linearGradient></defs><polygon class="ov-cone" points="525,330 650,0 770,0 770,70" fill="url(#cg)"/></svg><img src="images/pgux/route-1.webp" alt="Route concept 1: The Flashlight"></div><figcaption><b>1 · The Flashlight</b><span>A cone projects the general direction the robot is heading.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 2: The Blur View."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="bf"><feGaussianBlur stdDeviation="18"/></filter></defs><path class="ov-blur" d="M560 30H770V280H560Z" fill="#5578E6" filter="url(#bf)"/></svg><img src="images/pgux/route-2.webp" alt="Route concept 2: The Blur View"></div><figcaption><b>2 · The Blur View</b><span>A blurred zone marks where the robot is likely to travel.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 3: Blue Out the Area."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><rect class="ov-area2" x="562" y="2" width="206" height="280" fill="none" stroke="#2E4FD8" stroke-width="5" stroke-dasharray="14 10"/></svg><img src="images/pgux/route-3.webp" alt="Route concept 3: Blue Out the Area"></div><figcaption><b>3 · Blue Out the Area</b><span>Shades the destination region instead of drawing a line.</span></figcaption></figure><figure class="rt6 chosen"><span class="ic-tag">Chosen</span><div class="frame6 zoomable" data-cap="Concept 4: Dashed line + waypoints."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><path id="wp" d="M303 375 L408 343 L527 331 Q 560 322 581 283 L677 252 Q 718 240 720 235 L728 142 L723 26" fill="none" stroke="none"/><circle r="16" fill="#5578E6" opacity=".25"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#wp"/></animateMotion></circle><circle r="8" fill="#2E4FD8" stroke="#FFF" stroke-width="3"><animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#wp"/></animateMotion></circle></svg><img src="images/pgux/route-4.webp" alt="Route concept 4: Dashed line + waypoints"></div><figcaption><b>4 · Dashed line + waypoints</b><span>Chosen. Feasible for engineering, and paired with a Preview Path modal to review, add obstacles or adjust waypoints.</span></figcaption></figure></div>
+    <p class="p wide7">Operators wanted to see where a robot was headed, but our robots don't follow a fixed path from A to B. I explored four ways to show intent without promising an exact route.</p>
+    <p class="cta7"><span class="cta7-dot"></span><span class="cta7-t">Hover a concept to see it in action</span></p>
+    <div class="rt6-grid hoverplay rv"><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 1: The Flashlight."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="1" x2=".6" y2="0"><stop offset="0" stop-color="#5578E6" stop-opacity=".55"/><stop offset="1" stop-color="#5578E6" stop-opacity="0"/></linearGradient></defs><polygon class="ov-cone" points="525,330 650,0 770,0 770,70" fill="url(#cg)"/></svg><img src="images/pgux/route-1.webp" alt="Route concept 1: The Flashlight"></div><figcaption><b>1 · The Flashlight</b><span>A cone projects the general direction the robot is heading.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 2: The Blur View."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="bf"><feGaussianBlur stdDeviation="18"/></filter></defs><path class="ov-blur" d="M560 30H770V280H560Z" fill="#5578E6" filter="url(#bf)"/></svg><img src="images/pgux/route-2.webp" alt="Route concept 2: The Blur View"></div><figcaption><b>2 · The Blur View</b><span>A blurred zone marks where the robot is likely to travel.</span></figcaption></figure><figure class="rt6 "><div class="frame6 zoomable" data-cap="Concept 3: Blue Out the Area."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><rect class="ov-area2" x="562" y="2" width="206" height="280" fill="none" stroke="#2E4FD8" stroke-width="5" stroke-dasharray="14 10"/></svg><img src="images/pgux/route-3.webp" alt="Route concept 3: Blue Out the Area"></div><figcaption><b>3 · Blue Out the Area</b><span>Shades the destination region instead of drawing a line.</span></figcaption></figure><figure class="rt6 chosen"><span class="ic-tag">Chosen</span><div class="frame6 zoomable" data-cap="Concept 4: Dashed line + waypoints."><svg class="rt-ov" viewBox="0 0 770 524" preserveAspectRatio="none" aria-hidden="true"><path id="wp" d="M303 375 L408 343 L527 331 Q 560 322 581 283 L677 252 Q 718 240 720 235 L728 142 L723 26" fill="none" stroke="none"/><circle r="16" fill="#5578E6" opacity=".25"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#wp"/></animateMotion></circle><circle r="8" fill="#2E4FD8" stroke="#FFF" stroke-width="3"><animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#wp"/></animateMotion></circle></svg><img src="images/pgux/route-4.webp" alt="Route concept 4: Dashed line + waypoints"></div><figcaption><b>4 · Dashed line + waypoints</b><span>Chosen. Feasible for engineering, and paired with a Preview Path modal to review, add obstacles or adjust waypoints.</span></figcaption></figure></div>
   </div>
 </section>
 
@@ -302,15 +303,17 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
   <div class="c">
     <p class="lab">Final solutions</p>
     <h2 class="h2">Seamlessly interact, oversee and manage robot fleets</h2>
-<div class="split6 fin9 rv">
+    <div class="split6 fin10 rv">
       <div><h3 class="h3">Delivery side panel</h3><p class="p">Every delivery and its status in one list: waiting, en route, completed or pending.</p></div>
-      <figure class="zoomable blend lap9 spot9" data-cap="Delivery side panel."><img src="images/pgux/robot-bar-ui.webp" alt="Delivery side panel highlighted in the fleet UI"><div class="spot9-scr" aria-hidden="true"><span style="left:0%;top:0%;width:31.2%;height:100%"></span></div></figure>
-    </div><div class="split6 fin9 rev rv">
+      <figure class="crop10 tall zoomable" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Delivery side panel, in context."><img src="images/pgux/crop-side.webp" alt="Delivery side panel listing deliveries and their statuses"></figure>
+    </div>
+    <div class="split6 rev fin10 rv">
       <div><h3 class="h3">Selected robot view</h3><p class="p">Select a robot to see its task, any issues, and the projected path to its destination.</p></div>
-      <figure class="zoomable blend lap9 spot9" data-cap="Selected robot view with projected path."><img src="images/pgux/selected-robot-view-ui.webp" alt="Selected robot view highlighted in the fleet UI"><div class="spot9-scr" aria-hidden="true"><span style="left:31.2%;top:0%;width:68.8%;height:78.1%"></span></div></figure>
-    </div><div class="split6 fin9 rv">
+      <figure class="crop10 zoomable" data-zoom="images/pgux/selected-robot-view-ui.webp" data-cap="Selected robot view, in context."><img src="images/pgux/crop-map.webp" alt="Map with a selected robot and its projected path"></figure>
+    </div>
+    <div class="fin10 fin10-stack rv">
       <div><h3 class="h3">Robot bar</h3><p class="p">The bottom bar shows every robot's charge, uptime and location, so you can spot who needs help.</p></div>
-      <figure class="zoomable blend lap9 spot9" data-cap="Robot bar."><img src="images/pgux/robot-bar-ui.webp" alt="Robot bar highlighted in the fleet UI"><div class="spot9-scr" aria-hidden="true"><span style="left:31.2%;top:78.1%;width:68.8%;height:21.9%"></span></div></figure>
+      <figure class="crop10 zoomable" data-zoom="images/pgux/robot-bar-ui.webp" data-cap="Robot bar, in context."><img src="images/pgux/crop-bar.webp" alt="Robot bar with each robot's charge, uptime and location"></figure>
     </div>
   </div>
 </section>

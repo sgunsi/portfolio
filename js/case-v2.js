@@ -71,3 +71,9 @@ function cycle(){running=true;t.forEach(clearTimeout);f.classList.remove('go');s
  t=[setTimeout(function(){set('en','En route');f.classList.add('go')},2500),setTimeout(function(){set('done','Completed')},9700),setTimeout(function(){if(vis)cycle();else running=false},13500)]}
 if(reduce){f.classList.add('go');set('done','Completed');return}
 new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!running)cycle()},{threshold:.3}).observe(f)})})();
+
+/* enlarge hero fleet demo (keeps animation) */
+(function(){var h=document.getElementById('heroFleet'),zb=document.getElementById('zb');if(!h||!zb)return;var f=h.querySelector('.fleet7'),home=f.parentNode,card=zb.querySelector('.zb-card'),img=document.getElementById('zbImg'),cap=document.getElementById('zbCap'),on=false;
+function open(){on=true;img.hidden=true;card.insertBefore(f,cap);cap.textContent='A robot heads from Station C to Station D while its delivery status updates.';zb.hidden=false;zb.querySelector('.lb-x').focus({preventScroll:true})}
+h.addEventListener('click',open);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+new MutationObserver(function(){if(zb.hidden&&on){on=false;home.appendChild(f);img.hidden=false}}).observe(zb,{attributes:true,attributeFilter:['hidden']})})();
