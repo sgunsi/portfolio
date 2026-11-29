@@ -1335,7 +1335,7 @@ html,body,#page-content{background:#FFFFFF}
 @media (max-width:900px){.h9{grid-template-columns:1fr!important}.h9-art{margin-top:32px}.ps6{grid-template-columns:1fr!important}.ps-arrow{transform:rotate(90deg);margin:0 auto}.ind6{grid-template-columns:1fr 1fr}.ba5{grid-template-columns:1fr 1fr!important}.h9-art{margin-top:24px}}
 
 /* v12 */
-.h9-brand img{height:40px;width:auto;border-radius:6px}
+.h9-brand img{height:52px;width:auto;margin-left:-4px}
 .h9-brand span{color:#6B6A73!important;font-size:16px}
 .h9{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)!important;gap:40px!important}
 .h9 .h6-title{font-size:clamp(36px,3.6vw,50px)!important}
@@ -1384,7 +1384,7 @@ html,body,#page-content{background:#FFFFFF}
 @keyframes flip{40%{transform:translateY(-6px) rotate(-8deg)}70%{transform:translateY(-4px) rotate(5deg)}}
 .ft-clock:hover img{animation:tick 1s}
 @keyframes tick{0%{transform:rotate(0)}25%{transform:rotate(-10deg)}50%{transform:rotate(8deg)}75%{transform:rotate(-4deg)}100%{transform:rotate(0)}}
-.ft-sl:hover img{animation:sl .9s}
+.ft-sl:hover img{transform:translateY(-4px) scale(1.04)}
 @keyframes sl{30%{transform:translateX(-5px)}65%{transform:translateX(5px)}}
 .ft .ex{transition:color .3s}.ft:hover .ex{color:#3348B8}
 .ft{transition:border-color .3s,box-shadow .3s}.ft:hover{border-color:#D6DEFC;box-shadow:0 12px 28px rgba(30,40,80,.07)}
@@ -1394,6 +1394,11 @@ html,body,#page-content{background:#FFFFFF}
 .vt-card{flex:1;display:flex!important;flex-direction:column}
 .vt-card img{flex:1;object-fit:contain;max-height:300px!important;height:300px}
 @media (prefers-reduced-motion:reduce){.wr span{animation:none;opacity:1;transform:none;filter:none}.ft:hover img{animation:none}}
+
+.zb-card.proto .hero-panel{display:flex;min-height:0}
+.zb-card.proto .hero-panel>.np{flex:1;height:auto;border:0;border-radius:0;box-shadow:none}
+.zb-card.proto #zbCap b{color:#1C1C1C}
+.h9-fit::after{content:"⤢  Click to try it"!important}
 </style>
 </head>
 <body class="case-page">
@@ -1424,7 +1429,7 @@ html,body,#page-content{background:#FFFFFF}
   <div class="c">
     <div class="h9">
       <div class="h9-text">
-        <div class="h9-top"><p class="h9-brand"><img src="images/mode/ts-mode-logo.webp" alt="ThoughtSpot and Mode"><span>Report Filters</span></p><div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
+        <div class="h9-top"><p class="h9-brand"><img src="images/mode/ts-mode-logo.png" alt="ThoughtSpot and Mode"><span>Report Filters</span></p><div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
         <h1 class="h6-title">Rethinking report filters</h1>
         <p class="h6-lede">Helping business users easily navigate, refine and coordinate data insights in Mode, an analytics tool from ThoughtSpot.</p>
         <dl class="meta6">
@@ -1472,12 +1477,7 @@ html,body,#page-content{background:#FFFFFF}
     </div>
     <img class="ov6-img" src="images/mode/key-user.webp" alt="Illustration of a data analyst, our key user, in front of charts">
   </div>
-  <div class="c ps6">
-    <div class="card6 pcard"><div class="snip snip-old"><img src="images/mode/snip-old.webp" alt="Old filter: every value listed as a checkbox"><span class="schip">Before · every value listed, 20+ per filter</span></div><p class="lab"><i class="dot6 red"></i>Problem</p><p>Users encounter difficulty sifting through extensive data and are limited to basic filtering capabilities within existing reports.</p></div>
-    <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div class="card6 scard"><div class="snip snip-new"><img src="images/mode/snip-new.webp" alt="New filter: compact dropdown with search"><span class="schip">After · compact dropdown with search</span></div><p class="lab"><i class="dot6 blue"></i>Solution</p><p>New filtering capabilities, offering more ways to transform and understand what's going on in their data.</p></div>
-  </div>
-</section>
+  </section>
 
 <section class="s6 tint6" id="hmw">
   <div class="c">
@@ -1749,10 +1749,37 @@ zb.addEventListener('click',function(e){if(e.target===zb||e.target.closest('.lb-
 /* hero fit */
 (function(){var f=document.getElementById('h9fit');if(!f)return;var w=f.firstElementChild;function fit(){var k=Math.min(1,f.clientWidth/w.offsetWidth);w.style.transform='scale('+k+')';f.style.height=(w.offsetHeight*k)+'px'}fit();addEventListener('resize',fit)})();
 
-(function(){var f=document.getElementById('h9fit'),zb=document.getElementById('zb');if(!f)return;var card=zb.querySelector('.zb-card'),img=document.getElementById('zbImg'),cap=document.getElementById('zbCap'),clone=null;
-function open(){if(clone)clone.remove();clone=f.querySelector('.h9-win').cloneNode(true);clone.style.transform='none';clone.removeAttribute('id');clone.querySelectorAll('[id]').forEach(function(n){n.removeAttribute('id')});img.hidden=true;card.classList.add('mock');card.insertBefore(clone,cap);cap.textContent='The redesigned filter panel in a report. Sample data.';zb.hidden=false;zb.querySelector('.lb-x').focus()}
+
+/* ---------- clickable prototype ---------- */
+var side=null,pend;
+function buildNew(){
+  pend=clone(applied);
+  var h='<div class="np"><div class="np-top"><span>⊽ Hide Report Filters</span></div><div class="np-body">';
+  h+='<div class="np-f np-date" data-k="date"><p class="np-name">review_date<i>⚙</i></p><button type="button" class="np-dd" aria-expanded="false"><span></span></button><div class="np-pop">'+Object.keys(DATES).map(function(m){return '<label class="np-opt"><input type="radio" name="npdate" value="'+m+'">'+DATES[m][0]+'</label>'}).join('')+'<p class="np-range"></p><p class="np-rel">↻ Relative: updates as time passes</p></div></div>';
+  KEYS.forEach(function(k){h+='<div class="np-f" data-k="'+k+'"><p class="np-name">'+k+'<i>⚙</i></p><button type="button" class="np-dd" aria-expanded="false"><span></span></button><div class="np-pop"><input class="np-search" placeholder="Search..." aria-label="Search '+k+'"><label><input type="checkbox" data-all="'+k+'">Select all</label><div class="np-list">';D[k].forEach(function(v){h+='<label><input type="checkbox" data-k="'+k+'" value="'+esc(v)+'">'+esc(v)+'</label>'});h+='</div><p class="np-count"></p></div></div>'});
+  side.innerHTML=h+'</div><div class="np-bot"><button type="button">Set as Default</button><button type="button" class="np-apply">Apply Changes</button></div></div>';
+  var p=side.firstChild;
+  function relevant(){var s=new Set();filt(pend,'rev').forEach(function(w){s.add(w.h)});return s}
+  function syncDate(){var f=p.querySelector('.np-date'),m=pend.date.mode==='set'?'all':pend.date.mode,rg=DATES[m];f.querySelector('.np-dd span').textContent=rg[0];f.querySelectorAll('input[type=radio]').forEach(function(r){r.checked=r.value===m});f.querySelector('.np-range').textContent='This will display data from '+md(rg[1])+', '+rg[1].getFullYear()+' to '+md(rg[2])+', '+rg[2].getFullYear()+'.';f.querySelector('.np-rel').style.display=m==='all'?'none':''}
+  function sync(k){var f=p.querySelector('.np-f[data-k="'+k+'"]'),s=pend[k],n=s.size,t=D[k].length;
+    f.querySelectorAll('input[data-k]').forEach(function(c){c.checked=s.has(c.value)});f.querySelector('[data-all]').checked=n===t;
+    f.querySelector('.np-dd span').textContent=n===t?'All selected':n===0?'None selected':n<=2?Array.from(s).join(', '):n+' selected';
+    var cnt=n+' of '+t+' selected';
+    if(k==='taster_twitter_handle'){var rel=relevant(),q=(f.querySelector('.np-search').value||'').toLowerCase(),shownN=0;f.querySelectorAll('.np-list label').forEach(function(l){var v=l.querySelector('input').value,ok=rel.has(v)&&v.toLowerCase().indexOf(q)>-1;l.style.display=ok?'':'none';if(rel.has(v))shownN++});if(shownN<t)cnt='Showing '+shownN+' relevant of '+t+' · '+n+' selected'}
+    f.querySelector('.np-count').textContent=cnt}
+  syncDate();KEYS.forEach(sync);
+  p.addEventListener('click',function(e){var b=e.target.closest('.np-dd');if(!b)return;var f=b.parentNode,open=!f.classList.contains('open');p.querySelectorAll('.np-f.open').forEach(function(x){x.classList.remove('open');x.querySelector('.np-dd').setAttribute('aria-expanded','false')});if(open){f.classList.add('open');b.setAttribute('aria-expanded','true');if(f.dataset.k==='taster_twitter_handle'){sync('taster_twitter_handle');}var s=f.querySelector('.np-search');s&&s.focus({preventScroll:true})}});
+  p.addEventListener('change',function(e){var c=e.target;if(c.type==='radio'){pend.date.mode=c.value;syncDate();return}if(c.dataset.all){var k=c.dataset.all;pend[k]=c.checked?new Set(D[k]):new Set();sync(k)}else if(c.dataset.k){var k2=c.dataset.k;c.checked?pend[k2].add(c.value):pend[k2].delete(c.value);sync(k2)}if(c.dataset.k!=='taster_twitter_handle'&&c.dataset.all!=='taster_twitter_handle')sync('taster_twitter_handle')});
+  p.addEventListener('input',function(e){if(!e.target.classList.contains('np-search'))return;var f=e.target.closest('.np-f'),k=f.dataset.k,q=e.target.value.toLowerCase();if(k==='taster_twitter_handle'){sync(k);return}f.querySelectorAll('.np-list label').forEach(function(l){l.style.display=l.textContent.toLowerCase().indexOf(q)>-1?'':'none'})});
+  p.querySelector('.np-apply').addEventListener('click',function(){p.querySelectorAll('.np-f.open').forEach(function(x){x.classList.remove('open')});applied=clone(pend);render()});
+}
+
+
+(function(){var f=document.getElementById('h9fit'),zb=document.getElementById('zb');if(!f)return;var card=zb.querySelector('.zb-card'),img=document.getElementById('zbImg'),cap=document.getElementById('zbCap'),win=f.querySelector('.h9-win'),home=win.parentNode,ph=document.createElement('div'),panel=win.querySelector('.hero-panel'),panelHTML=panel.innerHTML,last;
+function open(){last=document.activeElement;ph.style.height=win.offsetHeight+'px';home.insertBefore(ph,win);img.hidden=true;card.classList.add('mock','proto');card.insertBefore(win,cap);side=panel;side.innerHTML='';buildNew();cap.innerHTML='<b>Try it.</b> Open a filter, search, pick values or a relative date, then Apply Changes. Sample data.';zb.hidden=false;zb.querySelector('.lb-x').focus()}
 f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
-new MutationObserver(function(){if(zb.hidden&&clone){clone.remove();clone=null;img.hidden=false;card.classList.remove('mock')}}).observe(zb,{attributes:true,attributeFilter:['hidden']})})();
+new MutationObserver(function(){if(zb.hidden&&card.classList.contains('proto')){home.insertBefore(win,ph);ph.remove();panel.innerHTML=panelHTML;card.classList.remove('mock','proto');img.hidden=false;applied=fresh();render();last&&last.focus()}}).observe(zb,{attributes:true,attributeFilter:['hidden']})})();
+
 
 })();
 </script>
