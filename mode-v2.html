@@ -1265,6 +1265,74 @@ html,body,#page-content{background:#FFFFFF}
 .fr8-side:hover img{transform:scale(1.04)}
 @media (prefers-reduced-motion:reduce){.fr8 *{animation:none!important;transition:none!important}.fr8-arrow path{stroke-dashoffset:0}}
 @media (max-width:900px){.h9{grid-template-columns:1fr}.h9-art{height:430px}.h9-panel{width:230px;right:0}.h9-date{width:230px}.fr8{grid-template-columns:1fr}.fr8-arrow{transform:rotate(90deg);width:80px;margin:0 auto}}
+
+/* v11 */
+.tg{position:fixed;top:22px;right:24px;z-index:120;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(255,255,255,.55);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);box-shadow:0 8px 24px rgba(30,40,80,.10),inset 0 0 0 1px rgba(255,255,255,.7),0 0 0 1px rgba(30,40,80,.06)}
+.tg button{border:0!important;background:transparent!important;border-radius:999px;padding:7px 14px!important;font-size:13px;font-weight:500;color:#6B6A73!important;cursor:pointer;transition:all .2s}
+.tg button[aria-pressed="true"]{background:#FFFFFF!important;color:#1F1F23!important;box-shadow:0 2px 8px rgba(30,40,80,.12)}
+.tg button:focus-visible{outline:2px solid #4A67E8;outline-offset:2px}
+.rail .tldr{display:none}
+.h9{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)!important}
+.h9-art{min-width:0}.h9-fit{width:100%}
+.h9 .h6-title{font-size:clamp(38px,4vw,54px)!important}
+.h9 .meta6{grid-template-columns:1fr 1fr!important;gap:16px 24px!important}
+.h9-art{height:auto!important}
+.h9-fit{position:relative;transform-origin:0 0}
+.h9-win{width:900px;transform-origin:0 0;animation:up4 1s .3s both}
+.h9-win .hero-screen{height:520px}
+.h9-glow{inset:10% -5% -5% 5%!important}
+.ps6{grid-template-columns:1fr 40px 1fr!important;align-items:stretch;gap:16px!important}
+.ps-arrow{align-self:center;width:40px}
+.pcard,.scard{padding:0!important;overflow:hidden;display:flex;flex-direction:column}
+.pcard>p,.scard>p{padding:0 28px}
+.pcard>p:last-child,.scard>p:last-child{padding-bottom:28px}
+.snip{height:150px;overflow:hidden;position:relative;margin-bottom:22px;background:#FAFAF8;border-bottom:1px solid #EFEDE7}
+.snip img{width:62%;margin:-40px auto 0;display:block}
+.snip-new img{margin-top:-110px}
+.snip::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50px;background:linear-gradient(transparent,#FAFAF8)}
+.scard{background:#EEF2FF!important;border-color:#D6DEFC!important}
+.scard .snip{background:#F6F8FF;border-bottom-color:#D6DEFC}.scard .snip::after{background:linear-gradient(transparent,#F6F8FF)}
+.dot6{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.dot6.red{background:#E0614A}.dot6.blue{background:#4A67E8}
+.ba5{grid-template-columns:250px 1fr 250px!important}
+.ba5 .shot{background:#FFF}
+.zone.on{background:rgba(88,92,230,.14)!important}
+.notes li.on{border-color:#585CE6!important;background:#F4F4FE!important}
+.notes li.on::before{background:#585CE6!important;color:#FFF!important}
+.ba5 .pin{background:#585CE6!important}
+.zoomable{cursor:zoom-in;position:relative;transition:transform .3s,box-shadow .3s}
+.zoomable:hover{transform:translateY(-3px)}
+.zoomable:focus-visible{outline:2px solid #4A67E8;outline-offset:4px}
+.zhint{margin-left:auto;font-size:12px;color:#7A7882;opacity:0;transition:opacity .2s}
+.zoomable:hover .zhint,.zoomable:focus .zhint{opacity:1}
+.zcap{display:none}
+.dv6 figure+.zcap{display:none}
+.zb{position:fixed;inset:0;z-index:210;background:rgba(20,20,28,.6);display:flex;align-items:center;justify-content:center;padding:24px}
+.zb[hidden]{display:none}
+.zb-card{position:relative;max-width:min(1200px,96vw);background:#FFF;border-radius:14px;padding:44px 24px 20px;box-shadow:0 30px 80px rgba(0,0,0,.3)}
+.zb-card img{display:block;max-width:100%;max-height:76vh;margin:0 auto;border-radius:8px}
+.zb-card p{margin:14px 4px 0;font-size:15px;line-height:1.5;color:#4A4A52}
+.ind6{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.ic{margin:0;padding:16px;border:1px solid #E7E4DC;border-radius:12px;background:#FFF;transition:transform .25s,box-shadow .25s}
+.ic:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(30,40,80,.08)}
+.ic-img{border-radius:8px;overflow:hidden;background:#FAFAFA}
+.ic figcaption{text-align:left!important;margin-top:14px!important}
+.ic figcaption b{display:inline!important;margin-right:8px;font-size:15px}
+.ic ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.5;color:#6B6A73}
+.ic.chosen{border-color:#4A67E8;box-shadow:0 0 0 3px rgba(74,103,232,.12)}
+.ic.ruled{opacity:.6}
+.ib{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:500;vertical-align:2px}
+.ib-ok{background:#4A67E8;color:#FFF}.ib-no{background:#F1EFEA;color:#7A7882}
+.ice figure.win{display:none}
+.vt-card{padding:16px!important;gap:10px!important}
+.vt-card img{max-height:170px!important}
+.vt{max-width:820px;margin-left:auto;margin-right:auto}
+.dots6 i.on{background:#4A67E8!important}
+.meter6 i{background:#4A67E8!important}
+.vt-bar i{background:#4A67E8!important}
+.vt-card.mine{border-color:#4A67E8!important}.vt-card.mine::before{background:#4A67E8!important}
+@media (max-width:1300px){.tg{top:auto;bottom:20px;right:16px}}
+@media (max-width:900px){.h9{grid-template-columns:1fr!important}.h9-art{margin-top:32px}.ps6{grid-template-columns:1fr!important}.ps-arrow{transform:rotate(90deg);margin:0 auto}.ind6{grid-template-columns:1fr 1fr}.ba5{grid-template-columns:1fr 1fr!important}.h9-art{margin-top:24px}}
 </style>
 </head>
 <body class="case-page">
@@ -1290,13 +1358,13 @@ html,body,#page-content{background:#FFFFFF}
 
 <!-- HERO - full width image only -->
 <main class="m6">
+<div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
 
 <header class="h6" id="top">
   <div class="c">
     <div class="h9">
       <div class="h9-text">
-        <div class="h9-top"><p class="h9-brand"><b>Mode</b><span>|</span>Report Filters</p>
-          <div class="tldr" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TL;DR</button></div></div>
+        <div class="h9-top"><p class="h9-brand"><b>Mode</b><span>|</span>Report Filters</p></div>
         <h1 class="h6-title">Rethinking report filters</h1>
         <p class="h6-lede">Helping business users easily navigate, refine and coordinate data insights in Mode, an analytics tool from ThoughtSpot.</p>
         <dl class="meta6">
@@ -1308,8 +1376,17 @@ html,body,#page-content{background:#FFFFFF}
       </div>
       <div class="h9-art">
         <div class="h9-glow"></div>
-        <img class="h9-date" src="images/mode/final-date.webp" alt="">
-        <figure class="h9-panel"><img src="images/mode/final-panel.webp" alt="The redesigned Mode report filter panel"></figure>
+        <div class="h9-fit" id="h9fit"><div class="win win-hero h9-win">
+          <div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">app.mode.com / Wine Reviews Report</span></div>
+          <div class="hero-screen">
+            <div class="rep">
+              <div class="kpis"><div><span>Reviews</span><b data-kpi="n">0</b></div><div><span>Avg. points</span><b data-kpi="pts">0</b></div><div><span>Avg. price</span><b data-kpi="price">$0</b></div></div>
+              <div class="chart"><div class="chart-head"><b>Reviews by region</b><span id="dateTxt"></span></div><div class="bars" id="bars"></div><p class="empty" id="empty" hidden></p></div>
+              <div class="tbl"><div class="chart-head"><b>Latest reviews</b><span id="rowsTxt"></span></div><table><thead><tr><th>Date</th><th>Region</th><th>Reviewer</th><th>Pts</th></tr></thead><tbody id="tbody"></tbody></table></div>
+            </div>
+            <div class="hero-panel"><img src="images/mode/final-panel.webp" alt="The redesigned report filter panel"></div>
+          </div>
+        </div></div>
       </div>
     </div>
     <div class="nums h9-nums">
@@ -1321,7 +1398,6 @@ html,body,#page-content{background:#FFFFFF}
 </header>
 
 <div class="rail" id="rail" role="navigation" aria-label="Case study sections">
-  <div class="tldr" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TL;DR</button></div>
   <a href="#overview">Overview</a><a href="#hmw">Framing</a><a href="#phase1">Phase 01</a><a href="#phase2" class="long">Phase 02</a><a href="#iterate" class="long">Iteration</a><a href="#research">Research</a><a href="#final">Final</a><a href="#learn">Takeaways</a>
 </div>
 
@@ -1336,8 +1412,9 @@ html,body,#page-content{background:#FFFFFF}
     <img class="ov6-img" src="images/mode/key-user.webp" alt="Illustration of a data analyst, our key user, in front of charts">
   </div>
   <div class="c ps6">
-    <div class="card6"><p class="lab">Problem</p><p>Users encounter difficulty sifting through extensive data and are limited to basic filtering capabilities within existing reports.</p></div>
-    <div class="card6 dark6"><p class="lab">Solution</p><p>New filtering capabilities, offering more ways to transform and understand what's going on in their data.</p></div>
+    <div class="card6 pcard"><div class="snip snip-old"><img src="images/mode/old-filters-clean.webp" alt="Old filter panel: every value listed as a checkbox"></div><p class="lab"><i class="dot6 red"></i>Problem</p><p>Users encounter difficulty sifting through extensive data and are limited to basic filtering capabilities within existing reports.</p></div>
+    <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="card6 scard"><div class="snip snip-new"><img src="images/mode/new-filters-clean.webp" alt="New filter panel: compact dropdowns with search"></div><p class="lab"><i class="dot6 blue"></i>Solution</p><p>New filtering capabilities, offering more ways to transform and understand what's going on in their data.</p></div>
   </div>
 </section>
 
@@ -1360,11 +1437,11 @@ html,body,#page-content{background:#FFFFFF}
     
     <div class="ba5">
       <figure class="win ba5-win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">Old filters</span></div>
-        <div class="shot"><img src="images/mode/old-filters-hd.webp" alt="The original filter panel">
-          <span class="zone" data-k="1" style="left:6%;top:1.2%;width:91%;height:10.4%"></span>
-          <span class="zone" data-k="2" style="left:2%;top:40.6%;width:91%;height:28.4%"></span>
-          <span class="pin" data-k="1" style="left:96%;top:2%">1</span>
-          <span class="pin" data-k="2" style="left:92%;top:41.5%">2</span></div></figure>
+        <div class="shot"><img src="images/mode/old-filters-clean.webp" alt="The original filter panel">
+          <span class="zone" data-k="1" style="left:0%;top:1.2%;width:86%;height:10.4%"></span>
+          <span class="zone" data-k="2" style="left:0%;top:40.6%;width:82%;height:28.4%"></span>
+          <span class="pin" data-k="1" style="left:84%;top:2%">1</span>
+          <span class="pin" data-k="2" style="left:80%;top:41.5%">2</span></div></figure>
       <ol class="notes">
         <li data-k="1"><b>Button clutter</b>Too many actions compete for attention.</li>
         <li data-k="2"><b>Never-ending scroll</b>Most filters have 20+ values in them.</li>
@@ -1372,11 +1449,11 @@ html,body,#page-content{background:#FFFFFF}
         <li data-k="4"><b>Re-positioned buttons</b>Data analysts tend to work from the top down. The new placement supports that workflow.</li>
       </ol>
       <figure class="win ba5-win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">Updated filters</span></div>
-        <div class="shot"><img src="images/mode/new-filters-hd.webp" alt="The updated filter panel">
+        <div class="shot"><img src="images/mode/new-filters-clean.webp" alt="The updated filter panel">
           <span class="zone" data-k="3" style="left:7%;top:6.4%;width:88%;height:11.6%"></span>
           <span class="zone" data-k="4" style="left:7%;top:90.4%;width:88%;height:8%"></span>
-          <span class="pin" data-k="3" style="left:94%;top:7.2%">3</span>
-          <span class="pin" data-k="4" style="left:94%;top:91.2%">4</span></div></figure>
+          <span class="pin" data-k="3" style="left:93%;top:7.2%">3</span>
+          <span class="pin" data-k="4" style="left:93%;top:91.2%">4</span></div></figure>
     </div>
   </div>
 </section>
@@ -1395,12 +1472,12 @@ html,body,#page-content{background:#FFFFFF}
         <h3 class="h3">Display relevant values</h3>
         <p class="p">Display relevant values filters dynamically adjust the available filter options based on the current data set, so users only see choices that are pertinent to their other filter selections. We did extensive whiteboarding and brainstorming to understand how the filters interact behind the scenes and decide what should or shouldn't be displayed to users.</p>
       </div>
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">FigJam</span></div><img src="images/mode/logic-flow.webp" alt="Flow diagram of how cascading filters update each other"></figure>
+      <figure class="win zoomable" tabindex="0" role="button" aria-label="Enlarge the cascading logic flow" data-zoom="images/mode/logic-flow-light.webp" data-cap="Mapping how cascading filters affect each other, so we knew what each filter should show after every selection."><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">FigJam</span><span class="zhint">⤢ Click to zoom</span></div><img src="images/mode/logic-flow.webp" alt="Flow diagram of how cascading filters update each other"><figcaption class="zcap">Cascading logic, mapped in FigJam</figcaption></figure>
     </div>
     <div class="ice">
       <h3 class="h3">Signalling which filters are "relevant"</h3>
       <p class="p">Cascading filters needed a visual cue so users knew this filter behaved differently. We explored five indicators.</p>
-      <figure class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">Indicator explorations</span></div><img src="images/mode/icon-explorations.webp" alt="Five indicator explorations: filter + indicator, filter + details, filter + link, general filter icon, link icon, each with pros and cons"></figure>
+      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><span class="ib ib-ok">Shipped, with a tooltip</span><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure></div>
       <p class="p ice-out">We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p>
     </div>
   </div>
@@ -1476,6 +1553,7 @@ html,body,#page-content{background:#FFFFFF}
   </div>
 </section>
 
+<div class="zb" id="zb" hidden><div class="zb-card" role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" class="lb-x" aria-label="Close">×</button><img id="zbImg" alt=""><p id="zbCap"></p></div></div>
 <div class="lb" id="lb" hidden>
   <div class="lb-card" role="dialog" aria-modal="true" aria-label="Iteration detail">
     <button type="button" class="lb-x" aria-label="Close">×</button>
@@ -1602,6 +1680,14 @@ document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='
 
 
 new IntersectionObserver(function(es){if(es[0].isIntersecting)document.getElementById('fr8').classList.add('in')},{threshold:.4}).observe(document.getElementById('fr8'));
+
+/* zoom */
+(function(){var zb=document.getElementById('zb'),last;function open(f){last=f;document.getElementById('zbImg').src=f.dataset.zoom;document.getElementById('zbImg').alt=f.querySelector('img').alt;document.getElementById('zbCap').textContent=f.dataset.cap;zb.hidden=false;zb.querySelector('.lb-x').focus()}
+function close(){zb.hidden=true;last&&last.focus()}
+document.querySelectorAll('.zoomable').forEach(function(f){f.addEventListener('click',function(){open(f)});f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(f)}})});
+zb.addEventListener('click',function(e){if(e.target===zb||e.target.closest('.lb-x'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!zb.hidden)close()})})();
+/* hero fit */
+(function(){var f=document.getElementById('h9fit');if(!f)return;var w=f.firstElementChild;function fit(){var k=Math.min(1,f.clientWidth/900);w.style.transform='scale('+k+')';f.style.height=(w.offsetHeight*k)+'px'}fit();addEventListener('resize',fit)})();
 
 })();
 </script>
