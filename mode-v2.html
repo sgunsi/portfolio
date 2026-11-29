@@ -1333,6 +1333,36 @@ html,body,#page-content{background:#FFFFFF}
 .vt-card.mine{border-color:#4A67E8!important}.vt-card.mine::before{background:#4A67E8!important}
 @media (max-width:1300px){.tg{top:auto;bottom:20px;right:16px}}
 @media (max-width:900px){.h9{grid-template-columns:1fr!important}.h9-art{margin-top:32px}.ps6{grid-template-columns:1fr!important}.ps-arrow{transform:rotate(90deg);margin:0 auto}.ind6{grid-template-columns:1fr 1fr}.ba5{grid-template-columns:1fr 1fr!important}.h9-art{margin-top:24px}}
+
+/* v12 */
+.h9-brand img{height:40px;width:auto;border-radius:6px}
+.h9-brand span{color:#6B6A73!important;font-size:16px}
+.h9{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)!important;gap:40px!important}
+.h9 .h6-title{font-size:clamp(36px,3.6vw,50px)!important}
+.mon{display:inline-block;transform-origin:0 0}
+.mon-screen{padding:14px 14px 22px;border-radius:18px;background:#1E1E22;box-shadow:0 40px 90px rgba(30,40,80,.25),inset 0 0 0 1px #3A3A40}
+.mon-screen .win{border-radius:6px!important;box-shadow:none!important;animation:none}
+.mon-neck{width:110px;height:56px;margin:0 auto;background:linear-gradient(#C9CBD2,#E4E5EA);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.mon-foot{width:280px;height:12px;margin:0 auto;border-radius:6px 6px 10px 10px;background:linear-gradient(#E9EAEE,#C9CBD2);box-shadow:0 14px 24px rgba(30,40,80,.15)}
+.h9-fit{animation:up4 1s .3s both}
+.snip{height:190px!important;display:flex;justify-content:center;align-items:flex-start;padding-top:18px;box-sizing:border-box}
+.snip img{width:auto!important;height:240px!important;margin:0!important;border-radius:8px;box-shadow:0 8px 20px rgba(30,40,80,.08)}
+.schip{position:absolute;left:14px;top:12px;z-index:2;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.92);font-size:12px;font-weight:500;color:#4A4A52;box-shadow:0 2px 8px rgba(30,40,80,.08)}
+.scard .schip{color:#3348B8}
+.ba5 .shot img{width:100%}
+.ic{position:relative}
+.ic-tag{position:absolute;top:12px;right:12px;z-index:2;padding:3px 10px;border-radius:999px;background:#4A67E8;color:#FFF;font-size:12px;font-weight:500}
+.ic-out{padding:20px;border-radius:12px;background:#EEF2FF;border:1px solid #D6DEFC;display:flex;flex-direction:column}
+.ic-out .lab{color:#3348B8;margin-bottom:8px}
+.ic-out p:not(.lab){margin:0 0 14px;font-size:15px;line-height:1.55;color:#2A2A30}
+.ic-out img{margin-top:auto;border-radius:8px;background:#FFF;border:1px solid #D6DEFC}
+.vt-card{padding:12px!important}
+.vt-card img{max-height:none!important;width:100%!important}
+.vt{max-width:760px!important}
+.tg{position:static!important;display:inline-flex!important;margin-bottom:16px}
+.tg-hero{display:none!important}
+@media (max-width:1300px){.tg-hero{display:inline-flex!important;margin:0}}
+@media (max-width:900px){.h9{grid-template-columns:1fr!important}.mon-screen{padding:8px 8px 14px;border-radius:12px}.mon-neck{width:60px;height:30px}.mon-foot{width:150px}.snip img{height:200px!important}}
 </style>
 </head>
 <body class="case-page">
@@ -1358,13 +1388,12 @@ html,body,#page-content{background:#FFFFFF}
 
 <!-- HERO - full width image only -->
 <main class="m6">
-<div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
 
 <header class="h6" id="top">
   <div class="c">
     <div class="h9">
       <div class="h9-text">
-        <div class="h9-top"><p class="h9-brand"><b>Mode</b><span>|</span>Report Filters</p></div>
+        <div class="h9-top"><p class="h9-brand"><img src="images/mode/ts-mode-logo.webp" alt="ThoughtSpot and Mode"><span>Report Filters</span></p><div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
         <h1 class="h6-title">Rethinking report filters</h1>
         <p class="h6-lede">Helping business users easily navigate, refine and coordinate data insights in Mode, an analytics tool from ThoughtSpot.</p>
         <dl class="meta6">
@@ -1376,7 +1405,7 @@ html,body,#page-content{background:#FFFFFF}
       </div>
       <div class="h9-art">
         <div class="h9-glow"></div>
-        <div class="h9-fit" id="h9fit"><div class="win win-hero h9-win">
+        <div class="h9-fit" id="h9fit"><div class="mon"><div class="mon-screen"><div class="win win-hero h9-win">
           <div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-url">app.mode.com / Wine Reviews Report</span></div>
           <div class="hero-screen">
             <div class="rep">
@@ -1386,7 +1415,7 @@ html,body,#page-content{background:#FFFFFF}
             </div>
             <div class="hero-panel"><img src="images/mode/final-panel.webp" alt="The redesigned report filter panel"></div>
           </div>
-        </div></div>
+        </div></div><div class="mon-neck"></div><div class="mon-foot"></div></div></div>
       </div>
     </div>
     <div class="nums h9-nums">
@@ -1398,6 +1427,7 @@ html,body,#page-content{background:#FFFFFF}
 </header>
 
 <div class="rail" id="rail" role="navigation" aria-label="Case study sections">
+  <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
   <a href="#overview">Overview</a><a href="#hmw">Framing</a><a href="#phase1">Phase 01</a><a href="#phase2" class="long">Phase 02</a><a href="#iterate" class="long">Iteration</a><a href="#research">Research</a><a href="#final">Final</a><a href="#learn">Takeaways</a>
 </div>
 
@@ -1412,9 +1442,9 @@ html,body,#page-content{background:#FFFFFF}
     <img class="ov6-img" src="images/mode/key-user.webp" alt="Illustration of a data analyst, our key user, in front of charts">
   </div>
   <div class="c ps6">
-    <div class="card6 pcard"><div class="snip snip-old"><img src="images/mode/old-filters-clean.webp" alt="Old filter panel: every value listed as a checkbox"></div><p class="lab"><i class="dot6 red"></i>Problem</p><p>Users encounter difficulty sifting through extensive data and are limited to basic filtering capabilities within existing reports.</p></div>
+    <div class="card6 pcard"><div class="snip snip-old"><img src="images/mode/snip-old.webp" alt="Old filter: every value listed as a checkbox"><span class="schip">Before · every value listed, 20+ per filter</span></div><p class="lab"><i class="dot6 red"></i>Problem</p><p>Users encounter difficulty sifting through extensive data and are limited to basic filtering capabilities within existing reports.</p></div>
     <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div class="card6 scard"><div class="snip snip-new"><img src="images/mode/new-filters-clean.webp" alt="New filter panel: compact dropdowns with search"></div><p class="lab"><i class="dot6 blue"></i>Solution</p><p>New filtering capabilities, offering more ways to transform and understand what's going on in their data.</p></div>
+    <div class="card6 scard"><div class="snip snip-new"><img src="images/mode/snip-new.webp" alt="New filter: compact dropdown with search"><span class="schip">After · compact dropdown with search</span></div><p class="lab"><i class="dot6 blue"></i>Solution</p><p>New filtering capabilities, offering more ways to transform and understand what's going on in their data.</p></div>
   </div>
 </section>
 
@@ -1477,8 +1507,7 @@ html,body,#page-content{background:#FFFFFF}
     <div class="ice">
       <h3 class="h3">Signalling which filters are "relevant"</h3>
       <p class="p">Cascading filters needed a visual cue so users knew this filter behaved differently. We explored five indicators.</p>
-      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><span class="ib ib-ok">Shipped, with a tooltip</span><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure></div>
-      <p class="p ice-out">We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p>
+      <div class="ind6"><figure class="ic "><div class="ic-img"><img src="images/mode/ind-indicator.webp" alt="Filter + indicator exploration"></div><figcaption><b>Filter + indicator</b><ul><li>Clarifies this filter is different from the others</li><li>Looks like a filter notification</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-details.webp" alt="Filter + details exploration"></div><figcaption><b>Filter + details</b><ul><li>Not a clear indicator of "cascading filters"</li><li>Reads as just another filter</li></ul></figcaption></figure><figure class="ic chosen"><span class="ic-tag">Shipped, with a tooltip</span><div class="ic-img"><img src="images/mode/ind-link.webp" alt="Filter + link exploration"></div><figcaption><b>Filter + link</b><ul><li>Could read as an externally shared filter</li><li>Detailed icon gets unclear when zoomed out</li></ul></figcaption></figure><figure class="ic "><div class="ic-img"><img src="images/mode/ind-general.webp" alt="General filter icon exploration"></div><figcaption><b>General filter icon</b><ul><li>Could be confused with a working filter</li><li>Too general</li></ul></figcaption></figure><figure class="ic ruled"><div class="ic-img"><img src="images/mode/ind-linkicon.webp" alt="Link icon exploration"></div><figcaption><b>Link icon</b><span class="ib ib-no">Ruled out early</span><ul><li>How Looker shows these filters</li><li>In Mode, already means external sharing</li></ul></figcaption></figure><div class="ic-out"><p class="lab">Outcome</p><p>We went with a variation of the filter + link icon, with a tooltip explanation for when the feature first launches.</p><img src="images/mode/relevant-values.webp" alt="Tooltip: this filter only shows relevant values based on other filter selections"></div></div>
     </div>
   </div>
 </section>
@@ -1498,8 +1527,8 @@ html,body,#page-content{background:#FFFFFF}
     <h2 class="h2">It came down to two main approaches</h2>
     <p class="p">After sharing these at a design review with mixed feedback, we ran user research for more input. Before you scroll on: which would you pick?</p>
     <div class="vt" id="vt">
-      <div class="vt-col"><p class="vt-name">Button approach</p><button type="button" class="vt-card" data-v="button" aria-label="Pick the button approach"><img src="images/mode/approach-1.webp" alt="Button approach: Edit date range button"><span class="vt-bar"><i></i></span><span class="vt-pct"></span></button></div>
-      <div class="vt-col"><p class="vt-name">Icon approach</p><button type="button" class="vt-card" data-v="icon" aria-label="Pick the icon approach"><img src="images/mode/approach-2.webp" alt="Icon approach: calendar and slider icons"><span class="vt-bar"><i></i></span><span class="vt-pct"></span></button></div>
+      <div class="vt-col"><p class="vt-name">Button approach</p><button type="button" class="vt-card" data-v="button" aria-label="Pick the button approach"><img src="images/mode/approach-1-t.webp" alt="Button approach: Edit date range button"><span class="vt-bar"><i></i></span><span class="vt-pct"></span></button></div>
+      <div class="vt-col"><p class="vt-name">Icon approach</p><button type="button" class="vt-card" data-v="icon" aria-label="Pick the icon approach"><img src="images/mode/approach-2-t.webp" alt="Icon approach: calendar and slider icons"><span class="vt-bar"><i></i></span><span class="vt-pct"></span></button></div>
     </div>
     <p class="vt-you" id="vtBig" aria-live="polite"></p>
 
@@ -1687,7 +1716,7 @@ function close(){zb.hidden=true;last&&last.focus()}
 document.querySelectorAll('.zoomable').forEach(function(f){f.addEventListener('click',function(){open(f)});f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(f)}})});
 zb.addEventListener('click',function(e){if(e.target===zb||e.target.closest('.lb-x'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!zb.hidden)close()})})();
 /* hero fit */
-(function(){var f=document.getElementById('h9fit');if(!f)return;var w=f.firstElementChild;function fit(){var k=Math.min(1,f.clientWidth/900);w.style.transform='scale('+k+')';f.style.height=(w.offsetHeight*k)+'px'}fit();addEventListener('resize',fit)})();
+(function(){var f=document.getElementById('h9fit');if(!f)return;var w=f.firstElementChild;function fit(){var k=Math.min(1,f.clientWidth/w.offsetWidth);w.style.transform='scale('+k+')';f.style.height=(w.offsetHeight*k)+'px'}fit();addEventListener('resize',fit)})();
 
 })();
 </script>
