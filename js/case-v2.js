@@ -122,3 +122,5 @@ timer=setInterval(tick,3800);
 cards.forEach(function(c){c.addEventListener('mouseenter',function(){held=true;cards.forEach(function(o){o.classList.remove('on')});say(c.getAttribute('data-say'));hop()});c.addEventListener('mouseleave',function(){held=false})});
 art.querySelector('img').addEventListener('click',function(){hop();say("Hi! I'm Avi.")});
 art.addEventListener('animationend',function(e){if(e.animationName==='aviHop')art.classList.remove('hop')})})();
+/* pantry final reveal: fan out once the stage is well in view */
+(function(){var w=document.querySelector('.fx-wrap');if(!w)return;if(!('IntersectionObserver' in window)){w.classList.add('go');return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){w.classList.add('go');o.disconnect()}})},{threshold:.35});o.observe(w)})();
