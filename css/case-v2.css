@@ -1602,3 +1602,29 @@ html,body,#page-content{background:#FFFFFF}
 .c-ic{display:block;width:56px;height:56px;object-fit:contain;margin:0 0 14px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
 .card6:hover>.c-ic{transform:translateY(-4px) rotate(-6deg) scale(1.08)}
 .pt-tk li{grid-template-columns:auto 1fr!important;align-items:baseline!important}
+/* pantry round 6 */
+.pt-goal-c{display:flex;align-items:center;gap:20px;padding:18px 24px!important;background:#EEF2FF;border:1px solid #D6DEFC;border-radius:12px}
+.pt-goal-c .lab{margin:0!important;flex:none;white-space:nowrap}
+.pt-goal-c .pt-goal-t{margin:0!important;padding:0!important;font-size:17px;line-height:1.5;color:#2A2A30}
+@media (max-width:700px){.pt-goal-c{flex-direction:column;align-items:flex-start;gap:6px}}
+.pt-play-t .card6,.pt-5 .card6{text-align:center;display:flex;flex-direction:column;align-items:center}
+.pt-play-t .c-ic{width:76px;height:76px;margin:4px auto 14px}
+.pt-5 .c-ic{width:88px;height:88px;margin:4px auto 16px}
+.pt-play-t .card6 p{font-size:15px;line-height:1.5}
+.ds-tokens{gap:20px}
+.ds-tokens .card6{padding:30px}
+.ds-sws{gap:14px!important}.ds-sw{width:76px!important}.ds-sw i{height:64px;border-radius:14px}
+.ds-sw b{font-size:15px;margin-top:10px}.ds-sw small{font-size:13px}
+.ds-type .t1{font-size:34px}.ds-type .t2{font-size:22px}.ds-type .t3{font-size:16px}
+.ds-shape{gap:12px}.ds-shape i{height:56px;padding:0 24px;font-size:16px}.ds-shape i:last-child{width:56px!important;padding:0}
+.ds-note{font-size:15px}
+.ds-grid{grid-template-columns:repeat(3,1fr)!important;gap:20px}
+.ds-c>div.ds-v{height:320px;padding:28px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center}
+.ds-c .ds-v img{max-width:100%;max-height:100%;object-fit:contain}
+.ds-c .ds-stack img{width:100%;max-height:none}
+.ds-c figcaption{padding:18px 22px 22px}
+.ds-c b{font-size:18px}.ds-c span{font-size:15.5px;margin-top:6px}
+@media (max-width:1100px){.ds-sw{width:60px!important}.ds-sw i{height:52px}}
+@media (max-width:1000px){.ds-grid{grid-template-columns:1fr 1fr!important}}
+@media (max-width:700px){.ds-grid{grid-template-columns:1fr!important}.ds-c>div.ds-v{height:260px}}
+.ds-tokens{grid-template-columns:1.25fr 1fr 1fr!important}.ds-type .t1{font-size:30px}@media (max-width:1000px){.ds-tokens{grid-template-columns:1fr!important}}
