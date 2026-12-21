@@ -1566,3 +1566,23 @@ html,body,#page-content{background:#FFFFFF}
 .avi-voice>div:hover,.avi-voice>div.on{transform:translateX(6px);border-color:#CFE5B6;box-shadow:0 12px 28px rgba(94,154,31,.12)}
 .avi-voice>div:hover::before,.avi-voice>div.on::before{transform:scaleY(1)}
 @media (prefers-reduced-motion:reduce){.avi-art img,.avi-shadow{animation:none}}
+/* Avi speech from the mouth, takeaways with Avi */
+.avi-art{padding:30px 10px 10px 0!important;align-items:flex-end!important}
+.avi-fig{position:relative;width:min(280px,64%);margin-left:auto;display:flex;flex-direction:column;align-items:center}
+.avi-fig img{width:100%}
+.avi-fig .avi-bub{top:24%;right:62%;left:auto;width:max-content;max-width:200px;border-radius:18px;transform:translateY(-50%)}
+.avi-fig .avi-bub::after{content:"";position:absolute;right:-9px;top:50%;margin-top:-8px;border:8px solid transparent;border-left:11px solid #FFF;border-right:0;filter:drop-shadow(1px 0 0 #EEF0F4)}
+.avi-fig .avi-bub.swap{opacity:0;transform:translateY(-50%) translateX(6px) scale(.96)}
+.avi-hero{grid-template-columns:minmax(300px,460px) 1fr!important}
+#learn .pt-tk{grid-template-columns:1fr 300px!important;align-items:end}
+.tk-ic{width:44px;height:44px;object-fit:contain;align-self:center;transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.tk8 li:hover .tk-ic{transform:scale(1.15) rotate(-6deg)}
+.pt-tk .tk8 li,.pt-tk li{grid-template-columns:44px 1fr;align-items:center}
+.pt-tk-avi{position:relative;margin:0;display:flex;flex-direction:column;align-items:center;padding-top:80px}
+.pt-tk-avi img{width:220px;animation:aviBob 4.5s ease-in-out infinite;transform-origin:50% 100%}
+.pt-tk-avi .tk-bub{top:0;right:auto;left:50%;transform:translateX(-30%);width:max-content}
+.pt-tk-avi .tk-bub::after{content:"";position:absolute;left:30%;bottom:-10px;border:8px solid transparent;border-top:11px solid #FFF;border-bottom:0}
+@media (max-width:900px){#learn .pt-tk{grid-template-columns:1fr!important}.pt-tk-avi{padding-top:70px}.pt-tk-avi img{width:170px}}
+@media (max-width:520px){.avi-fig{width:62%}.avi-fig .avi-bub{max-width:150px;font-size:13px;right:58%}}
+.avi-fig .avi-bub{right:84%;top:27%}
+.pt-tk-avi img{aspect-ratio:auto!important;object-fit:contain!important;border-radius:0!important;box-shadow:none!important;height:auto}
