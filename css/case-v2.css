@@ -1642,3 +1642,9 @@ html,body,#page-content{background:#FFFFFF}
 .ob-c figcaption>span:not(.n10){display:block;margin-top:6px;font-size:15.5px;line-height:1.5;color:#55545E}
 @media (max-width:900px){.ob-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.ob-grid{grid-template-columns:1fr}}
+.h9-own{margin:0 0 -6px}
+.ob-all{margin-top:48px}
+.ob-all .lab{margin-bottom:14px}
+.ob-all .pt-strip img{height:340px;width:auto;flex:none;border-radius:16px;box-shadow:0 0 0 1px #E4E7F0;cursor:zoom-in;scroll-snap-align:start}
+@media (max-width:600px){.ob-all .pt-strip img{height:300px}}
+.h9-own{margin:48px 0 0!important}.h9-own+.h9-nums{margin-top:14px!important}
