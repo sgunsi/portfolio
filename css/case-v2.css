@@ -1586,3 +1586,4 @@ html,body,#page-content{background:#FFFFFF}
 @media (max-width:520px){.avi-fig{width:62%}.avi-fig .avi-bub{max-width:150px;font-size:13px;right:58%}}
 .avi-fig .avi-bub{right:84%;top:27%}
 .pt-tk-avi img{aspect-ratio:auto!important;object-fit:contain!important;border-radius:0!important;box-shadow:none!important;height:auto}
+@media (max-width:900px){.avi-hero{grid-template-columns:1fr!important;gap:24px}.avi-fig{margin:0 auto}}
