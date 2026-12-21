@@ -1526,3 +1526,28 @@ html,body,#page-content{background:#FFFFFF}
 @media (max-width:1000px){.rs-steps{grid-template-columns:1fr 1fr}.ds-tokens{grid-template-columns:1fr}.ds-grid{grid-template-columns:1fr 1fr}.ds-c,.ds-c.w2{grid-column:span 1}}
 @media (max-width:700px){.rs-board{grid-template-columns:1fr}.rs-col{grid-template-columns:1fr}.ds-grid{grid-template-columns:1fr}}
 .ds-sw{width:58px}.ds-sws{gap:10px;flex-wrap:nowrap}
+/* pantry round 4 */
+.avi-hero{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:56px;align-items:center;margin-top:8px}
+.avi-art{position:relative;display:flex;justify-content:center;padding:36px 20px 20px;border-radius:28px;background:radial-gradient(circle at 50% 60%,#E9F5DB 0,#F4F9EC 55%,transparent 72%)}
+.avi-art img{width:100%;max-width:320px;height:auto;animation:aviBob 5s ease-in-out infinite}
+@keyframes aviBob{50%{transform:translateY(-8px) rotate(-1.5deg)}}
+@media (prefers-reduced-motion:reduce){.avi-art img{animation:none}}
+.avi-lead{margin:0 0 10px;font:360 32px/1.2 'Fraunces',serif;color:#2B2937}
+.avi-voice{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.avi-voice>div{background:#FFF;border:1px solid #E4E7F0;border-radius:16px;padding:16px 20px}
+.avi-voice b{font-size:16px;color:#1C1C24}.avi-voice p{margin:4px 0 0;font-size:14.5px;line-height:1.55;color:#55545E}
+.avi-sub{margin-top:56px!important}
+.pt-avi{margin-top:20px!important}
+.pt-fails{margin-top:32px}
+.pt-fails img{display:block;height:150px;width:auto;margin:0 auto 6px}
+.pt-goal{grid-template-columns:1fr!important}
+.pt-ship{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:stretch;margin-top:28px}
+.pt-ship figure img{display:block;width:100%}
+.pt-ship figcaption{padding:16px 20px 18px;border-top:1px solid #EEF0F4}
+.pt-ship figcaption b{display:block;font-size:16px;color:#1C1C24}.pt-ship figcaption span{display:block;margin-top:4px;font-size:14.5px;line-height:1.55;color:#55545E}
+.pt-ship .pt-build{margin:0;max-width:none;align-self:start}
+.pt-5{grid-template-columns:repeat(4,1fr)!important}
+.rs-step b{display:block}
+@media (max-width:900px){.avi-hero,.pt-ship{grid-template-columns:1fr}.pt-5{grid-template-columns:1fr 1fr!important}}
+@media (max-width:600px){.pt-5{grid-template-columns:1fr!important}}
+@media (max-width:600px){.ds-sws{flex-wrap:wrap}.ds-tokens .card6{min-width:0}}

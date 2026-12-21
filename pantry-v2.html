@@ -196,9 +196,9 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
         <h1 class="h6-title">An AI nutrition copilot built for real life</h1>
         <p class="h6-lede">Pantry pairs people with Avi, an AI copilot that plans meals around their schedule, taste and habits instead of asking them to log every bite.</p>
         <dl class="meta6">
-          <div><dt>Role</dt><dd>Product Designer</dd></div>
+          <div><dt>Role</dt><dd>Product Designer, founding team</dd></div>
           <div><dt>Timeline</dt><dd>2025</dd></div>
-          <div><dt>Team</dt><dd>Me, another designer, one engineer and a small founding team</dd></div>
+          <div><dt>Team</dt><dd>2 designers, 2 engineers</dd></div>
           <div><dt>Tools</dt><dd>Figma · Claude Code · Cursor</dd></div>
         </dl>
       </div>
@@ -221,7 +221,6 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
           </div>
           <span class="lv-tap" aria-hidden="true"></span>
         </div></div>
-        <p class="pt-live-cap">Your week, live: switch days, open a meal, see why it fits.</p>
       </div>
     </div>
     <div class="nums h9-nums">
@@ -234,7 +233,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 
 <div class="rail" id="rail" role="navigation" aria-label="Case study sections">
   <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
-  <a href="#problem">Problem</a><a href="#research" class="long">Research</a><a href="#avi">Avi</a><a href="#onboarding">Onboarding</a><a href="#app">Core app</a><a href="#system">Site &amp; build</a><a href="#learn">Takeaways</a>
+  <a href="#problem">Problem</a><a href="#research" class="long">Research</a><a href="#avi">Avi</a><a href="#onboarding">Onboarding</a><a href="#app">Core app</a><a href="#system">Launch</a><a href="#learn">Takeaways</a>
 </div>
 
 <section class="s6" id="problem">
@@ -242,11 +241,13 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <p class="lab">The problem</p>
     <h2 class="h2">Built to track perfection, not support real life</h2>
     <p class="p wide7">Most nutrition apps tell you what to eat but not how to follow through, and they assume you have no meetings, no cravings and no chaos. We framed the gap as three failures.</p>
-    <figure class="frame6 zoomable pt-wide rv" data-cap="How the landing page tells the problem."><img src="images/pantry/landing-problem.webp" alt="Three cards: Decision fatigue, One-size-fits-all plans, All mind no behavior change"></figure>
+    <div class="fm-3 pt-fails rv">
+      <div class="card6"><img src="images/pantry/fail-1.webp" alt="" aria-hidden="true"><h3>Decision fatigue</h3><p>200+ food choices a day, and apps that ask you to track every one.</p></div>
+      <div class="card6"><img src="images/pantry/fail-2.webp" alt="" aria-hidden="true"><h3>One-size-fits-all plans</h3><p>"Personalized" usually means five onboarding questions.</p></div>
+      <div class="card6"><img src="images/pantry/fail-3.webp" alt="" aria-hidden="true"><h3>All mind, no behavior change</h3><p>Information without the habits to make it stick.</p></div>
+    </div>
   </div>
-  <div class="c ps6" style="grid-template-columns:1fr 40px 1fr">
-    <div class="card6"><p class="lab"><i class="dot6 red"></i>The problem</p><p>200+ food choices a day, "personalized" plans built on five questions, and information without the habits to make it stick.</p></div>
-    <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="c ps6 pt-goal">
     <div class="card6 scard" style="padding:28px!important"><p class="lab"><i class="dot6 blue"></i>The goal</p><p>Make healthy eating feel simple by planning around a person's actual life, and adapting in seconds when that life changes.</p></div>
   </div>
 </section>
@@ -256,10 +257,10 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <p class="lab">Research</p>
     <h2 class="h2">A teardown workshop</h2>
     <p class="p wide7">Each of us went through the onboarding and core flows of apps like Noom and Welling, then logged likes and dislikes side by side. Aavia and Opal fed the visual direction.</p>
-    <div class="rs-steps rv"><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><path d="M14 16.5h5M16.5 14v5"/></svg></span><span class="n10">01</span><b>Pick the apps</b><p>Noom and Welling for flows, Aavia and Opal for visual direction.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18h4"/><path d="M10 8l2 2 3-3"/></svg></span><span class="n10">02</span><b>Walk the flows</b><p>Each of us went through onboarding and the core app on our own.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4M8 12h8M8 16h5"/></svg></span><span class="n10">03</span><b>Log it side by side</b><p>Likes and dislikes, screen by screen, on one shared board.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="12" cy="17" r="2"/><path d="M7.5 8.5l3.5 7M16.5 8.5l-3.5 7M8 7h8"/></svg></span><span class="n10">04</span><b>Pull out patterns</b><p>What kept showing up became the rules for Pantry.</p></div></div>
+    <div class="rs-steps rv"><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><path d="M14 16.5h5M16.5 14v5"/></svg></span><b>Pick the apps</b><p>Noom and Welling for flows, Aavia and Opal for visual direction.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18h4"/><path d="M10 8l2 2 3-3"/></svg></span><b>Walk the flows</b><p>Each of us went through onboarding and the core app on our own.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4M8 12h8M8 16h5"/></svg></span><b>Log it side by side</b><p>Likes and dislikes, screen by screen, on one shared board.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="12" cy="17" r="2"/><path d="M7.5 8.5l3.5 7M16.5 8.5l-3.5 7M8 7h8"/></svg></span><b>Pull out patterns</b><p>What kept showing up became the rules for Pantry.</p></div></div>
     <div class="rs-board rv" aria-label="Teardown board, recreated from our notes">
-      <div class="rs-col"><p class="lab"><i class="dot6 green"></i>What worked</p><div class="rs-note y">Seeing the product early makes a long setup feel worth it</div><div class="rs-note y">No Next button: the choice moves you forward</div><div class="rs-note y">A focus on "why", not just what to eat<em>Noom</em></div><div class="rs-note y">Streaks and scores do motivate</div></div>
-      <div class="rs-col"><p class="lab"><i class="dot6 red"></i>What didn't</p><div class="rs-note p">Extreme weekly weight-loss options felt unsafe</div><div class="rs-note p">Too many screens in a row kill momentum</div><div class="rs-note p">A long progress bar alone doesn't help</div><div class="rs-note p">Scores everywhere start to feel overused</div></div>
+      <div class="rs-col"><p class="lab"><i class="dot6 green"></i>What worked</p><div class="rs-note y">Seeing the product early makes a long setup feel worth it</div><div class="rs-note y">No Next button: the choice moves you forward</div><div class="rs-note y">A focus on "why", not just what to eat<em>Noom</em></div><div class="rs-note y">Streaks and scores keep people coming back</div></div>
+      <div class="rs-col"><p class="lab"><i class="dot6 red"></i>What didn't</p><div class="rs-note p">Extreme weekly weight-loss options felt unsafe</div><div class="rs-note p">Too many screens in a row kill momentum</div><div class="rs-note p">A long progress bar alone doesn't help</div><div class="rs-note p">Pressure to hit a number every week</div></div>
     </div>
     <p class="rs-cap">The teardown board, redrawn from our notes.</p>
     <h3 class="fm-h3" style="margin-top:56px">What we took away</h3>
@@ -268,7 +269,6 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <div class="card6"><span class="n10">02</span><h3>Let a choice move you forward</h3><p>Screens without a Next button feel faster, as long as there's a clear way back.</p></div>
       <div class="card6"><span class="n10">03</span><h3>Learning feels gentle; pressure doesn't</h3><p>Noom's focus on "why" stood out, while extreme weekly weight-loss options felt unsafe.</p></div>
       <div class="card6"><span class="n10">04</span><h3>Too many screens kill momentum</h3><p>Long flows need chapters and visible progress, not just a long bar.</p></div>
-      <div class="card6"><span class="n10">05</span><h3>Streaks and scores can feel overused</h3><p>They motivate, but we wanted progress that explains itself.</p></div>
     </div>
   </div>
 </section>
@@ -278,18 +278,26 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <p class="lab">Defining Avi</p>
     <h2 class="h2">Defining Avi, and the system around him</h2>
     <h3 class="fm-h3" style="margin-top:28px">Who Avi is</h3>
-    <p class="p wide7">Avi is the thread through Pantry: he introduces himself in onboarding, reacts to answers, and lives in the chat tab after. As a friendly avocado, an AI that talks about your eating habits feels warm instead of clinical.</p>
+    <div class="avi-hero rv">
+      <div class="avi-art"><img src="images/pantry/avi-big.webp" alt="Avi, a smiling avocado character"></div>
+      <div class="avi-txt">
+        <p class="avi-lead">Trust through comfort.</p>
+        <p class="p">We found research showing people felt a comfort with AI that they didn't always feel with human coaches. Food, calories and fitness can feel emotional and exhausting, so we wanted Avi to bring some playfulness into that space: a friendly avocado who never judges.</p>
+        <div class="avi-voice">
+          <div><b>Warm, never preachy</b><p>Short, friendly lines that sound like a person, not a nutrition label.</p></div>
+          <div><b>Honest, without judgment</b><p>Avi asks for the truth about takeout and comfort food, then works with it.</p></div>
+          <div><b>Always says why</b><p>Every suggestion comes with a reason, so the AI never feels like a black box.</p></div>
+        </div>
+      </div>
+    </div>
+    <h3 class="fm-h3 avi-sub">Avi across the flow</h3>
     <div class="pt-phones pt-avi rv">
       <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p1-04.webp" data-cap="Avi introduces itself."><div class="pt-ph"><img src="images/pantry/ob/p1-04.webp" alt="Nice to meet you. I'm Avi, your AI nutrition copilot." loading="lazy"></div><figcaption><b>Introduces itself</b><span>"I'm Avi, your AI nutrition copilot, here to make healthy eating feel simple again."</span></figcaption></figure>
       <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p3-01.webp" data-cap="Avi reacts in context."><div class="pt-ph"><img src="images/pantry/ob/p3-01.webp" alt="Avi in a chef hat replying: Great, estimations help." loading="lazy"></div><figcaption><b>Reacts to your answers</b><span>"Great, estimations help. I'll learn more as we go." The chef hat shows up for kitchen questions.</span></figcaption></figure>
       <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p4-05.webp" data-cap="Avi in the chat pattern."><div class="pt-ph"><img src="images/pantry/ob/p4-05.webp" alt="Avi avatar next to a chat bubble: You can be honest." loading="lazy"></div><figcaption><b>Invites honesty</b><span>"You can be honest. We'll help you find a good balance or even healthier alternatives!"</span></figcaption></figure>
       <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p5-07.webp" data-cap="Avi builds up to the plan reveal."><div class="pt-ph"><img src="images/pantry/ob/p5-07.webp" alt="Avi with a spotlight: Ready to see your personalized plan?" loading="lazy"></div><figcaption><b>Cheers you on</b><span>"Ready to see your personalized plan?" before the reveal.</span></figcaption></figure>
     </div>
-    <div class="fm-3 pt-voice rv">
-      <div class="card6"><span class="n10">Voice</span><h3>Warm, never preachy</h3><p>Short, friendly lines that sound like a person, not a nutrition label.</p></div>
-      <div class="card6"><span class="n10">Voice</span><h3>Honest, without judgment</h3><p>Avi asks for the truth about takeout and comfort food, then works with it.</p></div>
-      <div class="card6"><span class="n10">Voice</span><h3>Always says why</h3><p>Every suggestion and question comes with a reason, so the AI never feels like a black box.</p></div>
-    </div>
+    
     <h3 class="fm-h3">The design system</h3>
     <p class="p wide7">One of the big things I worked on was Pantry's design system. With a tiny team building fast, it kept every screen consistent: a three-level type scale, brand and gray color variables, spacing and radius tokens, and the components below. The iOS layer used Apple's Liquid Glass components.</p>
     <div class="ds-tokens rv">
@@ -307,7 +315,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <figure class="ds-c  zoomable" data-zoom="images/pantry/ds/days.webp" data-cap="Day selector."><div><img src="images/pantry/ds/days.webp" alt="Day selector" loading="lazy"></div><figcaption><b>Day selector</b><span>Tap to paint your week.</span></figcaption></figure>
       <figure class="ds-c  zoomable" data-zoom="images/pantry/ds/sliders.webp" data-cap="Scales."><div><img src="images/pantry/ds/sliders.webp" alt="Scales" loading="lazy"></div><figcaption><b>Scales</b><span>Never to daily, no judgment.</span></figcaption></figure>
     </div>
-    <figure class="frame6 zoomable ds-sheet rv"><img src="images/pantry/design-system.webp" alt="Design sheet with colors, buttons, typography and sliders" loading="lazy"><figcaption class="cap6">The working design sheet in Figma.</figcaption></figure>
+    <figure class="frame6 zoomable ds-sheet rv"><img src="images/pantry/design-system.webp" alt="Design sheet with colors, buttons, typography and sliders" loading="lazy"></figure>
 
   </div>
 </section>
@@ -369,14 +377,12 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 
 <section class="s6" id="system">
   <div class="c">
-    <p class="lab">Phase 03 · Site &amp; build</p>
-    <h2 class="h2">One story, from site to app</h2>
-    <div class="fm-row rv">
-      <div class="fm-txt"><span class="n10">01</span><h3>Landing page</h3><p>The marketing site tells the same story as onboarding: why wellness isn't working, how Pantry is built for real life, a "Meet Avi" moment, and a clear split between launch features and the roadmap.</p></div>
-      <figure class="pt-browser pt-tall zoomable" data-zoom="images/pantry/landing.webp" data-cap="The full landing page."><div class="pt-bar" aria-hidden="true"><i></i><i></i><i></i><span>usepantry.ai</span></div><div class="pt-scroll run"><img src="images/pantry/landing.webp" alt="The full Pantry landing page"></div></figure>
+    <p class="lab">Phase 03 · Launch</p>
+    <h2 class="h2">Shipping it with a small team</h2>
+    <div class="pt-ship rv">
+      <figure class="pt-browser zoomable" data-zoom="images/pantry/landing.webp" data-cap="The full Pantry site."><div class="pt-bar" aria-hidden="true"><i></i><i></i><i></i><span>usepantry.ai</span></div><img src="images/pantry/landing-hero.webp" alt="Pantry site hero: Nutrition isn't complicated, it's broken"><figcaption><b>The site</b><span>Tells the same story as onboarding: why wellness isn't working, then Avi, then what's live versus coming next.</span></figcaption></figure>
+      <div class="card6 pt-build"><h3>Building it</h3><p>With no handoff buffer, I worked in Claude Code and Cursor alongside the Figma files, so design and build stayed close. Every flow went through a stakeholder review page before moving to dev-ready.</p></div>
     </div>
-    
-    <div class="card6 pt-build rv"><span class="n10">02</span><h3>Building it</h3><p>With one engineer and no handoff buffer, I worked in Claude Code and Cursor alongside the Figma files, so the design and the build stayed close. Every flow went through a stakeholder review page before moving to dev-ready.</p></div>
   </div>
 </section>
 
