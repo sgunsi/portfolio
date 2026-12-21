@@ -1400,3 +1400,4 @@ html,body,#page-content{background:#FFFFFF}
 .pt-strip img{flex:none;width:132px;height:auto;align-self:flex-start;border-radius:10px;box-shadow:0 0 0 1px #E4E6EC,0 8px 20px rgba(30,40,80,.08);scroll-snap-align:start;cursor:zoom-in;background:#FFF}
 @media (max-width:760px){.pt-film{grid-template-columns:1fr;padding:18px 0 14px 18px;gap:14px}.pt-strip img{width:112px}}
 .pt-strip img{aspect-ratio:120/261;object-fit:cover;object-position:top}
+.pt-strip img{width:150px}@media (max-width:760px){.pt-strip img{width:120px}}
