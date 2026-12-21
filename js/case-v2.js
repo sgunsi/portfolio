@@ -93,3 +93,23 @@ at(16500,function(){bot.classList.add('out');card&&card.classList.remove('on')})
 at(17500,function(){fig.classList.remove('go');void bot.offsetWidth});
 at(18300,function(){if(vis)cycle();else run=false})}
 new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!run)cycle()},{threshold:.15}).observe(sec)})();
+/* pantry: walk through the week tab */
+(function(){var ph=document.getElementById('ptLive');if(!ph)return;var inn=ph.querySelector('.pt-live-in'),tap=ph.querySelector('.lv-tap'),days=[].slice.call(ph.querySelectorAll('.lv-days span')),sets=[].slice.call(ph.querySelectorAll('.lv-set')),date=ph.querySelector('.lv-date em'),t=[],vis=false,run=false;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function at(ms,f){t.push(setTimeout(f,ms))}
+function pos(el){var r=el.getBoundingClientRect(),b=inn.getBoundingClientRect(),k=b.width/375;return[(r.left-b.left+r.width/2)/k,(r.top-b.top+r.height/2)/k]}
+function moveTo(el){var p=pos(el);tap.style.left=p[0]+'px';tap.style.top=p[1]+'px'}
+function hit(){tap.classList.remove('hit');void tap.offsetWidth;tap.classList.add('hit')}
+function day(i,txt){days.forEach(function(d,k){d.classList.toggle('on',k===i)});sets.forEach(function(s,k){s.classList.toggle('on',k===i)});date.style.opacity=0;setTimeout(function(){date.textContent=txt;date.style.opacity=1},300)}
+function cycle(){run=true;t.forEach(clearTimeout);t=[];ph.classList.remove('open');day(0,'Tomorrow, Oct 12');moveTo(days[3]);
+at(1800,function(){tap.classList.add('show');moveTo(days[1])});
+at(3000,function(){hit();day(1,'Tue, Oct 13')});
+at(4600,function(){moveTo(sets[1].querySelectorAll('.lv-card')[2])});
+at(5800,function(){hit();sets[1].querySelectorAll('.lv-card')[2].classList.add('press')});
+at(6300,function(){sets[1].querySelectorAll('.lv-card')[2].classList.remove('press');tap.classList.remove('show');ph.classList.add('open')});
+at(12500,function(){moveTo(ph.querySelector('.lv-detail .lv-top svg'));tap.classList.add('show')});
+at(13600,function(){hit();ph.classList.remove('open')});
+at(14800,function(){moveTo(days[0])});
+at(15900,function(){hit();day(0,'Tomorrow, Oct 12');tap.classList.remove('show')});
+at(18500,function(){if(vis)cycle();else run=false})}
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!run)cycle()},{threshold:.3}).observe(ph)})();
