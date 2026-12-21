@@ -1401,3 +1401,4 @@ html,body,#page-content{background:#FFFFFF}
 @media (max-width:760px){.pt-film{grid-template-columns:1fr;padding:18px 0 14px 18px;gap:14px}.pt-strip img{width:112px}}
 .pt-strip img{aspect-ratio:120/261;object-fit:cover;object-position:top}
 .pt-strip img{width:150px}@media (max-width:760px){.pt-strip img{width:120px}}
+.pt-log{margin-top:20px}
