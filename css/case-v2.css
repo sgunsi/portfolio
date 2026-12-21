@@ -1750,3 +1750,6 @@ html,body,#page-content{background:#FFFFFF}
 .bx-rings{gap:4px;justify-content:space-around}
 .bx-bub{top:auto;bottom:62%;left:8%}
 @media (max-width:1000px){.bx-grid{grid-template-rows:none}}
+.bx-dev{bottom:auto!important;top:118px}
+.bx-week:hover .bx-dev{transform:none!important}
+@media (max-width:600px){.bx-dev{top:110px;width:280px;margin-left:-140px}}
