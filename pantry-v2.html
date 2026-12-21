@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<title>Pantry · Simran Gunsi</title>
+<meta name="description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simran Gunsi">
+<meta property="og:title" content="Pantry · Simran Gunsi">
+<meta property="og:description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta property="og:url" content="https://simrangunsi.com/pantry.html">
+<meta property="og:image" content="https://simrangunsi.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simran Gunsi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pantry · Simran Gunsi">
+<meta name="twitter:description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta name="twitter:image" content="https://simrangunsi.com/og-image.png">
+<link rel="canonical" href="https://simrangunsi.com/pantry.html">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#2B2BFF;--bg:#fff;--text:#0a0a0a;--muted:#666;--border:rgba(0,0,0,0.09);--card:#fafafa}
+html,body{background:#fff}
+body{font-family:'Inter',sans-serif;color:var(--text);overflow-x:clip}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:18px 48px;background:rgba(255,255,255,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{font-weight:500;font-size:15px;text-decoration:none;color:var(--text)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:14px;text-decoration:none;color:var(--muted);transition:color 0.2s}
+.nav-links a:hover{color:var(--text)}
+.nav-resume{color:var(--blue)!important;font-weight:500}
+/* Hero: bg matches Frame_83.png background (#f6f7fb), cover fills perfectly */
+.hero{margin-top:57px;width:100%;background:#f6f7fb;height:58vh;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);padding:32px 56px;border-bottom:1px solid var(--border);max-width:1200px;margin:0 auto}
+.meta-col{padding:0 32px;border-right:1px solid var(--border)}
+.meta-col:first-child{padding-left:0}
+.meta-col:last-child{border-right:none}
+.meta-label{font-size:12px;color:var(--muted);margin-bottom:8px}
+.meta-val{font-size:15px;font-weight:600;color:var(--text);line-height:1.4}
+.overview{padding:64px 56px;max-width:1200px;margin:0 auto}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.chip{font-size:12px;font-weight:500;padding:5px 14px;border-radius:6px;background:#ebebff;color:var(--blue)}
+.ov-title{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,38px);font-weight:300;color:var(--text);line-height:1.1;margin-bottom:10px}
+.ov-sub{font-family:'Fraunces',serif;font-size:clamp(15px,1.8vw,20px);font-style:italic;font-weight:300;color:var(--text);line-height:1.3;margin-bottom:40px}
+.ov-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.what-label{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.what-body{font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:24px}
+.what-body strong{color:var(--text);font-weight:600}
+.ps-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ps-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;transition:box-shadow 0.25s,transform 0.25s,border-color 0.25s;cursor:default}
+.ps-card:hover{box-shadow:0 12px 36px rgba(0,0,0,0.08);transform:translateY(-3px);border-color:rgba(0,0,0,0.15)}
+.ps-tag{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px}
+.ps-tag.p{color:#cc2222}.ps-tag.s{color:#1a8844}
+.ps-body{font-size:14px;color:var(--muted);line-height:1.7}
+.ps-body strong{color:var(--text);font-weight:600}
+.ov-photo{width:100%;border-radius:4px;display:block}
+.ov-caption{font-size:12px;color:var(--muted);line-height:1.65;margin-top:12px;font-style:italic}
+.section-divider{height:1px;background:var(--border);max-width:calc(1200px - 112px);margin:0 auto}
+.sw{padding:72px 56px 0;max-width:1200px;margin:0 auto}
+.framing{padding:72px 56px 56px;text-align:center;max-width:1200px;margin:0 auto}
+.framing-q{font-family:'Fraunces',serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;color:var(--text);max-width:680px;margin:0 auto 48px;line-height:1.45}
+.framing-q strong{font-weight:700}
+.framing-flow{display:flex;align-items:stretch;justify-content:center;max-width:760px;margin:0 auto}
+.framing-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px 20px;flex:1;text-align:left;transition:box-shadow 0.25s,transform 0.25s}
+.framing-card:hover{box-shadow:0 8px 28px rgba(0,0,0,0.07);transform:translateY(-2px)}
+.fc-tag{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.fc-title{font-size:14px;font-weight:600;color:var(--text);margin-bottom:6px;line-height:1.3}
+.fc-body{font-size:13px;color:var(--muted);line-height:1.65}
+.fc-body strong{color:var(--text);font-weight:600}
+.farrow{display:flex;align-items:center;padding:0 10px;color:var(--muted);flex-shrink:0}
+.farrow svg{width:20px;height:20px}
+.phase-badge{display:inline-flex;align-items:center;gap:7px;background:#f0f0ff;border:1px solid #d0d0ff;border-radius:6px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);margin-bottom:20px}
+.phase-badge svg{width:13px;height:13px}
+.phase-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.8vw,32px);font-weight:300;color:var(--text);line-height:1.15;margin-bottom:14px}
+.phase-sub{font-size:14px;color:var(--muted);line-height:1.8;max-width:640px;margin-bottom:48px}
+.phase-sub strong{color:var(--text);font-weight:600}
+.two-up{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:56px}
+.col-label{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.col-caption{font-size:14px;color:var(--muted);line-height:1.75;margin-top:12px}
+.col-caption strong{color:var(--text);font-weight:600}
+.img-light{width:100%;display:block;border-radius:10px;border:1px solid var(--border)}
+.img-ui{width:100%;display:block;border-radius:10px;box-shadow:0 4px 24px rgba(0,0,0,0.1)}
+/* Laptop images: transparent PNG, sits cleanly on white */
+.img-laptop{width:100%;display:block}
+.callout-aside{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:start;margin-bottom:56px}
+.callout-stack{display:flex;flex-direction:column;gap:12px;padding-top:4px}
+.clabel{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.callout{background:#f5f5f7;border-radius:10px;padding:14px 16px;font-size:13px;color:var(--muted);line-height:1.65}
+.callout strong{color:var(--text);font-weight:600}
+.display-row{display:grid;grid-template-columns:1fr 1.8fr;gap:56px;align-items:center;margin-bottom:56px}
+.display-title{font-family:'Fraunces',serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;font-style:italic;color:var(--text);line-height:1.2;margin-bottom:16px}
+.display-body{font-size:14px;color:var(--muted);line-height:1.85}
+.display-body strong{color:var(--text);font-weight:600}
+.full-wrap{margin-bottom:56px}
+.full-wrap img{width:100%;display:block;border-radius:4px;border:1px solid var(--border)}
+.full-caption{font-size:13px;color:var(--muted);line-height:1.65;margin-top:12px}
+.full-caption strong{color:var(--text);font-weight:600}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:56px}
+.feature-card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:28px 24px 32px;transition:box-shadow 0.25s,transform 0.25s,border-color 0.25s;cursor:default}
+.feature-card:hover{box-shadow:0 12px 36px rgba(0,0,0,0.08);transform:translateY(-3px);border-color:rgba(0,0,0,0.15)}
+.feature-icon{width:38px;height:38px;border-radius:8px;background:#ebebff;display:flex;align-items:center;justify-content:center;margin-bottom:4px}
+.feature-icon svg{width:18px;height:18px}
+.feature-title{font-size:15px;font-weight:600;color:var(--text);line-height:1.2}
+.feature-desc{font-size:13px;color:var(--muted);line-height:1.65}
+.final-section{padding:72px 56px 80px;max-width:1200px;margin:0 auto}
+.final-intro{font-family:'Fraunces',serif;font-size:clamp(22px,2.6vw,34px);font-weight:300;color:var(--text);line-height:1.2;margin-bottom:64px;max-width:640px}
+.sol-row{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:center;margin-bottom:80px;padding-top:16px}
+.sol-row .img-laptop,.sol-row.flip .img-laptop{padding:16px 0 8px}
+.sol-row.flip{grid-template-columns:1.5fr 1fr}
+.sol-text{display:flex;flex-direction:column;gap:14px}
+.sol-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.6vw,32px);font-weight:300;color:var(--text);line-height:1.2}
+.sol-body{font-size:14px;color:var(--muted);line-height:1.9;max-width:400px}
+.takeaways-section{padding:96px 56px;border-top:1px solid var(--border);max-width:1200px;margin:0 auto}
+.takeaways-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.takeaways-title{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,38px);font-weight:300;color:var(--text);line-height:1.1;margin-bottom:36px}
+.ti{display:flex;gap:18px;margin-bottom:24px;align-items:flex-start}
+.ti-num{font-family:'Fraunces',serif;font-size:22px;font-weight:300;color:var(--blue);flex-shrink:0;line-height:1.4;min-width:28px}
+.ti-text{font-size:14px;color:var(--muted);line-height:1.8}
+.ti-text strong{color:var(--text);font-weight:600}
+.tw-photo{border-radius:4px;overflow:hidden}
+.tw-photo img{width:100%;display:block}
+.tw-caption{font-size:12px;color:var(--muted);line-height:1.65;margin-top:12px;font-style:italic}
+.next-wrap{padding:0 56px;max-width:1200px;margin:0 auto}
+.next-label{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.next-card{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:center;padding:40px;background:var(--card);border:1px solid var(--border);border-radius:4px;text-decoration:none;color:inherit;transition:box-shadow 0.25s,transform 0.25s}
+.next-card:hover{box-shadow:0 16px 48px rgba(0,0,0,0.08);transform:translateY(-3px)}
+.next-card-eyebrow{font-size:11px;font-weight:500;color:var(--blue);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:8px}
+.next-card-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.5vw,32px);font-weight:300;font-style:italic;color:var(--text);line-height:1.2;margin-bottom:12px}
+.next-card-cta{font-size:13px;font-weight:500;color:var(--blue)}
+.next-card img{width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:flex-end;margin-top:64px;max-width:1200px;margin-left:auto;margin-right:auto}
+.footer-label{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.footer-email{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(18px,2.5vw,28px);font-weight:300;color:var(--text);text-decoration:none;transition:color 0.2s}
+.footer-email:hover{color:var(--blue)}
+.footer-right{text-align:right}
+.footer-note{font-size:13px;color:var(--muted);margin-bottom:12px}
+.footer-social{display:flex;gap:16px;justify-content:flex-end}
+.footer-social a{font-size:13px;color:var(--blue);text-decoration:none;font-weight:500}
+.footer-social a:hover{text-decoration:underline}
+@media(max-width:900px){
+  nav{padding:14px 24px}
+  .meta{grid-template-columns:1fr 1fr;padding:24px}
+  .meta-col{border-right:none;border-bottom:1px solid var(--border);padding:12px 0}
+  .overview,.section-divider,.framing,.sw,.final-section,.takeaways-section,.next-wrap{padding-left:24px;padding-right:24px}
+  .ov-grid,.two-up,.display-row,.callout-aside,.sol-row,.sol-row.flip,.takeaways-grid{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr}
+  .hero{height:auto;min-height:200px}
+  .sol-body{max-width:100%}
+  footer{padding:24px;flex-direction:column;gap:24px;align-items:flex-start}
+  .footer-right{text-align:left}.footer-social{justify-content:flex-start}
+  .next-card{grid-template-columns:1fr}
+  .framing{padding:48px 24px}
+}
+</style>
+<link rel="stylesheet" href="css/case.css">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/case-v2.css">
+<meta name="robots" content="noindex">
+</head>
+<body class="case-page">
+<div class="nav-wrap" style="position: sticky; top: 16px; z-index: 50; display: flex; justify-content: center">
+    <nav class="pill" style="background: linear-gradient(180deg, rgba(255,255,255,0.62), rgba(255,255,255,0.34)); backdrop-filter: blur(22px) saturate(1.8); -webkit-backdrop-filter: blur(22px) saturate(1.8); border: 1px solid rgba(255,255,255,0.75); border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), inset 0 -1px 0 rgba(255,255,255,0.25), 0 10px 30px rgba(20,20,40,0.08); padding: 8px 10px 8px 14px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center">
+      <a href="index.html" aria-label="Simran Gunsi, home" style="display: block; width: 32px; height: 32px; margin-right: 8px; border-radius: 50%; background: radial-gradient(circle at 32% 58%, #E58AA4 0%, transparent 55%), radial-gradient(circle at 50% 40%, #D474BC 0%, transparent 55%), radial-gradient(circle at 76% 48%, #8FC6E8 0%, transparent 55%), radial-gradient(circle at 60% 78%, #B7B2EE 0%, transparent 60%), #F4EEF8; filter: blur(1.5px)"></a>
+      <a href="index.html#work" class="nav-active" style="padding: 12px 16px; border-radius: 999px; background: rgba(255,255,255,0.7); font-size: 15px; font-weight: 500; color: #1C1C1C; text-decoration: none">Work</a>
+      <a href="play.html" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Play</a>
+      <a href="about.html" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">About</a>
+      <a href="#" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Resume ↗</a>
+    </nav>
+  </div>
+<nav>
+  <a href="index.html" class="nav-logo">Simran Gunsi</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="play.html">Play</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#" class="nav-resume">Resume ↗</a></li>
+  </ul>
+</nav>
+
+<main class="m6">
+
+<header class="h6" id="top">
+  <div class="c">
+    <div class="h9 big">
+      <div class="h9-text">
+        <div class="h9-top"><p class="brand6"><b>Pantry</b><i>|</i>AI nutrition copilot</p>
+          <div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
+        <h1 class="h6-title">An AI nutrition copilot built for real life</h1>
+        <p class="h6-lede">Pantry pairs people with Avi, an AI copilot that plans meals around their schedule, taste and habits instead of asking them to log every bite.</p>
+        <dl class="meta6">
+          <div><dt>Role</dt><dd>Product Designer, end to end</dd></div>
+          <div><dt>Timeline</dt><dd>2025</dd></div>
+          <div><dt>Team</dt><dd>Me, one engineer and a small founding team</dd></div>
+          <div><dt>Tools</dt><dd>Figma · Claude Code · Cursor</dd></div>
+        </dl>
+      </div>
+      <figure class="pt-browser zoomable" data-zoom="images/pantry/landing.webp" data-cap="The Pantry waitlist site."><div class="pt-bar" aria-hidden="true"><i></i><i></i><i></i><span>usepantry.ai</span></div><div class="pt-scroll"><img src="images/pantry/landing.webp" alt="Pantry landing page: Nutrition isn't complicated, it's broken. Meet Avi, your AI nutrition copilot."></div></figure>
+    </div>
+    <div class="nums h9-nums">
+      <div><b><span data-count="35">35</span>+ questions</b><span>across four dimensions, instead of the usual five</span></div>
+      <div><b><span data-count="6">6</span> phases</b><span>so a long onboarding reads in chapters</span></div>
+      <div><b class="wr"><span>End</span> <span>to</span> <span>end</span></b><span>research, onboarding, app, landing page and design system</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="rail" id="rail" role="navigation" aria-label="Case study sections">
+  <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
+  <a href="#problem">Problem</a><a href="#research" class="long">Research</a><a href="#onboarding">Onboarding</a><a href="#app">Core app</a><a href="#system">Site &amp; system</a><a href="#learn">Takeaways</a>
+</div>
+
+<section class="s6" id="problem">
+  <div class="c">
+    <p class="lab">The problem</p>
+    <h2 class="h2">Built to track perfection, not support real life</h2>
+    <p class="p wide7">Most nutrition apps tell you what to eat but not how to follow through, and they assume you have no meetings, no cravings and no chaos. We framed the gap as three failures.</p>
+    <figure class="frame6 zoomable pt-wide rv" data-cap="How the landing page tells the problem."><img src="images/pantry/landing-problem.webp" alt="Three cards: Decision fatigue, One-size-fits-all plans, All mind no behavior change"></figure>
+  </div>
+  <div class="c ps6" style="grid-template-columns:1fr 40px 1fr">
+    <div class="card6"><p class="lab"><i class="dot6 red"></i>The problem</p><p>200+ food choices a day, "personalized" plans built on five questions, and information without the habits to make it stick.</p></div>
+    <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="card6 scard" style="padding:28px!important"><p class="lab"><i class="dot6 blue"></i>The goal</p><p>Make healthy eating feel simple by planning around a person's actual life, and adapting in seconds when that life changes.</p></div>
+  </div>
+</section>
+
+<section class="s6 tint6 long" id="research">
+  <div class="c">
+    <p class="lab">Research</p>
+    <h2 class="h2">A teardown workshop</h2>
+    <p class="p wide7">Each of us went through the onboarding and core flows of apps like Noom and Welling, then logged likes and dislikes side by side. Aavia and Opal fed the visual direction.</p>
+    <div class="fm-3 pt-5 rv">
+      <div class="card6"><span class="n10">01</span><h3>Show the app during onboarding</h3><p>Seeing the product early builds excitement and makes a long setup feel worth it.</p></div>
+      <div class="card6"><span class="n10">02</span><h3>Let a choice move you forward</h3><p>Screens without a Next button feel faster, as long as there's a clear way back.</p></div>
+      <div class="card6"><span class="n10">03</span><h3>Learning feels gentle; pressure doesn't</h3><p>Noom's focus on "why" stood out, while extreme weekly weight-loss options felt unsafe.</p></div>
+      <div class="card6"><span class="n10">04</span><h3>Too many screens kill momentum</h3><p>Long flows need chapters and visible progress, not just a long bar.</p></div>
+      <div class="card6"><span class="n10">05</span><h3>Streaks and scores can feel overused</h3><p>They motivate, but we wanted progress that explains itself.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s6" id="onboarding">
+  <div class="c">
+    <p class="lab">Phase 01 · Onboarding</p>
+    <h2 class="h2">Onboarding that actually gets to know you</h2>
+    <p class="p wide7">Instead of five questions, Pantry asks 35+ across four dimensions: physical profile and goals, lifestyle reality, taste, and behavioral patterns. The challenge was making that feel like a conversation, not a form, so I structured it as six phases that read in chapters.</p>
+    <ol class="pt-phases rv">
+      <li><b>Welcome &amp; trust</b><span>Avi introduces itself and asks what to call you</span></li>
+      <li><b>Physical profile</b><span>Goals, measurements and a sustainable weekly pace, no extreme options</span></li>
+      <li><b>Lifestyle reality</b><span>Work schedule, kitchen confidence, tools and budget</span></li>
+      <li><b>Taste</b><span>Cuisines, comfort foods, spice tolerance and never-foods</span></li>
+      <li><b>Behavior &amp; readiness</b><span>Past diets and what made you stop</span></li>
+      <li><b>Plan reveal</b><span>A short build-up, then your week and daily targets</span></li>
+    </ol>
+    <figure class="frame6 zoomable pt-flow rv" data-cap="The full onboarding flow, by phase."><img src="images/pantry/onboarding-flow.webp" alt="The full onboarding flow laid out in six rows of phone screens, one row per phase"><figcaption class="cap6">The full flow, one row per phase. Click to zoom.</figcaption></figure>
+
+    <h3 class="fm-h3">Making 35+ questions feel like play</h3>
+    <p class="p wide7">A long flow only works if every screen feels different, so each question got an interaction that fits what it asks.</p>
+    <div class="pt-play rv">
+      <div class="card6"><h3>Goals as one choice</h3><p>Six visual cards and a "you can always add more later" subhead, so picking feels low-stakes.</p></div>
+      <div class="card6"><h3>A visualization moment</h3><p>"Imagine yourself 3 months from now." Typing "I can see it" moves you on and introduces Avi's chat pattern.</p></div>
+      <div class="card6"><h3>Personas, not dropdowns</h3><p>"Home office hero" or "Shift survivor". Kitchen confidence runs from "We're not speaking" to "We're soulmates".</p></div>
+      <div class="card6"><h3>Time you can paint</h3><p>A weekly grid you color by dragging: green for 30+ minutes, yellow for 15 to 30, red for no time.</p></div>
+      <div class="card6"><h3>A no-judgment baseline</h3><p>1 to 10 scales for takeout, skipped meals and stress eating turn into a real number: monthly takeout spend.</p></div>
+      <div class="card6"><h3>Savings as a reward</h3><p>A spin-the-wheel, shake-to-reveal moment shows what a meal plan could save.</p></div>
+      <div class="card6"><h3>Food is social</h3><p>Toggles for drinks, dinners with friends and work events, so the plan builds in flexibility.</p></div>
+      <div class="card6"><h3>Physical feedback</h3><p>Haptic pulses on commitments, a ticker on sliders, slide-to-continue and swipe-to-make-a-deal.</p></div>
+      <div class="card6"><h3>Visible progress</h3><p>Intro cards like "2 minutes, 3 steps, 4 questions" so users know how much is left.</p></div>
+    </div>
+
+    <div class="fm-quote rv long">
+      <p class="lab">Details that do the work</p>
+      <p class="fm-q">"Restriction causes rebound. Pantry is flexible by design."</p>
+      <p class="fm-qs">Honesty moments reframe the questions. Comfort foods aren't banned, Pantry builds lighter versions. Avi replies to what you type, and daily targets are framed as a starting point that adapts as Pantry learns.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s6 tint6" id="app">
+  <div class="c">
+    <p class="lab">Phase 02 · Core app</p>
+    <h2 class="h2">Three tabs, with Avi as the thread</h2>
+    <p class="p wide7">The app is built around Home, Meals and Avi chat. Avi connects them, and every suggestion explains itself.</p>
+    <div class="pt-phones rv">
+      <figure class="zoomable" data-zoom="images/pantry/app-home.webp" data-cap="Home: LifeScore, macros and what's for dinner."><div class="pt-ph"><img src="images/pantry/app-home-top.webp" alt="Home screen with a LifeScore of 78, a weekly trend, today's macros and dinner"></div><figcaption><b>Home &amp; LifeScore</b><span>One health score users can boost, with Avi explaining what moved it.</span></figcaption></figure>
+      <figure class="zoomable" data-zoom="images/pantry/app-cookbook.webp" data-cap="My Cookbook."><div class="pt-ph"><img src="images/pantry/app-cookbook-top.webp" alt="My Cookbook with a featured recipe and prompts like What's in my fridge"></div><figcaption><b>Personal cookbook</b><span>Prompts like "What's in my fridge?" so users never face a blank start.</span></figcaption></figure>
+      <figure class="zoomable" data-zoom="images/pantry/app-recipe.webp" data-cap="Recipe detail."><div class="pt-ph"><img src="images/pantry/app-recipe-top.webp" alt="Recipe detail for Chicken and Potatoes with macros, ingredients and steps"></div><figcaption><b>Recommendations with a why</b><span>Each recipe says why it fits, then adds to the plan in one tap.</span></figcaption></figure>
+      <figure class="zoomable" data-zoom="images/pantry/app-smart-pick.webp" data-cap="Smart Pick."><div class="pt-ph"><img src="images/pantry/app-smart-pick-top.webp" alt="Meal prep calendar with a Smart Pick sheet suggesting a light breakfast"></div><figcaption><b>Smart Pick</b><span>Swaps in a recipe when plans change, like a lighter breakfast after a salty night.</span></figcaption></figure>
+    </div>
+    <div class="fm-duo rv">
+      <div class="card6"><span class="n10">Avi</span><h3>Chat with on-ramps</h3><p>Suggested actions like "Take a picture of your fridge" or "Revise my meal plan for the week". Responses come back structured, with recipe cards you can add in one tap.</p></div>
+      <div class="card6"><span class="n10">Log</span><h3>Meal logging, four ways</h3><p>Camera, uploaded photo, quick log, or just typing what you ate. Photo logging returns macros and a short insight instead of a form.</p></div>
+    </div>
+    <p class="p wide7 pt-note long">Scope was tight for the MVP, so I annotated what shipped view-only and what could wait, like a cup-based water tracker, directly in the dev-ready files.</p>
+  </div>
+</section>
+
+<section class="s6" id="system">
+  <div class="c">
+    <p class="lab">Phase 03 · Site, system &amp; build</p>
+    <h2 class="h2">One story, from waitlist to app</h2>
+    <div class="fm-row rv">
+      <div class="fm-txt"><span class="n10">01</span><h3>Landing page</h3><p>The waitlist site tells the same story as onboarding: why wellness isn't working, how Pantry is built for real life, a "Meet Avi" moment, and a clear split between launch features and the roadmap.</p></div>
+      <figure class="pt-browser pt-tall zoomable" data-zoom="images/pantry/landing.webp" data-cap="The full landing page."><div class="pt-bar" aria-hidden="true"><i></i><i></i><i></i><span>usepantry.ai</span></div><div class="pt-scroll run"><img src="images/pantry/landing.webp" alt="The full Pantry landing page"></div></figure>
+    </div>
+    <div class="fm-row rv">
+      <div class="fm-txt"><span class="n10">02</span><h3>Design system</h3><p>A small system kept the app consistent while it moved fast: a three-level type scale, brand and gray color variables, spacing and radius tokens, and components like meal cards, chat bubbles and selection buttons. The iOS layer used Apple's Liquid Glass components.</p></div>
+      <figure class="frame6 zoomable" data-cap="Design system, first pass."><img src="images/pantry/design-system.webp" alt="Design sheet with colors, buttons, typography and sliders"></figure>
+    </div>
+    <div class="card6 pt-build rv"><span class="n10">03</span><h3>Building it</h3><p>With one engineer and no handoff buffer, I worked in Claude Code and Cursor alongside the Figma files, so the design and the build stayed close. Every flow went through a stakeholder review page before moving to dev-ready.</p></div>
+  </div>
+</section>
+
+<section class="s6 tint6" id="learn">
+  <div class="c tk8 fm-tk">
+    <div class="tk8-txt">
+      <p class="lab">Outcome</p>
+      <h2 class="h2">Waitlist live, app in pre-launch</h2>
+      <p class="p">The landing page and waitlist are live at <a href="https://usepantry.ai" target="_blank" rel="noopener">usepantry.ai</a>, and the app is in pre-launch. I designed it end to end and built it with one engineer.</p>
+      <p class="lab" style="margin-top:40px">What I'd take forward</p>
+      <ol>
+        <li><span class="n10">01</span><div><b>Long onboarding can work.</b><p>If every question earns its place and the product talks back.</p></div></li>
+        <li><span class="n10">02</span><div><b>AI needs on-ramps.</b><p>Suggested actions turn an open-ended chat into something people know how to start.</p></div></li>
+        <li><span class="n10">03</span><div><b>Designing in code tools changes the handoff.</b><p>Working in Claude Code and Cursor let me fix UI directly instead of filing tickets.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<div class="zb" id="zb" hidden><div class="zb-card" role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" class="lb-x" aria-label="Close">×</button><img id="zbImg" alt=""><p id="zbCap"></p></div></div>
+
+</main>
+
+
+
+<div class="next-wrap">
+  <p class="next-label">Next case study</p>
+  <a class="next-card" href="freemium.html">
+    <div>
+      <p class="next-card-eyebrow">Mode</p>
+      <p class="next-card-title">Designing a freemium upsell system</p>
+      <p class="next-card-cta">View case study →</p>
+    </div>
+    <img loading="lazy" decoding="async" src="images/freemium/menu-mvp.webp" alt="Mode menu with a paid feature badge" onerror="this.parentElement.style.gridTemplateColumns='1fr'">
+  </a>
+</div>
+
+  <footer class="site-foot">
+    <div class="sf-inner">
+      <div>
+        <p class="sf-name">Simran Gunsi</p>
+        <p class="sf-note">Thanks for stopping by :)</p>
+      </div>
+      <div class="sf-links">
+        <a href="mailto:skgunsi@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://medium.com/@simrxnk" target="_blank" rel="noopener">Medium ↗</a>
+      </div>
+    </div>
+  </footer>
+<footer>
+  <div>
+    <p class="footer-label">Simran Gunsi</p>
+    <a href="mailto:skgunsi@gmail.com?subject=Reaching%20out%20from%20your%20portfolio&body=Hi%20Simran%2C%0A%0AWanted%20to%20reach%20out%20about%3A%0A%E2%80%94%20%5B%20%5D%20Job%20opportunity%0A%E2%80%94%20%5B%20%5D%20Freelance%20/%20collaboration%0A%E2%80%94%20%5B%20%5D%20A%20question%20about%20your%20work%0A%E2%80%94%20%5B%20%5D%20Just%20saying%20hi%0A%E2%80%94%20%5B%20%5D%20Nerd%20out%20about%20books%20or%20Lego%0A%0A" class="footer-email">skgunsi@gmail.com</a>
+  </div>
+  <div class="footer-right">
+    <p class="footer-note">Thanks for checking out my work 😊</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank">LinkedIn ↗</a>
+      <a href="https://medium.com/@simrxnk" target="_blank">Medium ↗</a>
+    </div>
+  </div>
+</footer>
+<script src="js/case-v2.js"></script>
+</body>
+</html>
