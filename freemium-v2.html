@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<title>Mode freemium upsells · Simran Gunsi</title>
+<meta name="description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simran Gunsi">
+<meta property="og:title" content="Mode freemium upsells · Simran Gunsi">
+<meta property="og:description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta property="og:url" content="https://simrangunsi.com/freemium.html">
+<meta property="og:image" content="https://simrangunsi.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simran Gunsi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mode freemium upsells · Simran Gunsi">
+<meta name="twitter:description" content="Product designer who loves the complex stuff: platforms, data tools and AI experiences.">
+<meta name="twitter:image" content="https://simrangunsi.com/og-image.png">
+<link rel="canonical" href="https://simrangunsi.com/freemium.html">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#2B2BFF;--bg:#fff;--text:#0a0a0a;--muted:#666;--border:rgba(0,0,0,0.09);--card:#fafafa}
+html,body{background:#fff}
+body{font-family:'Inter',sans-serif;color:var(--text);overflow-x:clip}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:18px 48px;background:rgba(255,255,255,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{font-weight:500;font-size:15px;text-decoration:none;color:var(--text)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:14px;text-decoration:none;color:var(--muted);transition:color 0.2s}
+.nav-links a:hover{color:var(--text)}
+.nav-resume{color:var(--blue)!important;font-weight:500}
+/* Hero: bg matches Frame_83.png background (#f6f7fb), cover fills perfectly */
+.hero{margin-top:57px;width:100%;background:#f6f7fb;height:58vh;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);padding:32px 56px;border-bottom:1px solid var(--border);max-width:1200px;margin:0 auto}
+.meta-col{padding:0 32px;border-right:1px solid var(--border)}
+.meta-col:first-child{padding-left:0}
+.meta-col:last-child{border-right:none}
+.meta-label{font-size:12px;color:var(--muted);margin-bottom:8px}
+.meta-val{font-size:15px;font-weight:600;color:var(--text);line-height:1.4}
+.overview{padding:64px 56px;max-width:1200px;margin:0 auto}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.chip{font-size:12px;font-weight:500;padding:5px 14px;border-radius:6px;background:#ebebff;color:var(--blue)}
+.ov-title{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,38px);font-weight:300;color:var(--text);line-height:1.1;margin-bottom:10px}
+.ov-sub{font-family:'Fraunces',serif;font-size:clamp(15px,1.8vw,20px);font-style:italic;font-weight:300;color:var(--text);line-height:1.3;margin-bottom:40px}
+.ov-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.what-label{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.what-body{font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:24px}
+.what-body strong{color:var(--text);font-weight:600}
+.ps-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ps-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;transition:box-shadow 0.25s,transform 0.25s,border-color 0.25s;cursor:default}
+.ps-card:hover{box-shadow:0 12px 36px rgba(0,0,0,0.08);transform:translateY(-3px);border-color:rgba(0,0,0,0.15)}
+.ps-tag{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px}
+.ps-tag.p{color:#cc2222}.ps-tag.s{color:#1a8844}
+.ps-body{font-size:14px;color:var(--muted);line-height:1.7}
+.ps-body strong{color:var(--text);font-weight:600}
+.ov-photo{width:100%;border-radius:4px;display:block}
+.ov-caption{font-size:12px;color:var(--muted);line-height:1.65;margin-top:12px;font-style:italic}
+.section-divider{height:1px;background:var(--border);max-width:calc(1200px - 112px);margin:0 auto}
+.sw{padding:72px 56px 0;max-width:1200px;margin:0 auto}
+.framing{padding:72px 56px 56px;text-align:center;max-width:1200px;margin:0 auto}
+.framing-q{font-family:'Fraunces',serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;color:var(--text);max-width:680px;margin:0 auto 48px;line-height:1.45}
+.framing-q strong{font-weight:700}
+.framing-flow{display:flex;align-items:stretch;justify-content:center;max-width:760px;margin:0 auto}
+.framing-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px 20px;flex:1;text-align:left;transition:box-shadow 0.25s,transform 0.25s}
+.framing-card:hover{box-shadow:0 8px 28px rgba(0,0,0,0.07);transform:translateY(-2px)}
+.fc-tag{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.fc-title{font-size:14px;font-weight:600;color:var(--text);margin-bottom:6px;line-height:1.3}
+.fc-body{font-size:13px;color:var(--muted);line-height:1.65}
+.fc-body strong{color:var(--text);font-weight:600}
+.farrow{display:flex;align-items:center;padding:0 10px;color:var(--muted);flex-shrink:0}
+.farrow svg{width:20px;height:20px}
+.phase-badge{display:inline-flex;align-items:center;gap:7px;background:#f0f0ff;border:1px solid #d0d0ff;border-radius:6px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);margin-bottom:20px}
+.phase-badge svg{width:13px;height:13px}
+.phase-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.8vw,32px);font-weight:300;color:var(--text);line-height:1.15;margin-bottom:14px}
+.phase-sub{font-size:14px;color:var(--muted);line-height:1.8;max-width:640px;margin-bottom:48px}
+.phase-sub strong{color:var(--text);font-weight:600}
+.two-up{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:56px}
+.col-label{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.col-caption{font-size:14px;color:var(--muted);line-height:1.75;margin-top:12px}
+.col-caption strong{color:var(--text);font-weight:600}
+.img-light{width:100%;display:block;border-radius:10px;border:1px solid var(--border)}
+.img-ui{width:100%;display:block;border-radius:10px;box-shadow:0 4px 24px rgba(0,0,0,0.1)}
+/* Laptop images: transparent PNG, sits cleanly on white */
+.img-laptop{width:100%;display:block}
+.callout-aside{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:start;margin-bottom:56px}
+.callout-stack{display:flex;flex-direction:column;gap:12px;padding-top:4px}
+.clabel{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.callout{background:#f5f5f7;border-radius:10px;padding:14px 16px;font-size:13px;color:var(--muted);line-height:1.65}
+.callout strong{color:var(--text);font-weight:600}
+.display-row{display:grid;grid-template-columns:1fr 1.8fr;gap:56px;align-items:center;margin-bottom:56px}
+.display-title{font-family:'Fraunces',serif;font-size:clamp(20px,2.4vw,28px);font-weight:300;font-style:italic;color:var(--text);line-height:1.2;margin-bottom:16px}
+.display-body{font-size:14px;color:var(--muted);line-height:1.85}
+.display-body strong{color:var(--text);font-weight:600}
+.full-wrap{margin-bottom:56px}
+.full-wrap img{width:100%;display:block;border-radius:4px;border:1px solid var(--border)}
+.full-caption{font-size:13px;color:var(--muted);line-height:1.65;margin-top:12px}
+.full-caption strong{color:var(--text);font-weight:600}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:56px}
+.feature-card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:28px 24px 32px;transition:box-shadow 0.25s,transform 0.25s,border-color 0.25s;cursor:default}
+.feature-card:hover{box-shadow:0 12px 36px rgba(0,0,0,0.08);transform:translateY(-3px);border-color:rgba(0,0,0,0.15)}
+.feature-icon{width:38px;height:38px;border-radius:8px;background:#ebebff;display:flex;align-items:center;justify-content:center;margin-bottom:4px}
+.feature-icon svg{width:18px;height:18px}
+.feature-title{font-size:15px;font-weight:600;color:var(--text);line-height:1.2}
+.feature-desc{font-size:13px;color:var(--muted);line-height:1.65}
+.final-section{padding:72px 56px 80px;max-width:1200px;margin:0 auto}
+.final-intro{font-family:'Fraunces',serif;font-size:clamp(22px,2.6vw,34px);font-weight:300;color:var(--text);line-height:1.2;margin-bottom:64px;max-width:640px}
+.sol-row{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:center;margin-bottom:80px;padding-top:16px}
+.sol-row .img-laptop,.sol-row.flip .img-laptop{padding:16px 0 8px}
+.sol-row.flip{grid-template-columns:1.5fr 1fr}
+.sol-text{display:flex;flex-direction:column;gap:14px}
+.sol-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.6vw,32px);font-weight:300;color:var(--text);line-height:1.2}
+.sol-body{font-size:14px;color:var(--muted);line-height:1.9;max-width:400px}
+.takeaways-section{padding:96px 56px;border-top:1px solid var(--border);max-width:1200px;margin:0 auto}
+.takeaways-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.takeaways-title{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,38px);font-weight:300;color:var(--text);line-height:1.1;margin-bottom:36px}
+.ti{display:flex;gap:18px;margin-bottom:24px;align-items:flex-start}
+.ti-num{font-family:'Fraunces',serif;font-size:22px;font-weight:300;color:var(--blue);flex-shrink:0;line-height:1.4;min-width:28px}
+.ti-text{font-size:14px;color:var(--muted);line-height:1.8}
+.ti-text strong{color:var(--text);font-weight:600}
+.tw-photo{border-radius:4px;overflow:hidden}
+.tw-photo img{width:100%;display:block}
+.tw-caption{font-size:12px;color:var(--muted);line-height:1.65;margin-top:12px;font-style:italic}
+.next-wrap{padding:0 56px;max-width:1200px;margin:0 auto}
+.next-label{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.next-card{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:center;padding:40px;background:var(--card);border:1px solid var(--border);border-radius:4px;text-decoration:none;color:inherit;transition:box-shadow 0.25s,transform 0.25s}
+.next-card:hover{box-shadow:0 16px 48px rgba(0,0,0,0.08);transform:translateY(-3px)}
+.next-card-eyebrow{font-size:11px;font-weight:500;color:var(--blue);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:8px}
+.next-card-title{font-family:'Fraunces',serif;font-size:clamp(22px,2.5vw,32px);font-weight:300;font-style:italic;color:var(--text);line-height:1.2;margin-bottom:12px}
+.next-card-cta{font-size:13px;font-weight:500;color:var(--blue)}
+.next-card img{width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:flex-end;margin-top:64px;max-width:1200px;margin-left:auto;margin-right:auto}
+.footer-label{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.footer-email{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(18px,2.5vw,28px);font-weight:300;color:var(--text);text-decoration:none;transition:color 0.2s}
+.footer-email:hover{color:var(--blue)}
+.footer-right{text-align:right}
+.footer-note{font-size:13px;color:var(--muted);margin-bottom:12px}
+.footer-social{display:flex;gap:16px;justify-content:flex-end}
+.footer-social a{font-size:13px;color:var(--blue);text-decoration:none;font-weight:500}
+.footer-social a:hover{text-decoration:underline}
+@media(max-width:900px){
+  nav{padding:14px 24px}
+  .meta{grid-template-columns:1fr 1fr;padding:24px}
+  .meta-col{border-right:none;border-bottom:1px solid var(--border);padding:12px 0}
+  .overview,.section-divider,.framing,.sw,.final-section,.takeaways-section,.next-wrap{padding-left:24px;padding-right:24px}
+  .ov-grid,.two-up,.display-row,.callout-aside,.sol-row,.sol-row.flip,.takeaways-grid{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr}
+  .hero{height:auto;min-height:200px}
+  .sol-body{max-width:100%}
+  footer{padding:24px;flex-direction:column;gap:24px;align-items:flex-start}
+  .footer-right{text-align:left}.footer-social{justify-content:flex-start}
+  .next-card{grid-template-columns:1fr}
+  .framing{padding:48px 24px}
+}
+</style>
+<link rel="stylesheet" href="css/case.css">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/case-v2.css">
+<meta name="robots" content="noindex">
+</head>
+<body class="case-page">
+<div class="nav-wrap" style="position: sticky; top: 16px; z-index: 50; display: flex; justify-content: center">
+    <nav class="pill" style="background: linear-gradient(180deg, rgba(255,255,255,0.62), rgba(255,255,255,0.34)); backdrop-filter: blur(22px) saturate(1.8); -webkit-backdrop-filter: blur(22px) saturate(1.8); border: 1px solid rgba(255,255,255,0.75); border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), inset 0 -1px 0 rgba(255,255,255,0.25), 0 10px 30px rgba(20,20,40,0.08); padding: 8px 10px 8px 14px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center">
+      <a href="index.html" aria-label="Simran Gunsi, home" style="display: block; width: 32px; height: 32px; margin-right: 8px; border-radius: 50%; background: radial-gradient(circle at 32% 58%, #E58AA4 0%, transparent 55%), radial-gradient(circle at 50% 40%, #D474BC 0%, transparent 55%), radial-gradient(circle at 76% 48%, #8FC6E8 0%, transparent 55%), radial-gradient(circle at 60% 78%, #B7B2EE 0%, transparent 60%), #F4EEF8; filter: blur(1.5px)"></a>
+      <a href="index.html#work" class="nav-active" style="padding: 12px 16px; border-radius: 999px; background: rgba(255,255,255,0.7); font-size: 15px; font-weight: 500; color: #1C1C1C; text-decoration: none">Work</a>
+      <a href="play.html" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Play</a>
+      <a href="about.html" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">About</a>
+      <a href="#" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Resume ↗</a>
+    </nav>
+  </div>
+<nav>
+  <a href="index.html" class="nav-logo">Simran Gunsi</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="play.html">Play</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#" class="nav-resume">Resume ↗</a></li>
+  </ul>
+</nav>
+
+<main class="m6">
+
+<header class="h6" id="top">
+  <div class="c">
+    <div class="h9 big">
+      <div class="h9-text">
+        <div class="h9-top"><p class="brand6"><b>Mode</b><i>|</i>Freemium upsells</p>
+          <div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
+        <h1 class="h6-title">Designing Mode's freemium upsell system</h1>
+        <p class="h6-lede">A small visual language that tells free users what's paid, why it matters, and how to get it, without getting in the way of the free product.</p>
+        <dl class="meta6">
+          <div><dt>Role</dt><dd>Product Designer (solo), partnered with a PM</dd></div>
+          <div><dt>Timeline</dt><dd>Spring 2023</dd></div>
+          <div><dt>Team</dt><dd>Product-led growth</dd></div>
+          <div><dt>Scope</dt><dd>Badge · Lock icon · Upsell touch points</dd></div>
+        </dl>
+      </div>
+      <figure class="fm-hero zoomable" data-zoom="images/freemium/menu-mvp.webp" data-cap="A paid action in a Dataset menu, marked with the paid feature badge."><img src="images/freemium/menu-mvp.webp" alt="Mode SQL editor with a dataset menu where Schedule is marked with a purple Paid feature badge"></figure>
+    </div>
+    <div class="nums h9-nums">
+      <div><b><span data-count="10">10</span> PLG tools</b><span>audited to see how others handle upsells</span></div>
+      <div><b><span data-count="5">5</span> touch points</b><span>where free users meet a paid feature or a limit</span></div>
+      <div><b class="wr"><span>Shipped</span></b><span>as Mode Studio's standard freemium experience</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="rail" id="rail" role="navigation" aria-label="Case study sections">
+  <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
+  <a href="#overview">Overview</a><a href="#audit" class="long">Audit</a><a href="#marker">The marker</a><a href="#product">In the product</a><a href="#edges">Free plan edges</a><a href="#learn">Takeaways</a>
+</div>
+
+<section class="s6" id="overview">
+  <div class="c ov6 fm-ov">
+    <div>
+      <p class="lab">Overview</p>
+      <h2 class="h2">A new front door</h2>
+      <p class="p">Mode was moving from a sales-led business to a product-led one. <strong>Mode Studio</strong>, the free tier, was the new front door: anyone could sign up, connect data and start writing SQL without talking to sales.</p>
+      <p class="p">That created a new problem. Free users were bumping into paid features and limits with no clear signal of what was happening.</p>
+      <p class="chips6"><span>Product-led growth</span><span>Monetization</span><span>Design systems</span></p>
+    </div>
+    <ul class="fm-pain rv" aria-label="What free users ran into">
+      <li><span class="fm-x" aria-hidden="true"></span><div><b>Features simply weren't there</b><p>Nothing told users the feature existed on a paid plan.</p></div></li>
+      <li><span class="fm-x" aria-hidden="true"></span><div><b>Some failed quietly</b><p>Actions just didn't work, with no reason given.</p></div></li>
+      <li><span class="fm-x" aria-hidden="true"></span><div><b>Limits were dead ends</b><p>The 5-seat cap surfaced as a wall instead of a next step.</p></div></li>
+    </ul>
+  </div>
+  <div class="c ps6" style="grid-template-columns:1fr 40px 1fr">
+    <div class="card6"><p class="lab"><i class="dot6 red"></i>The problem</p><p>Free users hit paid features and limits with no clear signal of what was happening or what to do next.</p></div>
+    <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="card6 scard" style="padding:28px!important"><p class="lab"><i class="dot6 blue"></i>The goal</p><p>Make paid features visible and understandable inside the free product, so hitting a wall feels like discovering something, not getting blocked.</p></div>
+  </div>
+</section>
+
+<section class="s6 tint6 long" id="audit">
+  <div class="c">
+    <p class="lab">Research</p>
+    <h2 class="h2">What I looked at first</h2>
+    <p class="p wide7">I audited how other product-led tools handle upsells.</p>
+    <p class="chips6 fm-tools"><span>Notion</span><span>Figma</span><span>Loom</span><span>Trello</span><span>Canva</span><span>Grammarly</span><span>Slack</span><span>Zapier</span><span>Miro</span><span>Sigma</span></p>
+    <div class="fm-3 rv">
+      <div class="card6"><span class="n10">01</span><h3>Small, consistent markers</h3><p>A badge or icon works better than one-off modals, because users learn it once.</p></div>
+      <div class="card6"><span class="n10">02</span><h3>Limits land better with context</h3><p>Slack's 10k message limit and Figma's 3-file cap explain what you get, not just what you lost.</p></div>
+      <div class="card6"><span class="n10">03</span><h3>The best upsells show the value</h3><p>A preview of the feature beats a logo or a generic "Upgrade" line.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s6" id="marker">
+  <div class="c">
+    <p class="lab">Phase 01 · The marker</p>
+    <h2 class="h2">Finding the right marker</h2>
+    <p class="p wide7">The core of the work was one small component: a way to flag "this is paid" that could live anywhere in Mode, from a 16px menu item to a full settings page.</p>
+
+    <h3 class="fm-h3">Icon</h3>
+    <div class="fm-icons rv">
+      <div class="fm-opt out"><div class="fm-glyph"><span class="fm-m">M</span></div><b>Mode logo</b><p>Could read as "this is a Mode thing" rather than "this is paid."</p><span class="fm-tag">Ruled out</span></div>
+      <div class="fm-opt out"><div class="fm-glyph"><svg viewBox="0 0 24 24"><path d="M12 3c3.5 2 5 5.5 5 9.5L15 15H9l-2-2.5C7 8.5 8.5 5 12 3Z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M9 15l-2 4 3.5-1.5M15 15l2 4-3.5-1.5"/></svg></div><b>Rocket</b><p>Would take a lot of iteration, with a steeper learning curve.</p><span class="fm-tag">Ruled out</span></div>
+      <div class="fm-opt win"><div class="fm-glyph"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></div><b>Lock</b><p>Instantly readable at small sizes, and it already means "locked" everywhere else.</p><span class="fm-tag">Chosen</span></div>
+    </div>
+
+    <h3 class="fm-h3">Color</h3>
+    <p class="p wide7">The badge had to stand out from Mode's interface without reading as an error. I tested five colors on light and dark backgrounds.</p>
+    <div class="fm-colors rv">
+      <div class="fm-col"><div class="fm-sw"><div><span class="fm-b g">Paid feature</span></div><div class="dk"><span class="fm-b g">Paid feature</span></div></div><b>Green</b><p>Blended into Mode's brand green.</p></div>
+      <div class="fm-col"><div class="fm-sw"><div><span class="fm-b bl">Paid feature</span></div><div class="dk"><span class="fm-b bl">Paid feature</span></div></div><b>Blue</b><p>Not vibrant enough to catch attention.</p></div>
+      <div class="fm-col"><div class="fm-sw"><div><span class="fm-b y">Paid feature</span></div><div class="dk"><span class="fm-b y">Paid feature</span></div></div><b>Yellow</b><p>Already used for deprecations and warnings.</p></div>
+      <div class="fm-col"><div class="fm-sw"><div><span class="fm-b pk">Paid feature</span></div><div class="dk"><span class="fm-b pk">Paid feature</span></div></div><b>Pink / coral</b><p>Tested on light and dark alongside the others.</p></div>
+      <div class="fm-col win"><div class="fm-sw"><div><span class="fm-b pu">Paid feature</span></div><div class="dk"><span class="fm-b pu">Paid feature</span></div></div><b>Purple <span class="fm-tag">Chosen</span></b><p>Easy to notice, distinct from the brand, no warning baggage.</p></div>
+    </div>
+
+    <h3 class="fm-h3">Badge vs. icon</h3>
+    <div class="split6 rv" style="align-items:center">
+      <div><p class="p">Not every surface has room for a label, so I designed two sizes that work together: the purple <strong>paid feature badge</strong> for headers and roomy spaces, and the <strong>lock icon</strong> on its own for tight spots like nav menus and dropdowns.</p></div>
+      <div class="fm-pair" aria-label="The badge in a settings header and the lock icon in a narrow menu">
+        <div class="fm-mock"><p class="fm-mock-l">Roomy: settings header</p><div class="fm-hd"><b>Scheduled runs</b><span class="fm-b pu">Paid feature</span></div><div class="fm-line"></div><div class="fm-line s"></div></div>
+        <div class="fm-mock"><p class="fm-mock-l">Tight: menu</p><ul class="fm-menu"><li>Rename…</li><li class="lk">Schedule…<svg viewBox="0 0 24 24" aria-label="Paid"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></li><li class="lk">Export…<svg viewBox="0 0 24 24" aria-label="Paid"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></li><li>Delete</li></ul></div>
+      </div>
+    </div>
+
+    <div class="fm-quote rv long">
+      <p class="lab">Brand feedback</p>
+      <p class="fm-q">Swap the logo for visuals of the actual feature, write headlines that answer "what can I do with this?", and make the CTA a bigger primary button.</p>
+      <p class="fm-qs">Mode's brand designer pushed the upsell surfaces further. I folded this into every touch point below.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s6 tint6" id="product">
+  <div class="c">
+    <p class="lab">Phase 02 · In the product</p>
+    <h2 class="h2">Putting it into the product</h2>
+    <p class="p wide7">With the marker settled, I mapped every place a free user could hit a paid feature or a limit and designed an upsell moment for each.</p>
+
+    <div class="fm-row rv">
+      <div class="fm-txt"><span class="n10">01</span><h3>Global nav</h3><p>A plan label in the header, so users always know which plan they're on. During a trial, a Trial badge shows the days left on hover.</p></div>
+      <figure class="frame6 zoomable fm-nav" data-cap="The plan label in Mode Studio's header."><img src="images/freemium/nav-plan.webp" alt="Header reading Mode Studio, Upgrade your account"></figure>
+    </div>
+
+    <div class="fm-row rv">
+      <div class="fm-txt"><span class="n10">02</span><h3>Menus</h3><p>Paid actions like scheduling stay visible with the badge instead of being hidden, so the free product shows what's possible. A later version adds a preview of the feature on hover, following the brand feedback.</p></div>
+      <div class="two6 fm-menus">
+        <figure class="zoomable" data-cap="MVP: the badge on a paid action."><img src="images/freemium/menu-mvp.webp" alt="Menu with Schedule marked Paid feature"><figcaption class="cap6">MVP</figcaption></figure>
+        <figure class="zoomable" data-cap="Future enhancement: hovering the badge previews the feature."><img src="images/freemium/menu-future.webp" alt="Menu with a Try Mode Business popover that lists scheduled runs and refreshing reports"><figcaption class="cap6">Future enhancement</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="fm-row rv">
+      <div class="fm-txt"><span class="n10">03</span><h3>Seat limits</h3><p>A banner on the Members and Sent Invites pages, and a dedicated limit page with two paths: keep using Studio on your own, or book a call.</p></div>
+      <div class="fm-stack">
+        <figure class="frame6 zoomable" data-cap="The seat limit banner."><img src="images/freemium/seat-banner.webp" alt="Banner: You've hit your 5 seat limit. Upgrade to bring your teams on board."></figure>
+        <figure class="zoomable fm-plain" data-cap="The seat limit page."><img src="images/freemium/seat-limit-page.webp" alt="Seat limit page with options to use Mode Studio on your own or book a call"></figure>
+      </div>
+    </div>
+
+    <div class="fm-row rv">
+      <div class="fm-txt"><span class="n10">04</span><h3>Trial ended</h3><p>A banner on Discover, a popover in report view on run and edit, and a modal on new reports. Each pairs the message with what users get back by upgrading.</p></div>
+      <div class="fm-trial">
+        <figure class="frame6 zoomable" data-cap="Trial ended banner on Discover."><img src="images/freemium/trial-discover.webp" alt="Discover page with a Your trial has ended banner and Book a call and Buy Mode now buttons"></figure>
+        <figure class="zoomable fm-plain fm-pop" data-cap="Trial ended popover in report view."><img src="images/freemium/trial-popover.webp" alt="Popover: Your trial has ended, with three benefits and a Book a call button"></figure>
+      </div>
+    </div>
+
+    <div class="fm-duo rv">
+      <div class="card6"><span class="n10">05</span><h3>Settings</h3><p>Headings for paid features carry the badge, turning settings pages into a quiet map of what upgrading unlocks.</p><div class="fm-hd fm-hd-sm"><b>Scheduled runs</b><span class="fm-b pu">Paid feature</span></div></div>
+      <div class="card6 long"><span class="n10 fm-ex">Exploration</span><h3>AI Assist</h3><p>An upsell inside the SQL editor that explains what AI Assist does, generating SQL from prompts, before asking for the upgrade.</p></div>
+    </div>
+
+    <div class="fm-row fm-full rv long">
+      <div class="fm-txt"><h3>Around the flows</h3><p>I also designed the states around these flows, like Sent Invites before anyone has been invited, so the limit banner had a sensible before and after.</p></div>
+      <div class="fm-3img">
+        <figure class="frame6 zoomable" data-cap="Members, under the limit."><img src="images/freemium/settings-members.webp" alt="Mode Studio settings, Members page with four members"><figcaption class="cap6">Members</figcaption></figure>
+        <figure class="frame6 zoomable" data-cap="Sent Invites, empty."><img src="images/freemium/invites-empty.webp" alt="Sent Invites page reading You haven't invited anyone yet"><figcaption class="cap6">Sent Invites, empty</figcaption></figure>
+        <figure class="frame6 zoomable" data-cap="Sent Invites, at the seat limit."><img src="images/freemium/invites-at-limit.webp" alt="Sent Invites page with the seat limit banner above the invite list"><figcaption class="cap6">At the 5-seat limit</figcaption></figure>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="s6" id="edges">
+  <div class="c">
+    <p class="lab">Phase 03 · The edges</p>
+    <h2 class="h2">The edges of the free plan</h2>
+    <p class="p wide7">The upsell system only works if getting into and out of the free plan is just as clear, so I designed both ends.</p>
+    <div class="fm-edges rv">
+      <div class="card6"><span class="n10">In</span><h3>Plan selection</h3><p>A pricing page that leads with Free ("No credit card required") next to Business and Enterprise, so users can start in Studio without a sales conversation.</p></div>
+      <div class="card6"><span class="n10">Out</span><h3>Trial to free</h3><p>When a trial ends, a modal says the plan has changed to Mode Free and gives two clear options: keep using Free, or book a call. Nobody loses access without knowing why.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s6 tint6" id="learn">
+  <div class="c tk8 fm-tk">
+    <div class="tk8-txt">
+      <p class="lab">Outcome</p>
+      <h2 class="h2">Shipped as Studio's standard</h2>
+      <p class="p">The purple paid feature badge, lock icon and upsell touch points shipped and became Mode Studio's standard freemium experience. Mode was acquired by ThoughtSpot soon after launch, so I don't have post-launch metrics to share.</p>
+      <p class="lab" style="margin-top:40px">What I'd take forward</p>
+      <ol>
+        <li><span class="n10">01</span><div><b>Small components carry big strategy.</b><p>A 16px icon ended up defining how an entire business model showed up in the product.</p></div></li>
+        <li><span class="n10">02</span><div><b>Limits are onboarding moments.</b><p>The best upsells explain what you'd gain, not just what you've hit.</p></div></li>
+        <li><span class="n10">03</span><div><b>Color has existing meaning.</b><p>Auditing what each color already meant in Mode made the decision fast and defensible.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<div class="zb" id="zb" hidden><div class="zb-card" role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" class="lb-x" aria-label="Close">×</button><img id="zbImg" alt=""><p id="zbCap"></p></div></div>
+
+</main>
+
+
+<div class="next-wrap">
+  <p class="next-label">Next case study</p>
+  <a class="next-card" href="playground-ux.html">
+    <div>
+      <p class="next-card-eyebrow">Playground Global</p>
+      <p class="next-card-title">Warehouse robot fleet UI</p>
+      <p class="next-card-cta">View case study →</p>
+    </div>
+    <img loading="lazy" decoding="async" src="images/redesign/playground-fleet-ui.webp" alt="Playground robot fleet UI" onerror="this.parentElement.style.gridTemplateColumns='1fr'">
+  </a>
+</div>
+
+  <footer class="site-foot">
+    <div class="sf-inner">
+      <div>
+        <p class="sf-name">Simran Gunsi</p>
+        <p class="sf-note">Thanks for stopping by :)</p>
+      </div>
+      <div class="sf-links">
+        <a href="mailto:skgunsi@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://medium.com/@simrxnk" target="_blank" rel="noopener">Medium ↗</a>
+      </div>
+    </div>
+  </footer>
+<footer>
+  <div>
+    <p class="footer-label">Simran Gunsi</p>
+    <a href="mailto:skgunsi@gmail.com?subject=Reaching%20out%20from%20your%20portfolio&body=Hi%20Simran%2C%0A%0AWanted%20to%20reach%20out%20about%3A%0A%E2%80%94%20%5B%20%5D%20Job%20opportunity%0A%E2%80%94%20%5B%20%5D%20Freelance%20/%20collaboration%0A%E2%80%94%20%5B%20%5D%20A%20question%20about%20your%20work%0A%E2%80%94%20%5B%20%5D%20Just%20saying%20hi%0A%E2%80%94%20%5B%20%5D%20Nerd%20out%20about%20books%20or%20Lego%0A%0A" class="footer-email">skgunsi@gmail.com</a>
+  </div>
+  <div class="footer-right">
+    <p class="footer-note">Thanks for checking out my work 😊</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank">LinkedIn ↗</a>
+      <a href="https://medium.com/@simrxnk" target="_blank">Medium ↗</a>
+    </div>
+  </div>
+</footer>
+<script src="js/case-v2.js"></script>
+</body>
+</html>
