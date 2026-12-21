@@ -202,7 +202,11 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
           <div><dt>Tools</dt><dd>Figma · Claude Code · Cursor</dd></div>
         </dl>
       </div>
-      <figure class="pt-browser zoomable" data-zoom="images/pantry/landing.webp" data-cap="The Pantry site."><div class="pt-bar" aria-hidden="true"><i></i><i></i><i></i><span>usepantry.ai</span></div><div class="pt-scroll"><img src="images/pantry/landing.webp" alt="Pantry landing page: Nutrition isn't complicated, it's broken. Meet Avi, your AI nutrition copilot."></div></figure>
+      <div class="pt-hero" aria-label="Pantry app screens">
+        <figure class="pt-hp l zoomable" data-zoom="images/pantry/ob/p1-04.webp" data-cap="Avi introduces itself during onboarding."><img src="images/pantry/ob/p1-04.webp" alt="Onboarding screen: Nice to meet you. I'm Avi, your AI nutrition copilot."></figure>
+        <figure class="pt-hp c zoomable" data-zoom="images/pantry/ob/p6-01.webp" data-cap="The personalized week at the end of onboarding."><img src="images/pantry/ob/p6-01.webp" alt="Personalized week with breakfast, lunch and dinner cards"></figure>
+        <figure class="pt-hp r zoomable" data-zoom="images/pantry/app-home.webp" data-cap="Home, with LifeScore and today's macros."><img src="images/pantry/app-home-top.webp" alt="Home screen with a LifeScore of 78 and today's macros"></figure>
+      </div>
     </div>
     <div class="nums h9-nums">
       <div><b><span data-count="35">35</span>+ questions</b><span>across four dimensions, instead of the usual five</span></div>
@@ -214,7 +218,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 
 <div class="rail" id="rail" role="navigation" aria-label="Case study sections">
   <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
-  <a href="#problem">Problem</a><a href="#research" class="long">Research</a><a href="#onboarding">Onboarding</a><a href="#app">Core app</a><a href="#system">Site &amp; system</a><a href="#learn">Takeaways</a>
+  <a href="#problem">Problem</a><a href="#research" class="long">Research</a><a href="#avi">Avi</a><a href="#onboarding">Onboarding</a><a href="#app">Core app</a><a href="#system">Site &amp; system</a><a href="#learn">Takeaways</a>
 </div>
 
 <section class="s6" id="problem">
@@ -246,6 +250,25 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
   </div>
 </section>
 
+<section class="s6" id="avi">
+  <div class="c">
+    <p class="lab">Defining Avi</p>
+    <h2 class="h2">A copilot, not a coach yelling at you</h2>
+    <p class="p wide7">Avi is the thread through Pantry: it introduces itself in onboarding, reacts to answers, and lives in the chat tab after. It shows up as a friendly avocado, so an AI that talks about your eating habits feels warm instead of clinical.</p>
+    <div class="pt-phones pt-avi rv">
+      <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p1-04.webp" data-cap="Avi introduces itself."><div class="pt-ph"><img src="images/pantry/ob/p1-04.webp" alt="Nice to meet you. I'm Avi, your AI nutrition copilot." loading="lazy"></div><figcaption><b>Introduces itself</b><span>"I'm Avi, your AI nutrition copilot, here to make healthy eating feel simple again."</span></figcaption></figure>
+      <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p3-01.webp" data-cap="Avi reacts in context."><div class="pt-ph"><img src="images/pantry/ob/p3-01.webp" alt="Avi in a chef hat replying: Great, estimations help." loading="lazy"></div><figcaption><b>Reacts to your answers</b><span>"Great, estimations help. I'll learn more as we go." The chef hat shows up for kitchen questions.</span></figcaption></figure>
+      <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p4-05.webp" data-cap="Avi in the chat pattern."><div class="pt-ph"><img src="images/pantry/ob/p4-05.webp" alt="Avi avatar next to a chat bubble: You can be honest." loading="lazy"></div><figcaption><b>Invites honesty</b><span>"You can be honest. We'll help you find a good balance or even healthier alternatives!"</span></figcaption></figure>
+      <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p5-07.webp" data-cap="Avi builds up to the plan reveal."><div class="pt-ph"><img src="images/pantry/ob/p5-07.webp" alt="Avi with a spotlight: Ready to see your personalized plan?" loading="lazy"></div><figcaption><b>Cheers you on</b><span>"Ready to see your personalized plan?" before the reveal.</span></figcaption></figure>
+    </div>
+    <div class="fm-3 pt-voice rv">
+      <div class="card6"><span class="n10">Voice</span><h3>Warm, never preachy</h3><p>Short, friendly lines that sound like a person, not a nutrition label.</p></div>
+      <div class="card6"><span class="n10">Voice</span><h3>Honest, without judgment</h3><p>Avi asks for the truth about takeout and comfort food, then works with it.</p></div>
+      <div class="card6"><span class="n10">Voice</span><h3>Always says why</h3><p>Every suggestion and question comes with a reason, so the AI never feels like a black box.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="s6" id="onboarding">
   <div class="c">
     <p class="lab">Phase 01 · Onboarding</p>
@@ -262,22 +285,22 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 
     <h3 class="fm-h3">Making 35+ questions feel like play</h3>
     <p class="p wide7">A long flow only works if every screen feels different, so each question got an interaction that fits what it asks.</p>
-    <div class="pt-play rv">
-      <div class="card6"><h3>Goals as one choice</h3><p>Six visual cards and a "you can always add more later" subhead, so picking feels low-stakes.</p></div>
+    <div class="pt-phones pt-play-sc rv"><figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p2-04.webp" data-cap="Goals as one choice."><div class="pt-ph"><img src="images/pantry/ob/p2-04.webp" alt="Main focus question with goal options" loading="lazy"></div><figcaption><b>Goals as one choice</b><span>Visual cards and a "you can always add more later" subhead, so picking feels low-stakes.</span></figcaption></figure><figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p3-01.webp" data-cap="Time you can paint."><div class="pt-ph"><img src="images/pantry/ob/p3-01.webp" alt="When can you realistically cook, with a weekly grid" loading="lazy"></div><figcaption><b>Time you can paint</b><span>A weekly grid of mornings, afternoons and evenings, and Avi replies to what you pick.</span></figcaption></figure><figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p3-05.webp" data-cap="Personas, not dropdowns."><div class="pt-ph"><img src="images/pantry/ob/p3-05.webp" alt="Relationship with the kitchen question with playful options" loading="lazy"></div><figcaption><b>Personas, not dropdowns</b><span>Kitchen confidence runs from "We're not speaking" to "We're soulmates".</span></figcaption></figure><figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p3-03.webp" data-cap="A no-judgment baseline."><div class="pt-ph"><img src="images/pantry/ob/p3-03.webp" alt="No judgement zone with sliders" loading="lazy"></div><figcaption><b>A no-judgment baseline</b><span>1 to 10 scales for takeout, skipped meals and stress eating turn into a real number.</span></figcaption></figure></div>
+    <div class="pt-play pt-play-t rv">
       <div class="card6"><h3>A visualization moment</h3><p>"Imagine yourself 3 months from now." Typing "I can see it" moves you on and introduces Avi's chat pattern.</p></div>
-      <div class="card6"><h3>Personas, not dropdowns</h3><p>"Home office hero" or "Shift survivor". Kitchen confidence runs from "We're not speaking" to "We're soulmates".</p></div>
-      <div class="card6"><h3>Time you can paint</h3><p>A weekly grid you color by dragging: green for 30+ minutes, yellow for 15 to 30, red for no time.</p></div>
-      <div class="card6"><h3>A no-judgment baseline</h3><p>1 to 10 scales for takeout, skipped meals and stress eating turn into a real number: monthly takeout spend.</p></div>
       <div class="card6"><h3>Savings as a reward</h3><p>A spin-the-wheel, shake-to-reveal moment shows what a meal plan could save.</p></div>
       <div class="card6"><h3>Food is social</h3><p>Toggles for drinks, dinners with friends and work events, so the plan builds in flexibility.</p></div>
       <div class="card6"><h3>Physical feedback</h3><p>Haptic pulses on commitments, a ticker on sliders, slide-to-continue and swipe-to-make-a-deal.</p></div>
       <div class="card6"><h3>Visible progress</h3><p>Intro cards like "2 minutes, 3 steps, 4 questions" so users know how much is left.</p></div>
     </div>
 
-    <div class="fm-quote rv long">
-      <p class="lab">Details that do the work</p>
+
+    <div class="fm-quote pt-q rv long">
+      <div><p class="lab">Details that do the work</p>
       <p class="fm-q">"Restriction causes rebound. Pantry is flexible by design."</p>
-      <p class="fm-qs">Honesty moments reframe the questions. Comfort foods aren't banned, Pantry builds lighter versions. Avi replies to what you type, and daily targets are framed as a starting point that adapts as Pantry learns.</p>
+      <p class="fm-qs">Honesty moments reframe the questions. Comfort foods aren't banned, Pantry builds lighter versions. Avi replies to what you type, and daily targets are framed as a starting point that adapts as Pantry learns.</p></div>
+      <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p5-03.webp" data-cap="An honesty moment."><div class="pt-ph"><img src="images/pantry/ob/p5-03.webp" alt="Restriction causes rebound. Pantry is flexible by design." loading="lazy"></div></figure>
+      <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p4-07.webp" data-cap="Comfort foods stay in the plan."><div class="pt-ph"><img src="images/pantry/ob/p4-07.webp" alt="Yes, you can still have pizza" loading="lazy"></div></figure>
     </div>
   </div>
 </section>

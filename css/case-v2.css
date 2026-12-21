@@ -1402,3 +1402,25 @@ html,body,#page-content{background:#FFFFFF}
 .pt-strip img{aspect-ratio:120/261;object-fit:cover;object-position:top}
 .pt-strip img{width:150px}@media (max-width:760px){.pt-strip img{width:120px}}
 .pt-log{margin-top:20px}
+/* pantry round 2: phone hero, screen cards, Avi */
+.pt-hero{position:relative;display:flex;justify-content:center;align-items:center;padding:20px 0}
+.pt-hp{margin:0;width:34%;flex:none;border-radius:30px;overflow:hidden;background:#FFF;box-shadow:0 30px 70px rgba(30,40,80,.18),0 0 0 6px #FFF,0 0 0 7px #E1E3EA;cursor:zoom-in;position:relative}
+.pt-hp img{display:block;width:100%;aspect-ratio:375/812;object-fit:cover;object-position:top}
+.pt-hp.c{width:38%;z-index:2}
+.pt-hp.l{transform:translateX(18%) rotate(-5deg) scale(.92);z-index:1}
+.pt-hp.r{transform:translateX(-18%) rotate(5deg) scale(.92);z-index:1}
+.pt-sc{margin:0;cursor:zoom-in}
+.pt-sc figcaption{padding:18px 4px 0}
+.pt-sc figcaption b{display:block;font-size:16px;color:#1C1C24}
+.pt-sc figcaption span{display:block;margin-top:4px;font-size:14.5px;line-height:1.55;color:#55545E}
+.pt-play-sc{margin-top:28px}
+.pt-play-t{margin-top:28px;grid-template-columns:repeat(5,1fr)}
+.pt-play-t .card6{padding:20px!important}
+.pt-q{display:grid;grid-template-columns:1fr 200px 200px;gap:28px;align-items:center}
+.pt-q .fm-q{max-width:26ch}
+.pt-avi{margin-top:36px}
+.pt-voice{margin-top:32px}
+.pt-voice .n10{width:auto;padding:5px 10px}
+@media (max-width:1100px){.pt-play-t{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.pt-q{grid-template-columns:1fr 1fr}.pt-q>div{grid-column:1/-1}.pt-hero{max-width:520px;margin:0 auto}}
+@media (max-width:600px){.pt-play-t{grid-template-columns:1fr}}
