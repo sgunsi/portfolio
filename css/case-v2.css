@@ -1488,3 +1488,41 @@ html,body,#page-content{background:#FFFFFF}
 @keyframes lvHit{50%{transform:scale(.7)}}
 @media (prefers-reduced-motion:reduce){.lv-tap{display:none}}
 .lv-week h3{font-size:25px;margin:24px 2px 0;letter-spacing:-.2px}
+/* pantry round 3: research process, design system, cta */
+.rs-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px;position:relative}
+.rs-step{background:#FFF;border:1px solid #E4E7F0;border-radius:18px;padding:22px}
+.rs-ic{display:flex;width:48px;height:48px;border-radius:14px;background:#EEF6E4;align-items:center;justify-content:center;margin-bottom:14px}
+.rs-ic svg{width:26px;height:26px;fill:none;stroke:#4E8A1A;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rs-step .n10{margin-right:8px}.rs-step b{font-size:16.5px;color:#1C1C24}
+.rs-step p{margin:8px 0 0;font-size:14.5px;line-height:1.55;color:#55545E}
+.rs-board{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:20px;background:#FFF;border:1px dashed #D4D7E2;border-radius:20px;padding:26px;background-image:radial-gradient(#E6E8EF 1px,transparent 1px);background-size:16px 16px}
+.rs-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.rs-col .lab{grid-column:1/-1;margin:0}
+.dot6.green{background:#5E9A1F}
+.rs-note{position:relative;padding:16px 14px 18px;font-size:14.5px;line-height:1.45;color:#2B2937;border-radius:4px;box-shadow:0 8px 18px rgba(30,40,80,.08);transform:rotate(-1deg)}
+.rs-note:nth-child(odd){transform:rotate(1.2deg)}
+.rs-note.y{background:#FFF6C9}.rs-note.p{background:#FFE1E6}
+.rs-note em{display:inline-block;margin-left:6px;font:600 10px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-style:normal;background:rgba(0,0,0,.07);padding:3px 6px;border-radius:99px}
+.rs-cap{margin:10px 0 0;font-size:13.5px;color:#8A8996}
+.ds-tokens{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-top:28px}
+.ds-sws{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.ds-sw{width:72px}.ds-sw i{display:block;height:48px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.ds-sw b{display:block;margin-top:8px;font-size:13px;color:#1C1C24}.ds-sw small{font-size:11.5px;color:#8A8996}
+.ds-type{margin-top:12px}.ds-type p{margin:0 0 6px;color:#111}
+.ds-type .t1{font:400 26px/1.15 PSerif,Georgia,serif}.ds-type .t2{font:600 18px PSans,Inter,sans-serif}.ds-type .t3{font:400 13px PSans,Inter,sans-serif;color:#444}
+.ds-note{display:block;margin-top:12px;font-size:13px;line-height:1.5;color:#8A8996}
+.ds-shape{display:flex;gap:10px;margin-top:14px;align-items:center}
+.ds-shape i{font-style:normal;display:flex;align-items:center;justify-content:center;height:44px;padding:0 18px;background:#E9F5DB;color:#3F6B4F;font-size:13px;font-weight:600}
+.ds-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:16px}
+.ds-c{margin:0;grid-column:span 2;background:#FFF;border:1px solid #E4E7F0;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;cursor:zoom-in}
+.ds-c.w2{grid-column:span 3}
+.ds-c>div{flex:1;display:flex;align-items:center;justify-content:center;padding:20px;background:#FAFAFB;min-height:150px}
+.ds-c img{display:block;max-width:100%;max-height:240px;object-fit:contain}
+.ds-c figcaption{padding:14px 18px 18px;border-top:1px solid #EEF0F4}
+.ds-c b{display:block;font-size:15px;color:#1C1C24}.ds-c span{display:block;margin-top:4px;font-size:13.5px;line-height:1.5;color:#55545E}
+.ds-sheet{margin-top:16px}
+.pt-cta{display:inline-flex;align-items:center;gap:8px;margin-top:36px;padding:14px 24px;border-radius:999px;background:#5E9A1F;color:#FFF!important;text-decoration:none!important;font-weight:600;font-size:16px;box-shadow:0 12px 28px rgba(94,154,31,.28);transition:transform .2s}
+.pt-cta:hover{transform:translateY(-2px)}
+@media (max-width:1000px){.rs-steps{grid-template-columns:1fr 1fr}.ds-tokens{grid-template-columns:1fr}.ds-grid{grid-template-columns:1fr 1fr}.ds-c,.ds-c.w2{grid-column:span 1}}
+@media (max-width:700px){.rs-board{grid-template-columns:1fr}.rs-col{grid-template-columns:1fr}.ds-grid{grid-template-columns:1fr}}
+.ds-sw{width:58px}.ds-sws{gap:10px;flex-wrap:nowrap}

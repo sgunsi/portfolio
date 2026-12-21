@@ -196,9 +196,9 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
         <h1 class="h6-title">An AI nutrition copilot built for real life</h1>
         <p class="h6-lede">Pantry pairs people with Avi, an AI copilot that plans meals around their schedule, taste and habits instead of asking them to log every bite.</p>
         <dl class="meta6">
-          <div><dt>Role</dt><dd>Product Designer, end to end</dd></div>
+          <div><dt>Role</dt><dd>Product Designer</dd></div>
           <div><dt>Timeline</dt><dd>2025</dd></div>
-          <div><dt>Team</dt><dd>Me, one engineer and a small founding team</dd></div>
+          <div><dt>Team</dt><dd>Me, another designer, one engineer and a small founding team</dd></div>
           <div><dt>Tools</dt><dd>Figma · Claude Code · Cursor</dd></div>
         </dl>
       </div>
@@ -227,14 +227,14 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <div class="nums h9-nums">
       <div><b><span data-count="35">35</span>+ questions</b><span>across four dimensions, instead of the usual five</span></div>
       <div><b><span data-count="6">6</span> phases</b><span>so a long onboarding reads in chapters</span></div>
-      <div><b class="wr"><span>End</span> <span>to</span> <span>end</span></b><span>research, onboarding, app, landing page and design system</span></div>
+      <div><b class="wr"><span>AI-first</span></b><span>designed in Figma alongside Claude Code and Cursor</span></div>
     </div>
   </div>
 </header>
 
 <div class="rail" id="rail" role="navigation" aria-label="Case study sections">
   <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
-  <a href="#problem">Problem</a><a href="#research" class="long">Research</a><a href="#avi">Avi</a><a href="#onboarding">Onboarding</a><a href="#app">Core app</a><a href="#system">Site &amp; system</a><a href="#learn">Takeaways</a>
+  <a href="#problem">Problem</a><a href="#research" class="long">Research</a><a href="#avi">Avi</a><a href="#onboarding">Onboarding</a><a href="#app">Core app</a><a href="#system">Site &amp; build</a><a href="#learn">Takeaways</a>
 </div>
 
 <section class="s6" id="problem">
@@ -256,6 +256,13 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
     <p class="lab">Research</p>
     <h2 class="h2">A teardown workshop</h2>
     <p class="p wide7">Each of us went through the onboarding and core flows of apps like Noom and Welling, then logged likes and dislikes side by side. Aavia and Opal fed the visual direction.</p>
+    <div class="rs-steps rv"><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><path d="M14 16.5h5M16.5 14v5"/></svg></span><span class="n10">01</span><b>Pick the apps</b><p>Noom and Welling for flows, Aavia and Opal for visual direction.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18h4"/><path d="M10 8l2 2 3-3"/></svg></span><span class="n10">02</span><b>Walk the flows</b><p>Each of us went through onboarding and the core app on our own.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4M8 12h8M8 16h5"/></svg></span><span class="n10">03</span><b>Log it side by side</b><p>Likes and dislikes, screen by screen, on one shared board.</p></div><div class="rs-step"><span class="rs-ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="12" cy="17" r="2"/><path d="M7.5 8.5l3.5 7M16.5 8.5l-3.5 7M8 7h8"/></svg></span><span class="n10">04</span><b>Pull out patterns</b><p>What kept showing up became the rules for Pantry.</p></div></div>
+    <div class="rs-board rv" aria-label="Teardown board, recreated from our notes">
+      <div class="rs-col"><p class="lab"><i class="dot6 green"></i>What worked</p><div class="rs-note y">Seeing the product early makes a long setup feel worth it</div><div class="rs-note y">No Next button: the choice moves you forward</div><div class="rs-note y">A focus on "why", not just what to eat<em>Noom</em></div><div class="rs-note y">Streaks and scores do motivate</div></div>
+      <div class="rs-col"><p class="lab"><i class="dot6 red"></i>What didn't</p><div class="rs-note p">Extreme weekly weight-loss options felt unsafe</div><div class="rs-note p">Too many screens in a row kill momentum</div><div class="rs-note p">A long progress bar alone doesn't help</div><div class="rs-note p">Scores everywhere start to feel overused</div></div>
+    </div>
+    <p class="rs-cap">The teardown board, redrawn from our notes.</p>
+    <h3 class="fm-h3" style="margin-top:56px">What we took away</h3>
     <div class="fm-3 pt-5 rv">
       <div class="card6"><span class="n10">01</span><h3>Show the app during onboarding</h3><p>Seeing the product early builds excitement and makes a long setup feel worth it.</p></div>
       <div class="card6"><span class="n10">02</span><h3>Let a choice move you forward</h3><p>Screens without a Next button feel faster, as long as there's a clear way back.</p></div>
@@ -269,8 +276,9 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 <section class="s6" id="avi">
   <div class="c">
     <p class="lab">Defining Avi</p>
-    <h2 class="h2">A copilot, not a coach yelling at you</h2>
-    <p class="p wide7">Avi is the thread through Pantry: it introduces itself in onboarding, reacts to answers, and lives in the chat tab after. It shows up as a friendly avocado, so an AI that talks about your eating habits feels warm instead of clinical.</p>
+    <h2 class="h2">Defining Avi, and the system around him</h2>
+    <h3 class="fm-h3" style="margin-top:28px">Who Avi is</h3>
+    <p class="p wide7">Avi is the thread through Pantry: he introduces himself in onboarding, reacts to answers, and lives in the chat tab after. As a friendly avocado, an AI that talks about your eating habits feels warm instead of clinical.</p>
     <div class="pt-phones pt-avi rv">
       <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p1-04.webp" data-cap="Avi introduces itself."><div class="pt-ph"><img src="images/pantry/ob/p1-04.webp" alt="Nice to meet you. I'm Avi, your AI nutrition copilot." loading="lazy"></div><figcaption><b>Introduces itself</b><span>"I'm Avi, your AI nutrition copilot, here to make healthy eating feel simple again."</span></figcaption></figure>
       <figure class="pt-sc zoomable" data-zoom="images/pantry/ob/p3-01.webp" data-cap="Avi reacts in context."><div class="pt-ph"><img src="images/pantry/ob/p3-01.webp" alt="Avi in a chef hat replying: Great, estimations help." loading="lazy"></div><figcaption><b>Reacts to your answers</b><span>"Great, estimations help. I'll learn more as we go." The chef hat shows up for kitchen questions.</span></figcaption></figure>
@@ -282,6 +290,25 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <div class="card6"><span class="n10">Voice</span><h3>Honest, without judgment</h3><p>Avi asks for the truth about takeout and comfort food, then works with it.</p></div>
       <div class="card6"><span class="n10">Voice</span><h3>Always says why</h3><p>Every suggestion and question comes with a reason, so the AI never feels like a black box.</p></div>
     </div>
+    <h3 class="fm-h3">The design system</h3>
+    <p class="p wide7">One of the big things I worked on was Pantry's design system. With a tiny team building fast, it kept every screen consistent: a three-level type scale, brand and gray color variables, spacing and radius tokens, and the components below. The iOS layer used Apple's Liquid Glass components.</p>
+    <div class="ds-tokens rv">
+      <div class="card6"><p class="lab">Color</p><div class="ds-sws"><div class="ds-sw"><i style="background:#5E9A1F"></i><b>Leaf</b><small>Primary</small></div><div class="ds-sw"><i style="background:#3F6B4F"></i><b>Forest</b><small>Selected</small></div><div class="ds-sw"><i style="background:#E9F5DB"></i><b>Sprout</b><small>Surface</small></div><div class="ds-sw"><i style="background:#FF6481"></i><b>Avi pink</b><small>Accent</small></div><div class="ds-sw"><i style="background:#F2F2F2"></i><b>Mist</b><small>Bubbles</small></div></div></div>
+      <div class="card6"><p class="lab">Type</p><div class="ds-type"><p class="t1">Here's YOUR week</p><p class="t2">Chicken &amp; Potatoes</p><p class="t3">Prep: 5 min | Cook: 20 min</p></div><small class="ds-note">Serif for moments, sans for everything you act on.</small></div>
+      <div class="card6"><p class="lab">Shape</p><div class="ds-shape"><i style="border-radius:99px">Pill</i><i style="border-radius:14px">Card</i><i style="border-radius:50%;width:44px">●</i></div><small class="ds-note">Pills for actions and tags, soft cards for content.</small></div>
+    </div>
+    <div class="ds-grid rv">
+      <figure class="ds-c w2 zoomable" data-zoom="images/pantry/ds/btn-primary.webp" data-cap="Buttons."><div><img src="images/pantry/ds/btn-primary.webp" alt="Buttons" loading="lazy"></div><figcaption><b>Buttons</b><span>Primary in leaf green, disabled in gray until you answer.</span></figcaption></figure>
+      <figure class="ds-c w2 zoomable" data-zoom="images/pantry/ds/btn-disabled.webp" data-cap="Disabled state."><div><img src="images/pantry/ds/btn-disabled.webp" alt="Disabled state" loading="lazy"></div><figcaption><b>Disabled state</b><span>Stays quiet until there is something to submit.</span></figcaption></figure>
+      <figure class="ds-c w2 zoomable" data-zoom="images/pantry/ds/chat.webp" data-cap="Avi chat bubble."><div><img src="images/pantry/ds/chat.webp" alt="Avi chat bubble" loading="lazy"></div><figcaption><b>Avi chat bubble</b><span>The same bubble in onboarding and in chat, so Avi always looks like Avi.</span></figcaption></figure>
+      <figure class="ds-c w2 zoomable" data-zoom="images/pantry/ds/segmented.webp" data-cap="Segmented control."><div><img src="images/pantry/ds/segmented.webp" alt="Segmented control" loading="lazy"></div><figcaption><b>Segmented control</b><span>Imperial or metric, one tap.</span></figcaption></figure>
+      <figure class="ds-c w2 zoomable" data-zoom="images/pantry/ds/mealcard.webp" data-cap="Meal card + tags."><div><img src="images/pantry/ds/mealcard.webp" alt="Meal card + tags" loading="lazy"></div><figcaption><b>Meal card + tags</b><span>Photo, name, action and color-coded tags.</span></figcaption></figure>
+      <figure class="ds-c  zoomable" data-zoom="images/pantry/ds/wheels.webp" data-cap="Number wheels."><div><img src="images/pantry/ds/wheels.webp" alt="Number wheels" loading="lazy"></div><figcaption><b>Number wheels</b><span>Big targets for the calm metrics phase.</span></figcaption></figure>
+      <figure class="ds-c  zoomable" data-zoom="images/pantry/ds/days.webp" data-cap="Day selector."><div><img src="images/pantry/ds/days.webp" alt="Day selector" loading="lazy"></div><figcaption><b>Day selector</b><span>Tap to paint your week.</span></figcaption></figure>
+      <figure class="ds-c  zoomable" data-zoom="images/pantry/ds/sliders.webp" data-cap="Scales."><div><img src="images/pantry/ds/sliders.webp" alt="Scales" loading="lazy"></div><figcaption><b>Scales</b><span>Never to daily, no judgment.</span></figcaption></figure>
+    </div>
+    <figure class="frame6 zoomable ds-sheet rv"><img src="images/pantry/design-system.webp" alt="Design sheet with colors, buttons, typography and sliders" loading="lazy"><figcaption class="cap6">The working design sheet in Figma.</figcaption></figure>
+
   </div>
 </section>
 
@@ -289,7 +316,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
   <div class="c">
     <p class="lab">Phase 01 · Onboarding</p>
     <h2 class="h2">Onboarding that actually gets to know you</h2>
-    <p class="p wide7">Instead of five questions, Pantry asks 35+ across four dimensions: physical profile and goals, lifestyle reality, taste, and behavioral patterns. The challenge was making that feel like a conversation, not a form, so I structured it as six phases that read in chapters. Scroll each row to see every screen.</p>
+    <p class="p wide7">Instead of five questions, Pantry asks 35+ across four dimensions: physical profile and goals, lifestyle reality, taste, and behavioral patterns. The challenge was making that feel like a conversation, not a form, so we structured it as six phases that read in chapters. Scroll each row to see every screen.</p>
     <div class="pt-films">
       <div class="pt-film rv"><div class="pt-film-l"><span class="n10">01</span><b>Welcome &amp; trust</b><span>Avi introduces itself and asks what to call you</span><em>4 screens</em></div><div class="pt-strip" role="group" aria-label="Welcome and trust screens"><img src="images/pantry/ob/p1-01.webp" alt="Welcome and trust, screen 1 of 4" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p1-01.webp" data-cap="Welcome and trust, screen 1 of 4."><img src="images/pantry/ob/p1-02.webp" alt="Welcome and trust, screen 2 of 4" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p1-02.webp" data-cap="Welcome and trust, screen 2 of 4."><img src="images/pantry/ob/p1-03.webp" alt="Welcome and trust, screen 3 of 4" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p1-03.webp" data-cap="Welcome and trust, screen 3 of 4."><img src="images/pantry/ob/p1-04.webp" alt="Welcome and trust, screen 4 of 4" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p1-04.webp" data-cap="Welcome and trust, screen 4 of 4."></div></div>
       <div class="pt-film rv"><div class="pt-film-l"><span class="n10">02</span><b>Physical profile</b><span>Goals, measurements and a sustainable weekly pace, no extreme options</span><em>9 screens</em></div><div class="pt-strip" role="group" aria-label="Physical profile screens"><img src="images/pantry/ob/p2-01.webp" alt="Physical profile, screen 1 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-01.webp" data-cap="Physical profile, screen 1 of 9."><img src="images/pantry/ob/p2-02.webp" alt="Physical profile, screen 2 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-02.webp" data-cap="Physical profile, screen 2 of 9."><img src="images/pantry/ob/p2-03.webp" alt="Physical profile, screen 3 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-03.webp" data-cap="Physical profile, screen 3 of 9."><img src="images/pantry/ob/p2-04.webp" alt="Physical profile, screen 4 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-04.webp" data-cap="Physical profile, screen 4 of 9."><img src="images/pantry/ob/p2-05.webp" alt="Physical profile, screen 5 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-05.webp" data-cap="Physical profile, screen 5 of 9."><img src="images/pantry/ob/p2-06.webp" alt="Physical profile, screen 6 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-06.webp" data-cap="Physical profile, screen 6 of 9."><img src="images/pantry/ob/p2-07.webp" alt="Physical profile, screen 7 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-07.webp" data-cap="Physical profile, screen 7 of 9."><img src="images/pantry/ob/p2-08.webp" alt="Physical profile, screen 8 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-08.webp" data-cap="Physical profile, screen 8 of 9."><img src="images/pantry/ob/p2-09.webp" alt="Physical profile, screen 9 of 9" loading="lazy" class="zoomable" data-zoom="images/pantry/ob/p2-09.webp" data-cap="Physical profile, screen 9 of 9."></div></div>
@@ -336,38 +363,35 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <div class="card6 fm-wide"><span class="n10">Avi</span><h3>Chat with on-ramps</h3><p>Suggested actions like "Take a picture of your fridge" or "Revise my meal plan for the week". Responses come back structured, with recipe cards you can add in one tap.</p></div>
     </div>
     <div class="pt-film pt-log rv"><div class="pt-film-l"><span class="n10">Log</span><b>Photo logging</b><span>Snap a plate or your fridge, or upload from your library. Pantry returns macros and a short insight instead of a form.</span><em>5 screens</em></div><div class="pt-strip" role="group" aria-label="Photo logging screens"><img src="images/pantry/log/l1.webp" alt="Photo logging: Snap your plate" loading="lazy" class="zoomable" data-zoom="images/pantry/log/l1.webp" data-cap="Photo logging: Snap your plate."><img src="images/pantry/log/l2.webp" alt="Photo logging: Review the photo" loading="lazy" class="zoomable" data-zoom="images/pantry/log/l2.webp" data-cap="Photo logging: Review the photo."><img src="images/pantry/log/l3.webp" alt="Photo logging: Or snap your fridge" loading="lazy" class="zoomable" data-zoom="images/pantry/log/l3.webp" data-cap="Photo logging: Or snap your fridge."><img src="images/pantry/log/l4.webp" alt="Photo logging: Review the fridge photo" loading="lazy" class="zoomable" data-zoom="images/pantry/log/l4.webp" data-cap="Photo logging: Review the fridge photo."><img src="images/pantry/log/l5.webp" alt="Photo logging: Or upload from your library" loading="lazy" class="zoomable" data-zoom="images/pantry/log/l5.webp" data-cap="Photo logging: Or upload from your library."></div></div>
-    <p class="p wide7 pt-note long">Scope was tight for the MVP, so I annotated what shipped view-only and what could wait, like a cup-based water tracker, directly in the dev-ready files.</p>
+    <p class="p wide7 pt-note long">Scope was tight for the MVP, so we annotated what shipped view-only and what could wait, like a cup-based water tracker, directly in the dev-ready files.</p>
   </div>
 </section>
 
 <section class="s6" id="system">
   <div class="c">
-    <p class="lab">Phase 03 · Site, system &amp; build</p>
+    <p class="lab">Phase 03 · Site &amp; build</p>
     <h2 class="h2">One story, from site to app</h2>
     <div class="fm-row rv">
       <div class="fm-txt"><span class="n10">01</span><h3>Landing page</h3><p>The marketing site tells the same story as onboarding: why wellness isn't working, how Pantry is built for real life, a "Meet Avi" moment, and a clear split between launch features and the roadmap.</p></div>
       <figure class="pt-browser pt-tall zoomable" data-zoom="images/pantry/landing.webp" data-cap="The full landing page."><div class="pt-bar" aria-hidden="true"><i></i><i></i><i></i><span>usepantry.ai</span></div><div class="pt-scroll run"><img src="images/pantry/landing.webp" alt="The full Pantry landing page"></div></figure>
     </div>
-    <div class="fm-row rv">
-      <div class="fm-txt"><span class="n10">02</span><h3>Design system</h3><p>A small system kept the app consistent while it moved fast: a three-level type scale, brand and gray color variables, spacing and radius tokens, and components like meal cards, chat bubbles and selection buttons. The iOS layer used Apple's Liquid Glass components.</p></div>
-      <figure class="frame6 zoomable"><img src="images/pantry/design-system.webp" alt="Design sheet with colors, buttons, typography and sliders"></figure>
-    </div>
-    <div class="card6 pt-build rv"><span class="n10">03</span><h3>Building it</h3><p>With one engineer and no handoff buffer, I worked in Claude Code and Cursor alongside the Figma files, so the design and the build stayed close. Every flow went through a stakeholder review page before moving to dev-ready.</p></div>
+    
+    <div class="card6 pt-build rv"><span class="n10">02</span><h3>Building it</h3><p>With one engineer and no handoff buffer, I worked in Claude Code and Cursor alongside the Figma files, so the design and the build stayed close. Every flow went through a stakeholder review page before moving to dev-ready.</p></div>
   </div>
 </section>
 
 <section class="s6 tint6" id="learn">
   <div class="c tk8 fm-tk">
     <div class="tk8-txt">
-      <p class="lab">Outcome</p>
-      <h2 class="h2">A fully working app</h2>
-      <p class="p">Pantry is a fully functioning app, designed end to end by me and built with one engineer. See it at <a href="https://usepantry.ai" target="_blank" rel="noopener">usepantry.ai</a>.</p>
-      <p class="lab" style="margin-top:40px">What I'd take forward</p>
+      <p class="lab">Takeaways</p>
+      <h2 class="h2">Learning to design for consumer AI</h2>
       <ol>
-        <li><span class="n10">01</span><div><b>Long onboarding can work.</b><p>If every question earns its place and the product talks back.</p></div></li>
+        <li><span class="n10">01</span><div><b>Give the AI a character people trust.</b><p>Avi made an AI that talks about your eating habits feel warm instead of clinical.</p></div></li>
         <li><span class="n10">02</span><div><b>AI needs on-ramps.</b><p>Suggested actions turn an open-ended chat into something people know how to start.</p></div></li>
-        <li><span class="n10">03</span><div><b>Designing in code tools changes the handoff.</b><p>Working in Claude Code and Cursor let me fix UI directly instead of filing tickets.</p></div></li>
+        <li><span class="n10">03</span><div><b>Always show the why.</b><p>Recommendations that explain themselves earn more trust than ones that just appear.</p></div></li>
+        <li><span class="n10">04</span><div><b>AI-first workflows move fast.</b><p>Designing alongside Claude Code and Cursor let me fix UI directly instead of filing tickets, and the design system kept us consistent at that speed.</p></div></li>
       </ol>
+      <a class="pt-cta" href="https://usepantry.ai" target="_blank" rel="noopener">Check Pantry out at usepantry.ai <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </section>
@@ -386,7 +410,7 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <p class="next-card-title">Designing a freemium upsell system</p>
       <p class="next-card-cta">View case study →</p>
     </div>
-    <img loading="lazy" decoding="async" src="images/freemium/menu-mvp.webp" alt="Mode menu with a paid feature badge" onerror="this.parentElement.style.gridTemplateColumns='1fr'">
+    <img loading="lazy" decoding="async" src="images/freemium/next-thumb.webp" alt="Purple paid feature badge and lock icons" onerror="this.parentElement.style.gridTemplateColumns='1fr'">
   </a>
 </div>
 
