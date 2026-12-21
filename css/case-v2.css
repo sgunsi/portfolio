@@ -1648,3 +1648,13 @@ html,body,#page-content{background:#FFFFFF}
 .ob-all .pt-strip img{height:340px;width:auto;flex:none;border-radius:16px;box-shadow:0 0 0 1px #E4E7F0;cursor:zoom-in;scroll-snap-align:start}
 @media (max-width:600px){.ob-all .pt-strip img{height:300px}}
 .h9-own{margin:48px 0 0!important}.h9-own+.h9-nums{margin-top:14px!important}
+/* pantry final designs */
+.fin-band{margin-top:36px;padding:64px 40px 48px;border-radius:28px;background:linear-gradient(180deg,#EEF6E4,#F6FAF0);display:grid;grid-template-columns:repeat(5,1fr);gap:28px;align-items:start}
+.fin-ph{margin:0;cursor:zoom-in}
+.fin-ph:nth-child(odd){margin-top:48px}.fin-ph.mid{margin-top:0}
+.fin-ph:nth-child(2),.fin-ph:nth-child(4){margin-top:24px}
+.fin-ph figcaption{margin-top:16px;text-align:center;font-size:15px;font-weight:600;color:#3F6B4F}
+.fin-ph .pt-ph{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fin-ph:hover .pt-ph{transform:translateY(-6px)}
+@media (max-width:1000px){.fin-band{grid-template-columns:repeat(3,1fr)}.fin-ph:nth-child(n+4){display:none}.fin-ph{margin-top:0!important}}
+@media (max-width:600px){.fin-band{grid-template-columns:1fr 1fr;padding:32px 20px}.fin-ph:nth-child(3){display:none}}
