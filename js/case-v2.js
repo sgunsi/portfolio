@@ -113,3 +113,12 @@ at(14800,function(){moveTo(days[0])});
 at(15900,function(){hit();day(0,'Tomorrow, Oct 12');tap.classList.remove('show')});
 at(18500,function(){if(vis)cycle();else run=false})}
 new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!run)cycle()},{threshold:.3}).observe(ph)})();
+/* Avi talks: cycles lines, echoes the voice card you hover, hops on click */
+(function(){var art=document.getElementById('aviArt');if(!art)return;var bub=art.querySelector('.avi-bub span'),box=art.querySelector('.avi-bub'),cards=[].slice.call(document.querySelectorAll('.avi-voice>div')),lines=["Hi! I'm Avi."].concat(cards.map(function(c){return c.getAttribute('data-say')})),i=0,held=false,timer;
+function say(t){if(bub.textContent===t)return;box.classList.add('swap');setTimeout(function(){bub.textContent=t;box.classList.remove('swap')},350)}
+function hop(){art.classList.remove('hop');void art.offsetWidth;art.classList.add('hop')}
+function tick(){if(held)return;i=(i+1)%lines.length;say(lines[i]);cards.forEach(function(c,k){c.classList.toggle('on',k===i-1)})}
+timer=setInterval(tick,3800);
+cards.forEach(function(c){c.addEventListener('mouseenter',function(){held=true;cards.forEach(function(o){o.classList.remove('on')});say(c.getAttribute('data-say'));hop()});c.addEventListener('mouseleave',function(){held=false})});
+art.querySelector('img').addEventListener('click',function(){hop();say("Hi! I'm Avi.")});
+art.addEventListener('animationend',function(e){if(e.animationName==='aviHop')art.classList.remove('hop')})})();

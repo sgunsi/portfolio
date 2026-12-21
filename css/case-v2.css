@@ -1551,3 +1551,18 @@ html,body,#page-content{background:#FFFFFF}
 @media (max-width:900px){.avi-hero,.pt-ship{grid-template-columns:1fr}.pt-5{grid-template-columns:1fr 1fr!important}}
 @media (max-width:600px){.pt-5{grid-template-columns:1fr!important}}
 @media (max-width:600px){.ds-sws{flex-wrap:wrap}.ds-tokens .card6{min-width:0}}
+/* Avi alive */
+.avi-art{background:none!important;padding:70px 20px 10px!important;flex-direction:column;align-items:center}
+.avi-art img{animation:aviBob 4.5s ease-in-out infinite;transform-origin:50% 100%;cursor:pointer}
+@keyframes aviBob{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-10px) rotate(-2deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-6px) rotate(2deg)}}
+.avi-art.hop img{animation:aviHop .7s cubic-bezier(.3,1.6,.5,1)}
+@keyframes aviHop{0%{transform:scale(1,1)}30%{transform:scale(1.06,.92)}60%{transform:translateY(-22px) scale(.96,1.05)}100%{transform:none}}
+.avi-shadow{display:block;width:55%;height:14px;margin-top:-6px;border-radius:50%;background:rgba(30,60,20,.12);animation:aviSh 4.5s ease-in-out infinite}
+@keyframes aviSh{0%,50%,100%{transform:scaleX(1);opacity:1}25%{transform:scaleX(.85);opacity:.7}75%{transform:scaleX(.9);opacity:.8}}
+.avi-bub{position:absolute;top:0;right:4%;max-width:230px;padding:12px 16px;border-radius:18px 18px 18px 4px;background:#FFF;box-shadow:0 10px 30px rgba(30,40,80,.12),0 0 0 1px #EEF0F4;font:500 14.5px/1.4 PSans,Inter,sans-serif;color:#2B2937;transition:opacity .35s,transform .35s;z-index:2}
+.avi-bub.swap{opacity:0;transform:translateY(6px) scale(.97)}
+.avi-voice>div{position:relative;overflow:hidden;cursor:default;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.avi-voice>div::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:#5E9A1F;transform:scaleY(0);transform-origin:top;transition:transform .35s}
+.avi-voice>div:hover,.avi-voice>div.on{transform:translateX(6px);border-color:#CFE5B6;box-shadow:0 12px 28px rgba(94,154,31,.12)}
+.avi-voice>div:hover::before,.avi-voice>div.on::before{transform:scaleY(1)}
+@media (prefers-reduced-motion:reduce){.avi-art img,.avi-shadow{animation:none}}
