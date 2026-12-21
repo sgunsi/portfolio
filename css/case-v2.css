@@ -1587,3 +1587,18 @@ html,body,#page-content{background:#FFFFFF}
 .avi-fig .avi-bub{right:84%;top:27%}
 .pt-tk-avi img{aspect-ratio:auto!important;object-fit:contain!important;border-radius:0!important;box-shadow:none!important;height:auto}
 @media (max-width:900px){.avi-hero{grid-template-columns:1fr!important;gap:24px}.avi-fig{margin:0 auto}}
+/* round 5: compact goal, uniform components, card icons */
+.pt-goal{margin-top:20px}
+.pt-goal-c{min-height:0!important;height:auto!important;padding:20px 26px!important;display:flex;align-items:baseline;gap:18px}
+.pt-goal-c .lab{margin:0!important;flex:none}
+.pt-goal-c p:not(.lab){margin:0;font-size:17px;line-height:1.55}
+@media (max-width:700px){.pt-goal-c{flex-direction:column;gap:6px}}
+.ds-grid{grid-template-columns:repeat(4,1fr)!important}
+.ds-c,.ds-c.w2{grid-column:span 1!important}
+.ds-c>div{height:200px;min-height:0;flex:none;padding:16px}
+.ds-c img{max-height:100%;max-width:100%}
+@media (max-width:1000px){.ds-grid{grid-template-columns:1fr 1fr!important}}
+@media (max-width:600px){.ds-grid{grid-template-columns:1fr!important}}
+.c-ic{display:block;width:56px;height:56px;object-fit:contain;margin:0 0 14px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.card6:hover>.c-ic{transform:translateY(-4px) rotate(-6deg) scale(1.08)}
+.pt-tk li{grid-template-columns:auto 1fr!important;align-items:baseline!important}
