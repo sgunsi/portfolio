@@ -1254,3 +1254,7 @@ html,body,#page-content{background:#FFFFFF}
 .tk8 figcaption{margin-top:10px}
 @media (max-width:900px){.tk8{grid-template-columns:1fr;gap:36px}.tk8 figure{max-width:300px}.tk8 li b{font-size:18px}.tk8 li p{font-size:16px}}
 .tk8 .n10{display:inline-block;width:34px;text-align:center;box-sizing:border-box;padding:5px 0}
+/* round 15: keep photo notes on screen on phones */
+#overview{overflow-x:clip}
+@media (max-width:620px){.ann7.a1{left:4%!important}.ann7.a1 svg{margin-left:30px!important}.ann7.a2{left:6%!important}.ann7{white-space:normal}}
+@media (max-width:900px){.h9.big,.ov6.ov7{grid-template-columns:1fr!important;gap:40px!important}.ov7 .note7{max-width:440px;margin-left:auto!important;margin-right:auto!important;width:100%}.h9.big .hero-fleet{width:100%}}
