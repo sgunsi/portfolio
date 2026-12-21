@@ -1345,3 +1345,4 @@ html,body,#page-content{background:#FFFFFF}
 @media (max-width:760px){.fm-duo,.fm-3img{grid-template-columns:1fr}}
 .fm-full{grid-template-columns:1fr!important;gap:24px}
 .fm-full .fm-txt p{max-width:640px}
+.fm-duo .fm-wide{grid-column:1/-1}
