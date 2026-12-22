@@ -2317,3 +2317,8 @@ html,body,#page-content{background:#FFFFFF}
 .dm-c.dm-on .dm-panel{border-color:#BFD2F3;box-shadow:0 14px 36px rgba(18,87,196,.12)}
 .dm-panel{transition:border-color .5s,box-shadow .5s}
 @media(hover:none){.dm-c.dm-off{opacity:.7}}
+.tk3{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tk3 li{background:#fff;border:1px solid #E3E7EE;border-radius:18px;padding:28px 26px 30px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.tk3 img{width:96px;height:96px;object-fit:contain}
+.tk3 b{font:400 21px/1.3 'Fraunces',serif;color:#1C2230;max-width:260px}
+@media(max-width:900px){.tk3{grid-template-columns:1fr}.tk3 li{flex-direction:row;text-align:left;padding:20px}.tk3 img{width:64px;height:64px}}
