@@ -162,3 +162,21 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 (function(){var s=document.getElementById('crSteps'),g=document.getElementById('crStage');if(!s||!g)return;
 var b=s.querySelectorAll('button'),im=g.querySelectorAll('img');
 b.forEach(function(x){x.addEventListener('click',function(){var i=+x.dataset.i;b.forEach(function(y,j){y.classList.toggle('on',j==i)});im.forEach(function(y,j){y.classList.toggle('on',j==i)})})})})();
+/* v11: sensor demo plays the hovered version */
+(function(){var d=document.getElementById('sensorDemo2');if(!d)return;
+var cs=d.querySelectorAll('.dm-c'),f=d.querySelectorAll('.dm-f'),bar=d.querySelector('.dm-spo'),cur=d.querySelector('.dm-cur'),T=[],mode=null,auto=true,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function clr(){T.forEach(clearTimeout);T=[]}
+function at(ms,fn){T.push(setTimeout(fn,ms))}
+function focus(n){cs.forEach(function(c,i){c.classList.toggle('dm-on',i==n);c.classList.toggle('dm-off',i!=n)})}
+function v1(){clr();mode=0;focus(0);f.forEach(function(x){x.classList.remove('on','done')});
+  f.forEach(function(x,i){at(i*600,function(){if(i)f[i-1].classList.replace('on','done');x.classList.add('on')})});
+  at(f.length*600,function(){f[f.length-1].classList.replace('on','done')});
+  if(auto)at(f.length*600+1600,v2)}
+function v2(){clr();mode=1;focus(1);bar.classList.remove('on');cur.classList.remove('on','go');
+  at(300,function(){cur.classList.add('on')});at(700,function(){cur.classList.add('go');bar.classList.add('on')});at(2700,function(){cur.classList.remove('on')});
+  if(auto)at(4200,v1)}
+function done(){f.forEach(function(x){x.classList.remove('on');x.classList.add('done')});bar.classList.add('on')}
+cs.forEach(function(c,i){c.addEventListener('mouseenter',function(){auto=false;if(mode!==i)(i?v2:v1)()});c.addEventListener('click',function(){auto=false;(i?v2:v1)()})});
+d.addEventListener('mouseleave',function(){auto=true;at(1500,function(){(mode?v1:v2)()})});
+if(rm){done();return}
+new IntersectionObserver(function(e,o){if(e[0].isIntersecting){v1();o.disconnect()}},{threshold:.4}).observe(d)})();
