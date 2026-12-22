@@ -159,3 +159,6 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
     li.forEach(function(x,i){x.addEventListener('click',function(){auto=false;set(i)});x.addEventListener('mouseenter',function(){auto=false;set(i)})});
     set(0);setInterval(function(){if(auto){k=(k+1)%dots.length;set(k)}},3500)}
 })();
+(function(){var s=document.getElementById('crSteps'),g=document.getElementById('crStage');if(!s||!g)return;
+var b=s.querySelectorAll('button'),im=g.querySelectorAll('img');
+b.forEach(function(x){x.addEventListener('click',function(){var i=+x.dataset.i;b.forEach(function(y,j){y.classList.toggle('on',j==i)});im.forEach(function(y,j){y.classList.toggle('on',j==i)})})})})();
