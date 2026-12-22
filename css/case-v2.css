@@ -2333,3 +2333,9 @@ html,body,#page-content{background:#FFFFFF}
 @media(max-width:900px){.tk-wrap{grid-template-columns:1fr}.tk-ph img{aspect-ratio:4/3;flex:none}}
 .tk-wrap{grid-template-columns:1fr minmax(0,380px)}.tk-ph img{transform:rotate(1.5deg)}
 @media(max-width:900px){.tk-wrap{grid-template-columns:1fr}}
+.tk-wrap .tk3 li{align-items:flex-start}
+.tk-wrap .tk3 li>div{display:flex;flex-direction:column;gap:6px}
+.tk-wrap .tk3 p{margin:0;font-size:15px;line-height:1.55;color:#5b6472}
+.tk-wrap .tk3 img{width:64px;height:64px}
+.tk-wrap .tk3 li.tk-lead{background:#F2F6FE;border-color:#D6E2F8}
+.tk-wrap .tk3 li.tk-lead b{font-size:24px}
