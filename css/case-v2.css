@@ -2339,3 +2339,12 @@ html,body,#page-content{background:#FFFFFF}
 .tk-wrap .tk3 img{width:64px;height:64px}
 .tk-wrap .tk3 li.tk-lead{background:#F2F6FE;border-color:#D6E2F8}
 .tk-wrap .tk3 li.tk-lead b{font-size:24px}
+/* unified takeaways */
+.tk-wrap.tk-solo{grid-template-columns:1fr;max-width:860px}
+.tk-lab{margin-top:56px}
+#learn .tk-wrap{margin-top:28px}
+.tk-ph.pt-tk-avi{position:relative;display:flex;align-items:center;justify-content:center}
+.tk-ph.pt-tk-avi img{transform:none;border:0;box-shadow:none;border-radius:0;flex:none;width:72%;object-fit:contain}
+#learn .pt-cta{display:inline-flex;margin-top:28px}
+#goal .h2{font-size:clamp(30px,3.4vw,42px)!important}
+.next-wrap{margin-left:auto;margin-right:auto;position:relative;z-index:1}
