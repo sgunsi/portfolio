@@ -1,0 +1,93 @@
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&display=swap" rel="stylesheet">
+<style>
+@view-transition{navigation:auto}.nav-wrap nav{view-transition-name:site-nav}.nav-active{view-transition-name:nav-pill}
+#gate .nav-wrap nav{position:relative!important;top:auto!important;left:auto!important;right:auto!important;width:auto!important;justify-content:flex-start!important}
+#gate{min-height:100vh;box-sizing:border-box;padding:24px 24px 64px;background:radial-gradient(circle at 8% 40%,rgba(185,180,236,.35),transparent 40%),radial-gradient(circle at 95% 15%,rgba(185,180,236,.35),transparent 40%),#F5F4F0;font-family:Inter,system-ui,sans-serif;color:#1C1C1C}
+#gate .g-card{max-width:760px;margin:18vh auto 0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+#gate .g-lock{width:44px;height:44px;border-radius:50%;background:#EFEAFB;display:flex;align-items:center;justify-content:center}
+#gate h1{margin:6px 0 0;font-family:'Fraunces',serif;font-weight:340;font-variation-settings:'SOFT' 100,'WONK' 0;font-size:40px;line-height:1.1;letter-spacing:-.01em;color:#2B2937}
+#gate p{margin:0;font-size:16px;line-height:1.6;color:#4A4A52}
+#gate a.g-mail{color:#3B3BF5;text-decoration:none}#gate a.g-mail:hover{text-decoration:underline}
+#gate form{margin-top:10px;display:flex;gap:8px;width:100%;max-width:440px}
+#gate input{flex:1;min-width:0;padding:13px 16px;border:1px solid #DDDAD2;border-radius:6px;background:#FFFFFF;font:15px Inter,sans-serif;color:#1C1C1C;outline:none;transition:border-color .2s,box-shadow .2s}
+#gate input:focus{border-color:#9B8BE6;box-shadow:0 0 0 4px rgba(155,139,230,.18)}
+#gate button{padding:13px 22px;border:0;border-radius:6px;background:#1C1C1C;color:#FFFFFF;font:500 15px Inter,sans-serif;cursor:pointer}
+#gate button:disabled{opacity:.6;cursor:default}
+#gate .g-err{min-height:20px;font-size:14px;color:#B23A48}
+#gate .shake{animation:gshake .35s}
+@keyframes gshake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#gate .g-more{max-width:760px;margin:56px auto 0}
+#gate .g-more-label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5E5E66;margin:0 0 14px}
+#gate .g-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:4px 0 12px}
+#gate .g-row::-webkit-scrollbar{display:none}
+#gate .g-tile{min-width:0;background:#FFFFFF;border-radius:4px;padding:10px 10px 16px;text-decoration:none;color:#1C1C1C;box-shadow:0 6px 18px rgba(20,20,40,.05);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s ease}
+#gate .g-tile:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(20,20,40,.09)}
+#gate .g-img{aspect-ratio:4/3;border-radius:4px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#gate .g-img img{width:100%;height:100%;object-fit:cover;display:block}
+#gate .g-tile p{margin:12px 6px 0;font-size:12px;color:#6B6B73;line-height:1.3;text-align:left}
+#gate .g-tile h3{margin:4px 6px 0;font-family:'Fraunces',serif;font-weight:400;font-variation-settings:'SOFT' 100,'WONK' 0;font-size:18px;line-height:1.2;color:#2B2937;text-align:left}
+@media (max-width:760px){#gate .g-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0;padding:4px 0 12px}#gate .g-tile{flex:0 0 200px;scroll-snap-align:start}}
+@media (max-width:520px){#gate h1{font-size:32px}#gate form{flex-direction:column}}
+#gate .g-copy{background:none;border:0;padding:0;font:inherit;cursor:pointer;color:#3B3BF5;text-decoration:none}
+#gate .g-copy:hover{text-decoration:underline}
+#gate .g-copied{margin-left:6px;font-size:13px;color:#3E6B37}
+#gate .g-copied:empty{margin:0}
+</style>
+</head>
+<body>
+<div id="gate">
+  {{NAV}}
+  <main class="g-card">
+    <h1>You found the secret door.</h1>
+    <p>The password is on my resume, or <button type="button" class="g-mail g-copy" data-email="skgunsi@gmail.com" title="Copy skgunsi@gmail.com">email me for access</button><span class="g-copied" role="status" aria-live="polite"></span>.</p>
+    <form id="g-form" autocomplete="off">
+      <label for="g-pw" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Password</label>
+      <input id="g-pw" type="password" placeholder="Password" autofocus>
+      <button id="g-btn" type="submit">Unlock</button>
+    </form>
+    <p class="g-err" id="g-err" role="alert"></p>
+  </main>
+  <section class="g-more" aria-label="Other case studies">
+    <p class="g-more-label">In the meantime:</p>
+    <div class="g-row">
+      <a class="g-tile" href="mode.html"><div class="g-img" style="background:#EEF1FB"><img src="images/redesign/mode-menu.png" alt="" style="object-fit:contain;padding:12px;box-sizing:border-box"></div><p>Mode + ThoughtSpot</p><h3>Rethinking report filters</h3></a>
+      <a class="g-tile" href="playground-ux.html"><div class="g-img" style="background:#EEF0F4"><img src="images/redesign/playground-fleet-ui.webp" alt=""></div><p>Playground Global</p><h3>Robot fleet management</h3></a>
+      <a class="g-tile" href="gratitude.html"><div class="g-img" style="background:#FBF3E6"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#F6DF73"/><circle cx="23" cy="26" r="3.2" fill="#3A3A40"/><circle cx="41" cy="24" r="3.2" fill="#3A3A40"/><path d="M19 38c6 7 18 7 26-2" stroke="#3A3A40" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><p>Gratitude · Tech4Good</p><h3>Social connection platform</h3></a>
+      <a class="g-tile" href="playground-hri.html"><div class="g-img" style="background:#DCE6F8"><img src="images/redesign/hri-cart.webp" alt="" style="object-fit:contain;padding:8px;box-sizing:border-box"></div><p>Playground Global</p><h3>Human-robot interaction</h3></a>
+    </div>
+  </section>
+</div>
+<div id="page-content" hidden></div>
+<script>
+(function(){
+  var SALT='{{SALT}}', IV='{{IV}}', CT='{{CT}}', ITER={{ITER}}, KEY='unlock:{{NAME}}';
+  var b=function(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});};
+  var gate=document.getElementById('gate'), out=document.getElementById('page-content'), form=document.getElementById('g-form'), pw=document.getElementById('g-pw'), btn=document.getElementById('g-btn'), err=document.getElementById('g-err');
+  async function open(p){
+    var base=await crypto.subtle.importKey('raw',new TextEncoder().encode(p),'PBKDF2',false,['deriveKey']);
+    var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b(SALT),iterations:ITER,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    var buf=await crypto.subtle.decrypt({name:'AES-GCM',iv:b(IV)},key,b(CT));
+    return new TextDecoder().decode(buf);
+  }
+  function show(html,p){ out.innerHTML=html; out.hidden=false; gate.remove(); try{sessionStorage.setItem(KEY,p);}catch(e){} window.scrollTo(0,0); }
+  var saved=null; try{saved=sessionStorage.getItem(KEY);}catch(e){}
+  if(saved){ open(saved).then(function(h){show(h,saved);}).catch(function(){}); }
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); if(!pw.value) return;
+    btn.disabled=true; btn.textContent='Unlocking…'; err.textContent='';
+    var p=pw.value;
+    open(p).then(function(h){show(h,p);}).catch(function(){
+      err.textContent="That's not it. Try again?"; btn.disabled=false; btn.textContent='Unlock';
+      pw.value=''; form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake'); pw.focus();
+    });
+  });
+})();
+
+(function(){var b=document.querySelector('#gate .g-copy'),st=document.querySelector('#gate .g-copied');if(!b)return;
+b.addEventListener('click',function(){var e=b.dataset.email;
+function done(){st.textContent='email copied ✓';clearTimeout(b._t);b._t=setTimeout(function(){st.textContent='';},2500);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(e).then(done,function(){st.textContent=e;});}
+else{var t=document.createElement('textarea');t.value=e;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(x){st.textContent=e;}t.remove();}});})();
+</script>
+</body>
+</html>

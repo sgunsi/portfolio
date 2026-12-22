@@ -21,8 +21,8 @@
   // CONFIG — safe to edit
   // ---------------------------------------------------------------------
   var SGA_CONFIG = {
-    accent: "#2B2BFF",
-    accentSoft: "#E8E8FF",
+    accent: "#1C1C1C",
+    accentSoft: "#EFEDE8",
     ink: "#0A0A0A",
     inkSoft: "#888888",
     bg: "#F5F5F2",
@@ -57,8 +57,207 @@
 
   var INTENTS = [
     {
+      id: "seniority",
+      triggers: ["senior","seniority","level","years of experience","how many years","how long has she","how experienced","experienced","yoe"],
+      response: "She's been a full-time product designer since mid-2022, first at ThoughtSpot (Mode) and now at Samsung Research America, with earlier design work at Playground Global and UC Santa Cruz's Tech4Good Lab before that. At Samsung she designs a platform end to end across phone, watch, and desktop. She's open to product design roles where she can keep growing, especially in AI, developer tools, and health tech.",
+      followups: [
+        { label: "Where has she worked?", intent: "work-history" },
+        { label: "What roles is she looking for?", intent: "target-roles" },
+        { label: "Does she mentor?", intent: "community" }
+      ]
+    },
+    {
+      id: "leadership",
+      triggers: ["manage","manager","managing","manage people","people manager","lead","leads","led","leadership","ownership","own","owns","influence"],
+      response: "At Samsung she designs the platform end to end and co-owns its component kit and theming with a few other designers, so a lot of her work is about setting patterns other people build on. Outside the day job she mentors designers, does portfolio reviews, and has founded and led design communities, including UC Santa Cruz's first UI/UX organization.",
+      followups: [
+        { label: "Tell me about her community work", intent: "community" },
+        { label: "What's she doing at Samsung?", intent: "project-samsung" },
+        { label: "How much experience does she have?", intent: "seniority" }
+      ]
+    },
+    {
+      id: "thanks",
+      triggers: ["thanks","thank","thx","ty","bye","goodbye","cool","awesome","great","nice","perfect","cheers"],
+      response: "Happy to help! If you want to keep talking, she's at skgunsi@gmail.com or linkedin.com/in/simrangunsi.",
+      followups: [
+        { label: "What has she worked on?", intent: "impact" },
+        { label: "What does she do for fun?", intent: "personality" }
+      ]
+    },
+    {
+      id: "work-history",
+      triggers: ["her experience","professional experience","industry experience","work for","works for","who does she work for","where is she working","where has she worked","where did she work","where does she work","where has simran worked","worked at","work at","companies","company","employers","employer","work history","work experience","job history","career history","previous jobs","past jobs","previous roles","past roles","previous companies","where has she been","timeline","resume summary"],
+      response: "Here's the quick version:\n\n• Samsung Research America, Product Designer (Aug 2024 to now), designing Research Stack, an open-source health research platform.\n\n• ThoughtSpot (Mode), Product Designer (Jun 2022 to May 2024), data tools, report filters, and a freemium upsell framework.\n\n• Playground Global, UX Design Intern (2021), robot fleet UI and human-robot interaction research.\n\n• Tech4Good Lab at UC Santa Cruz, UX Designer (2020 to 2021), the Gratitude platform.\n\nShe's also doing a part-time Master of Digital Experience Innovation at the University of Waterloo.",
+      followups: [
+        { label: "What's she doing at Samsung?", intent: "project-samsung" },
+        { label: "Tell me about report filters", intent: "project-filters" },
+        { label: "Tell me about Playground", intent: "project-playground" }
+      ]
+    },
+    {
+      id: "project-filters",
+      triggers: ["report filters","filters","filter","filtering","mode analytics","mode","dashboards","dashboard","churn","satisfaction","date filters","cascading"],
+      response: "At Mode (now ThoughtSpot) she drove the design for report filters, alongside a PM and an engineering manager. Analysts were stuck with basic filtering while sifting through huge datasets, so she designed new capabilities like relative date filters, cascading filters, and filters that only show values relevant to your other selections. When a design review came back with mixed feedback, she took both directions to six real users instead of guessing. The result: it prevented churn for a top customer, user satisfaction rose from 3.9 to 4.3 out of 5 after launch, and the pattern carried across future reports.",
+      followups: [
+        { label: "How does she handle mixed feedback?", intent: "collaboration" },
+        { label: "Tell me about the freemium work", intent: "project-freemium" },
+        { label: "What's her design process like?", intent: "process" }
+      ]
+    },
+    {
+      id: "project-freemium",
+      triggers: ["freemium","upsell","paywall","monetization","paid feature","upgrade","conversion","pricing","free to paid","growth"],
+      response: "Also at ThoughtSpot, she built an upsell framework for the freemium product: a system for where and how free-to-paid touchpoints live, so upgrade moments feel helpful instead of pushy. The case study for this one is coming soon on the site.",
+      followups: [
+        { label: "Tell me about report filters", intent: "project-filters" },
+        { label: "What did she do at ThoughtSpot?", intent: "project-thoughtspot" },
+        { label: "How can I get in touch?", intent: "contact" }
+      ]
+    },
+    {
+      id: "project-playground",
+      triggers: ["robotics experience","playground","playground global","robot","robots","robotics","fleet","warehouse","autonomous","navigation","internship","intern"],
+      response: "At Playground Global, a deep tech venture firm, she was a UX design intern on the internal software team, working with a portfolio company in warehouse automation. The core problem: robots don't follow fixed paths, so their behavior can feel unpredictable to warehouse managers. She designed how the fleet UI shows robot states and routes on a live map, and learned there's a sweet spot, enough signal that you notice a change, but not so much that a busy map becomes noise.",
+      followups: [
+        { label: "What about the human-robot interaction work?", intent: "project-hri" },
+        { label: "What's her design process like?", intent: "process" },
+        { label: "What has she worked on?", intent: "impact" }
+      ]
+    },
+    {
+      id: "project-hri",
+      triggers: ["hri","human robot","human-robot","human robot interaction","cart","semantic mapping"],
+      response: "Her other Playground project explored warehouse robots through a human-robot interaction lens. The industry bar for collaborative robots is basically 'don't hit people,' and she looked at how robots could actually work with people instead. She researched it three ways, literature (including semantic mapping, where robots model space more like humans do), informal conversations with potential users, and industry research, then sketched concepts like a robot cart built around how workers actually move.",
+      followups: [
+        { label: "Tell me about the fleet UI", intent: "project-playground" },
+        { label: "How does she do research?", intent: "research" },
+        { label: "What has she worked on?", intent: "impact" }
+      ]
+    },
+    {
+      id: "project-gratitude",
+      triggers: ["gratitude","tech4good","tech 4 good","thank you","thank you cards","cards","social connection"],
+      response: "Gratitude came out of UC Santa Cruz's Tech4Good Research Lab during the pandemic: a platform for collective thank-you cards, so a community could show appreciation while staying apart. She worked on UX, research, and animation with a team of designers and researchers. The two priorities were zero friction for the people receiving cards, and making opening them feel like unwrapping a gift rather than reading a message.",
+      followups: [
+        { label: "What does she care about?", intent: "community" },
+        { label: "What's her design process like?", intent: "process" },
+        { label: "What has she worked on?", intent: "impact" }
+      ]
+    },
+    {
+      id: "research",
+      triggers: ["user research","research","interviews","usability","usability testing","testing","users","talk to users","synthesis"],
+      response: "She treats research as something woven through the work, not a phase you finish first. A good example is Mode's report filters: when two design directions split a design review, she walked six existing users through both, asked where they'd expect to add a new filter, and let that settle it. At Playground she combined academic papers, informal user conversations, and industry research to make sense of a space nobody fully understood yet.",
+      followups: [
+        { label: "Tell me about report filters", intent: "project-filters" },
+        { label: "What's her design process like?", intent: "process" },
+        { label: "How does she work with PMs and engineers?", intent: "collaboration" }
+      ]
+    },
+    {
+      id: "collaboration",
+      triggers: ["work with pms","work with pm","work with product","work with engineers","work with engineering","working with engineers","working with pms","work with developers","collaborate","collaboration","pm","pms","product manager","engineers","engineering","cross functional","cross-functional","stakeholders","feedback","disagree","disagreement","conflict","teamwork","team"],
+      response: "She works closely with PMs and engineering, and she's comfortable in code herself, which makes those conversations easier. When there's disagreement she tries to take opinions out of it and get evidence: at Mode, when a design review gave mixed feedback on two directions, she ran quick sessions with real users and brought the answer back to the team. She also cares about leaving work others can build on, so documentation and rationale ship with the designs.",
+      followups: [
+        { label: "How does she do research?", intent: "research" },
+        { label: "Is she technical?", intent: "technical" },
+        { label: "What's her design process like?", intent: "process" }
+      ]
+    },
+    {
+      id: "technical",
+      triggers: ["code","coding","technical","engineer","developer","front end","frontend","html","css","javascript","cursor","claude code","built this site","build this site","this website","this site","prototype","prototyping","vibe coding"],
+      response: "Yes, she's comfortable in code: HTML, CSS, and JavaScript, and she builds with AI coding tools like Cursor and Claude Code regularly. She designed and built this site with them, including the scrapbook maker on the Play page and this assistant. Pantry was built the same way, which is why she understands how AI products actually get made, not just how they're mocked up.",
+      followups: [
+        { label: "Tell me about Pantry", intent: "project-pantry" },
+        { label: "What tools does she use?", intent: "skills" },
+        { label: "How does she design for AI?", intent: "ai-design" }
+      ]
+    },
+    {
+      id: "ai-design",
+      triggers: ["worked with llms","worked with ai","ai experience","designing for ai","design for ai","ai design","ai experiences","ai ux","llm","llms","generative","gen ai","genai","trust","uncertainty","consumer ai","ai products","machine learning"],
+      response: "Her clearest AI work is Pantry, an AI nutrition app she took from 0 to 1. The interesting design problems there are less about chat and more about turning messy human input, like 'a handful of trail mix' or a photo of a plate, into structured information people can trust, and being honest when the AI is estimating. She also brings that thinking to how her team at Samsung uses AI in its own design workflow.",
+      followups: [
+        { label: "Tell me about Pantry", intent: "project-pantry" },
+        { label: "Is she technical?", intent: "technical" },
+        { label: "Why would she be a good fit?", intent: "fit-general" }
+      ]
+    },
+    {
+      id: "data-viz",
+      triggers: ["data visualization","data viz","dataviz","visualization","charts","chart","graphs","data heavy","complex data","enterprise"],
+      response: "Data-heavy products are her favorite kind of problem. At Samsung she designs how researchers monitor studies and see clinical health metrics across phone, watch, and desktop. At Mode she worked on tools for data analysts who write SQL, Python, and R, where good filtering decides whether an insight is findable at all. The thread is the same: make complex data feel clear without dumbing it down.",
+      followups: [
+        { label: "Tell me about report filters", intent: "project-filters" },
+        { label: "What's she up to right now?", intent: "project-samsung" },
+        { label: "What kind of designer is she?", intent: "about" }
+      ]
+    },
+    {
+      id: "community",
+      triggers: ["review my portfolio","portfolio review","look at my portfolio","career advice","career chat","mentor","mentoring","mentorship","community","speaking","speaker","talk","portfolio review","portfolio reviews","chaos consulting","consulting","volunteer","pro bono","creative tech design","just design","grace hacks","grace-hacks","hackathon","leadership","leader","social impact","nonprofit","nonprofits","give back"],
+      response: "Outside her day job she puts a lot of design energy into other people. She takes on occasional UX audits and pro bono projects for early-stage teams and nonprofits, and she's open to portfolio reviews, mentoring, and speaking. In college she founded Creative Tech Design, UC Santa Cruz's first UI/UX organization, led Just Design, a design-a-thon for social justice, and was lead designer for Grace-Hacks, the campus hackathon for underrepresented genders.",
+      followups: [
+        { label: "Can she review my portfolio?", intent: "contact" },
+        { label: "What's her education?", intent: "education" },
+        { label: "What does she do for fun?", intent: "personality" }
+      ]
+    },
+    {
+      id: "scrapbook",
+      triggers: ["scrapbook","scrapbooking","junk journal","junk journaling","play page","make your own","maker","stickers","crafts","craft"],
+      response: "Scrapbooking was her first design practice, figuring out how to tell a story with just visuals and a few constraints. That's still the question she asks every day as a product designer. You can flip through a page of hers on the Play page, and even make and download your own.",
+      followups: [
+        { label: "What does she do for fun?", intent: "personality" },
+        { label: "What inspires her work?", intent: "inspiration" },
+        { label: "Is she technical?", intent: "technical" }
+      ]
+    },
+    {
+      id: "reading",
+      triggers: ["books","book","reading","read","goodreads","favorite book","reader","novel","novels"],
+      response: "She's a big reader, with a goal of 30 books a year, and she keeps her shelf on Goodreads (linked from the About page). Her favorite genres lean contemporary fiction, historical fiction, memoir, and a good thriller.",
+      followups: [
+        { label: "What does she do for fun?", intent: "personality" },
+        { label: "What's she building with Lego?", intent: "lego" },
+        { label: "How can I get in touch?", intent: "contact" }
+      ]
+    },
+    {
+      id: "lego",
+      triggers: ["lego","legos","mona lisa","building lego","miffy"],
+      response: "Right now it's the LEGO Art Mona Lisa, a little over a thousand pieces in out of about 1,500. Hover the Lego sticker on the About page for her progress.",
+      followups: [
+        { label: "What does she do for fun?", intent: "personality" },
+        { label: "What is she reading?", intent: "reading" },
+        { label: "Tell me about the scrapbook", intent: "scrapbook" }
+      ]
+    },
+    {
+      id: "location",
+      triggers: ["where is she based","where does she live","based","location","located","san francisco","sf","bay area","california","canada","canadian","toronto","remote","relocate","relocation","hybrid","onsite","in office","time zone","timezone"],
+      response: "She's based in San Francisco, Canadian at heart and Californian by zip code. For questions about remote, hybrid, or relocating for a specific role, it's best to ask her directly at skgunsi@gmail.com.",
+      followups: [
+        { label: "What roles is she looking for?", intent: "target-roles" },
+        { label: "How can I get in touch?", intent: "contact" },
+        { label: "What does she do for fun?", intent: "personality" }
+      ]
+    },
+    {
+      id: "logistics",
+      triggers: ["salary","compensation","pay","rate","availability","available","start date","notice","notice period","open to work","visa","sponsorship","work authorization","interview","schedule a call","freelance","contract","contracting","hourly"],
+      response: "That's one for a direct conversation rather than a chatbot. The best way is to email her at skgunsi@gmail.com, and she's happy to talk details there.",
+      followups: [
+        { label: "What roles is she looking for?", intent: "target-roles" },
+        { label: "What has she worked on?", intent: "impact" },
+        { label: "Why would she be a good fit?", intent: "fit-general" }
+      ]
+    },
+    {
       id: "about",
-      triggers: ["kind of designer","what kind of designer","who is simran","describe simran","type of designer","tell me about simran","about simran","who is she"],
+      triggers: ["what does she do","what does simran do","title","job title","strongest","best at","good at","superpower","strengths","whats she like","introduce","summary","tldr","tl dr","elevator pitch","in a sentence","overview","kind of designer","what kind of designer","who is simran","describe simran","type of designer","tell me about simran","about simran","who is she"],
       response: "She'd call herself a product designer who makes complex data feel clear and human, with a focus in digital health, design systems, and data visualization. She likes problems where the underlying system is genuinely complicated (clinical data, enterprise BI, internal platforms) and the job is translating that complexity into something a person can actually use without a manual. She cares as much about the craft side, documentation, systems thinking, as she does about the pixels.",
       followups: [
         { label: "What's her design process like?", intent: "process" },
@@ -69,7 +268,7 @@
     {
       id: "target-roles",
       triggers: ["target role","what role","what roles","looking for","next role","kind of job","what job","position","career goal","what are you looking","type of role","role","roles","job","career","what areas has she worked in","areas has she worked in","what areas does she work in","areas does she work in","fields has she worked in"],
-      response: "She's focused on senior product design roles at the intersection of AI infrastructure, developer tools, and health tech. That's not a random spread, it's actually where her last two roles already overlap: at Samsung she designs for a clinical health platform and owns the design system engineers build on top of, while staying closely involved in how the design org uses AI tools day to day. She's drawn to products where the stakes are real (health data, developer trust, infrastructure reliability) and where good design has to hold up under complexity, not just look nice in a deck.",
+      response: "She's looking at product design roles at the intersection of AI infrastructure, developer tools, and health tech. That's not a random spread, it's actually where her last two roles already overlap: at Samsung she designs for a clinical health platform and owns the design system engineers build on top of, while staying closely involved in how the design org uses AI tools day to day. She's drawn to products where the stakes are real (health data, developer trust, infrastructure reliability) and where good design has to hold up under complexity, not just look nice in a deck.",
       followups: [
         { label: "Where does she want to continue designing?", intent: "continue-designing" },
         { label: "What's her favorite project?", intent: "favorite-project" },
@@ -98,7 +297,7 @@
     },
     {
       id: "project-samsung",
-      triggers: ["samsung","digital health platform","health platform","current role","current job","healthstack","clinical health","up to right now","what is she up to","what's she up to","currently working on","up to these days"],
+      triggers: ["working on","work on now","right now","research stack","samsung health","open source","open-source","wearable","wearables","watch","smartwatch","healthcare research","samsung","digital health platform","health platform","current role","current job","healthstack","clinical health","up to right now","what is she up to","what's she up to","currently working on","up to these days"],
       response: "At Samsung Research America she's the Platform Product Designer for a healthcare research platform, the tool researchers use to run clinical studies. She owns end-to-end design across mobile, watch, and desktop: study configuration, participant management, progress monitoring, and data visualization for clinical health metrics. She also co-owns the platform's design system, building on earlier versions rather than starting from scratch, spanning watch, phone, and laptop, with real rigor around components, tokens, accessibility patterns, and documentation.",
       followups: [
         { label: "What's her design system work like?", intent: "design-systems" },
@@ -128,7 +327,7 @@
     },
     {
       id: "design-systems",
-      triggers: ["design system","design systems","components","tokens","design ops","component library","component api"],
+      triggers: ["theming","themes","component kit","figma library","storybook","design system","design systems","components","tokens","design ops","component library","component api"],
       response: "Design systems are honestly some of her favorite work. At Samsung she co-owns the platform's design system with two or three other designers, building on earlier versions rather than starting from a blank slate, and it spans watch, phone, and laptop. It's specific to her own project rather than a shared org-wide library, but she still treats it like a real system: components, tokens, accessibility patterns, and documentation, not just a Figma file.",
       followups: [
         { label: "Tell me about her work at Samsung", intent: "project-samsung" },
@@ -168,7 +367,7 @@
     },
     {
       id: "skills",
-      triggers: ["skills","experience","what can you do","background","expertise","strengths","years of experience","how long"],
+      triggers: ["tools","tool","figma","software","what tools","tech stack","stack","skills","experience","what can you do","background","expertise","strengths","years of experience","how long"],
       response: "Broad strokes: end-to-end product design, design systems, interaction design, prototyping, data visualization, illustration, motion design, mobile and responsive web, and UX writing. On the research side, interviews, usability testing, synthesis, and heuristic evaluation. She's also comfortable in code: HTML, CSS, JavaScript, and builds with Cursor and Claude Code regularly, including this chat assistant. Tools-wise it's mostly Figma, FigJam, Storybook, Adobe, Miro, and Jira.",
       followups: [
         { label: "What's her process?", intent: "process" },
@@ -178,8 +377,8 @@
     },
     {
       id: "education",
-      triggers: ["education","school","degree","waterloo","mdei","santa cruz","study","studied","university"],
-      response: "She has a BS in Cognitive Science with a Human-Computer Interaction focus from UC Santa Cruz, and is starting a Master of Digital Experience Innovation at the University of Waterloo's Stratford School of Interaction Design and Business in September 2026, part-time alongside her current role. While at UC Santa Cruz she also founded Creative Tech Design, the school's first student-run human-centered design organization, and grew it to about 100 members mentoring students into UX and product design.",
+      triggers: ["studying","masters","master","grad school","graduate","education","school","degree","waterloo","mdei","santa cruz","study","studied","university"],
+      response: "She has a BS in Cognitive Science with a Human-Computer Interaction focus from UC Santa Cruz, and started a Master of Digital Experience Innovation at the University of Waterloo's Stratford School of Interaction Design and Business in September 2026, which she's doing part-time alongside her current role. While at UC Santa Cruz she also founded Creative Tech Design, the school's first student-run human-centered design organization, and grew it to about 100 members mentoring students into UX and product design.",
       followups: [
         { label: "What has she worked on?", intent: "impact" },
         { label: "What's her design process like?", intent: "process" },
@@ -188,7 +387,7 @@
     },
     {
       id: "personality",
-      triggers: ["outside of work","hobbies","fun fact","personality","who are you","free time","for fun","hobby","yourself","what do you do for fun"],
+      triggers: ["what does she do for fun","what does simran do for fun","do for fun","rollerblading","ceramics","pottery","soulcycle","travel","traveling","weekends","outside of work","hobbies","fun fact","personality","who are you","free time","for fun","hobby","yourself","what do you do for fun"],
       response: "Outside of design, she's usually rollerblading, doing ceramics, deep in a scrapbooking project, traveling, or at a SoulCycle class. She likes making things with her hands as a counterweight to staring at Figma all day.",
       followups: [
         { label: "What kind of designer is she?", intent: "about" },
@@ -218,8 +417,8 @@
     },
     {
       id: "impact",
-      triggers: ["impact","results","outcomes","metrics","projects","what have you built","what have you shipped","what has she worked on","worked on","what has she built","what has she shipped"],
-      response: "She's led design for a healthcare research platform at Samsung, worked on product-led growth and visualization features at ThoughtSpot, and shipped her own AI product, Pantry, as a side project. Feel free to check out her full case studies and resume right here on the site, or I can tell you more about what she's up to these days.",
+      triggers: ["shipped","launched","shipped anything","built anything","portfolio","case studies","case study","best work","accomplishments","achievements","numbers","impact","results","outcomes","metrics","projects","what have you built","what have you shipped","what has she worked on","worked on","what has she built","what has she shipped"],
+      response: "She's led design for a healthcare research platform at Samsung, worked on product-led growth and visualization features at ThoughtSpot, and shipped her own AI product, Pantry. At Mode, her report filters work prevented churn for a top customer and lifted satisfaction from 3.9 to 4.3. Feel free to check out her full case studies and resume right here on the site, or I can tell you more about what she's up to these days.",
       followups: [
         { label: "What's she up to right now?", intent: "project-samsung" },
         { label: "What's her favorite project?", intent: "favorite-project" },
@@ -281,8 +480,8 @@
   ];
 
   var FALLBACK_RESPONSE =
-    "That one's outside what I'm trained on, I'm built around Simran's real work rather than general " +
-    "conversation. Here's what I can help with:";
+    "Hmm, I don't have a good answer for that one. I know her projects, process, background, and life outside work, " +
+    "or you can ask her directly at skgunsi@gmail.com. Here's where I'd start:";
 
   var NO_MORE_DEPTH_RESPONSE = "That's really the whole picture on that one, here's where else you can look:";
 
@@ -352,17 +551,17 @@
       "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&display=swap');" +
       ".sga-root, .sga-root *{box-sizing:border-box;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}" +
       ".sga-root{position:fixed;bottom:24px;" + side + ":24px;z-index:999999;color-scheme:light;}" +
-      ".sga-launcher{width:56px;height:56px;border-radius:50%;background:" + SGA_CONFIG.accent + ";box-shadow:0 6px 20px rgba(43,43,255,0.28);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .22s ease;animation:sga-pop .5s cubic-bezier(.34,1.56,.64,1);}" +
+      ".sga-launcher{width:56px;height:56px;border-radius:50%;background:" + SGA_CONFIG.accent + ";box-shadow:0 6px 18px rgba(0,0,0,0.18);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .22s ease;animation:sga-pop .5s cubic-bezier(.34,1.56,.64,1);}" +
       ".sga-launcher:hover{transform:scale(1.06);box-shadow:0 8px 24px rgba(43,43,255,0.36);}" +
       ".sga-launcher svg{width:26px;height:26px;}" +
       ".sga-launcher .sga-close-icon{display:none;}" +
       ".sga-root.sga-open .sga-launcher .sga-chat-icon{display:none;}" +
       ".sga-root.sga-open .sga-launcher .sga-close-icon{display:block;}" +
       "@keyframes sga-pop{from{transform:scale(0);opacity:0;}to{transform:scale(1);opacity:1;}}" +
-      ".sga-nudge{position:absolute;bottom:70px;" + side + ":0;background:#fff;color:" + SGA_CONFIG.ink + ";padding:11px 16px;border-radius:12px;border:1px solid " + SGA_CONFIG.border + ";box-shadow:0 8px 20px rgba(10,10,10,0.08);font-size:13.5px;font-weight:500;white-space:nowrap;opacity:0;transform:translateY(6px) scale(.96);transition:opacity .25s ease,transform .25s ease;pointer-events:none;font-family:'Inter',sans-serif;}" +
+      ".sga-nudge{position:absolute;bottom:70px;" + side + ":0;background:#fff;color:" + SGA_CONFIG.ink + ";padding:11px 16px;border-radius:4px;border:1px solid " + SGA_CONFIG.border + ";box-shadow:0 8px 20px rgba(10,10,10,0.08);font-size:13.5px;font-weight:500;white-space:nowrap;opacity:0;transform:translateY(6px) scale(.96);transition:opacity .25s ease,transform .25s ease;pointer-events:none;font-family:'Inter',sans-serif;}" +
       ".sga-nudge.sga-show{opacity:1;transform:translateY(0) scale(1);pointer-events:auto;cursor:pointer;}" +
       ".sga-nudge:after{content:'';position:absolute;bottom:-6px;" + side + ":22px;width:12px;height:12px;background:#fff;border-" + (side === "left" ? "top" : "bottom") + ":1px solid " + SGA_CONFIG.border + ";border-" + (side === "left" ? "left" : "right") + ":1px solid " + SGA_CONFIG.border + ";transform:rotate(45deg);}" +
-      ".sga-panel{position:absolute;bottom:70px;" + side + ":0;width:372px;max-width:calc(100vw - 32px);height:560px;max-height:min(620px,calc(100vh - 120px));background:#fff;border-radius:16px;border:1px solid " + SGA_CONFIG.border + ";box-shadow:0 16px 40px rgba(10,10,10,0.10);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(14px) scale(.97);pointer-events:none;transition:opacity .24s cubic-bezier(.22,1,.36,1),transform .24s cubic-bezier(.22,1,.36,1);}" +
+      ".sga-panel{position:absolute;bottom:70px;" + side + ":0;width:372px;max-width:calc(100vw - 32px);height:560px;max-height:min(620px,calc(100vh - 120px));background:#fff;border-radius:4px;border:1px solid " + SGA_CONFIG.border + ";box-shadow:0 16px 40px rgba(10,10,10,0.10);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(14px) scale(.97);pointer-events:none;transition:opacity .24s cubic-bezier(.22,1,.36,1),transform .24s cubic-bezier(.22,1,.36,1);}" +
       ".sga-root.sga-open .sga-panel{opacity:1;transform:translateY(0) scale(1);pointer-events:auto;}" +
       ".sga-header{background:#fff;border-bottom:1px solid " + SGA_CONFIG.border + ";color:" + SGA_CONFIG.ink + ";padding:15px 18px;display:flex;align-items:center;gap:11px;flex-shrink:0;}" +
       ".sga-avatar{width:32px;height:32px;border-radius:50%;background:" + SGA_CONFIG.accentSoft + ";color:" + SGA_CONFIG.accent + ";display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:15px;flex-shrink:0;}" +
@@ -378,20 +577,20 @@
       ".sga-row{display:flex;animation:sga-in .28s cubic-bezier(.22,1,.36,1);}" +
       "@keyframes sga-in{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}" +
       ".sga-row.sga-user{justify-content:flex-end;}" +
-      ".sga-bubble{max-width:82%;padding:11px 14px;border-radius:14px;font-size:14px;line-height:1.5;white-space:pre-wrap;}" +
+      ".sga-bubble{white-space:pre-line;max-width:82%;padding:11px 14px;border-radius:4px;font-size:14px;line-height:1.5;white-space:pre-wrap;}" +
       ".sga-row.sga-bot .sga-bubble{background:" + SGA_CONFIG.bg + ";color:" + SGA_CONFIG.ink + ";border:1px solid " + SGA_CONFIG.border + ";border-bottom-left-radius:4px;}" +
       ".sga-row.sga-user .sga-bubble{background:" + SGA_CONFIG.accent + ";color:#fff;border-bottom-right-radius:4px;}" +
       ".sga-bubble.sga-typing-cursor:after{content:'';display:inline-block;width:2px;height:12px;background:" + SGA_CONFIG.inkSoft + ";margin-left:2px;vertical-align:-1px;animation:sga-blink .8s steps(1) infinite;}" +
       "@keyframes sga-blink{50%{opacity:0;}}" +
-      ".sga-typing{display:flex;gap:4px;padding:13px 15px;background:" + SGA_CONFIG.bg + ";border:1px solid " + SGA_CONFIG.border + ";border-radius:14px;border-bottom-left-radius:4px;width:fit-content;}" +
+      ".sga-typing{display:flex;gap:4px;padding:13px 15px;background:" + SGA_CONFIG.bg + ";border:1px solid " + SGA_CONFIG.border + ";border-radius:4px;border-bottom-left-radius:4px;width:fit-content;}" +
       ".sga-typing span{width:6px;height:6px;border-radius:50%;background:" + SGA_CONFIG.inkSoft + ";opacity:.5;animation:sga-bounce 1.2s infinite ease-in-out;}" +
       ".sga-typing span:nth-child(2){animation-delay:.15s;}.sga-typing span:nth-child(3){animation-delay:.3s;}" +
       "@keyframes sga-bounce{0%,60%,100%{transform:translateY(0);opacity:.4;}30%{transform:translateY(-5px);opacity:.9;}}" +
       ".sga-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px;}" +
-      ".sga-chip{background:" + SGA_CONFIG.accentSoft + ";border:none;color:" + SGA_CONFIG.accent + ";font-size:12.5px;font-weight:500;padding:7px 13px;border-radius:100px;cursor:pointer;transition:all .15s ease;text-align:left;}" +
+      ".sga-chip{background:" + SGA_CONFIG.accentSoft + ";border:none;color:" + SGA_CONFIG.accent + ";font-size:12.5px;font-weight:500;padding:7px 13px;border-radius:6px;cursor:pointer;transition:all .15s ease;text-align:left;}" +
       ".sga-chip:hover{background:" + SGA_CONFIG.accent + ";color:#fff;transform:translateY(-1px);}" +
       ".sga-inputbar{display:flex;align-items:center;gap:8px;padding:13px 14px;border-top:1px solid " + SGA_CONFIG.border + ";background:#fff;flex-shrink:0;}" +
-      ".sga-input{color-scheme:light;flex:1;border:1px solid " + SGA_CONFIG.border + ";border-radius:100px;padding:10px 16px;font-size:14px;outline:none;transition:border-color .15s ease;min-width:0;background:#fff;color:" + SGA_CONFIG.ink + ";}" +
+      ".sga-input{color-scheme:light;flex:1;border:1px solid " + SGA_CONFIG.border + ";border-radius:6px;padding:10px 16px;font-size:14px;outline:none;transition:border-color .15s ease;min-width:0;background:#fff;color:" + SGA_CONFIG.ink + ";}" +
       ".sga-input:focus{border-color:" + SGA_CONFIG.accent + ";}" +
       ".sga-input::placeholder{color:" + SGA_CONFIG.inkSoft + ";opacity:1;}" +
       ".sga-send{width:36px;height:36px;border-radius:50%;background:" + SGA_CONFIG.accent + ";border:none;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .15s ease,filter .15s ease;}" +
@@ -409,7 +608,7 @@
       ".sga-panel.sga-dark-mode-flash .sga-row.sga-bot .sga-bubble{background:#26262e;color:#F2F2F5;border-color:rgba(255,255,255,0.14);}" +
       ".sga-panel.sga-dark-mode-flash .sga-inputbar{background:#1e1e24;border-top-color:rgba(255,255,255,0.14);}" +
       ".sga-panel.sga-dark-mode-flash .sga-input{background:#26262e;color:#F2F2F5;border-color:rgba(255,255,255,0.14);}" +
-      "@media (max-width:480px){.sga-panel{position:fixed;inset:0;width:100%;max-width:100%;height:100%;max-height:100%;border-radius:0;border:none;bottom:0;" + side + ":0;}.sga-root{bottom:16px;" + side + ":16px;}.sga-nudge{max-width:calc(100vw - 90px);white-space:normal;}}";
+      "@media (max-width:480px){.sga-panel{position:fixed;inset:0;width:100%;max-width:100%;height:100%;max-height:100%;border-radius:0;border:none;bottom:0;" + side + ":0;}.sga-root{bottom:14px;" + side + ":14px;}.sga-launcher{width:46px;height:46px;}.sga-launcher svg{width:22px;height:22px;}.sga-nudge{bottom:58px;width:max-content;max-width:calc(100vw - 40px);white-space:nowrap;font-size:13px;padding:9px 13px;}}";
 
     var styleEl = document.createElement("style");
     styleEl.setAttribute("data-sga", "true");
