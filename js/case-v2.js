@@ -142,3 +142,20 @@ chs.forEach(function(b){b.addEventListener('click',function(){clear();show(+b.da
 pb.addEventListener('click',function(){paused=!paused;pb.textContent=paused?'Play':'Pause';pb.setAttribute('aria-label',paused?'Play tour':'Pause tour');clear();show(i)});
 if(still){paused=true;pb.textContent='Play';show(0);return}
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!playing)play()})},{threshold:.4});io.observe(t)}else play()})();
+/* v10: sensor demo + insights tooltips */
+(function(){
+  var d=document.getElementById('sensorDemo');
+  if(d){var f=d.querySelectorAll('.dm-f'),bar=d.querySelector('.dm-spo'),cur=d.querySelector('.dm-cur'),run=false,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function end(){f.forEach(function(x){x.classList.remove('on');x.classList.add('done')});bar.classList.add('on')}
+    function loop(){f.forEach(function(x){x.classList.remove('on','done')});bar.classList.remove('on');cur.classList.remove('on','go');
+      var i=0;var t=setInterval(function(){if(i>0)f[i-1].classList.replace('on','done');if(i<f.length){f[i].classList.add('on');i++}else{clearInterval(t);
+        cur.classList.add('on');setTimeout(function(){cur.classList.add('go');bar.classList.add('on')},400);setTimeout(function(){cur.classList.remove('on')},2400);setTimeout(loop,6000)}},650)}
+    if(rm){end()}else{new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&!run){run=true;loop();o.disconnect()}},{threshold:.4}).observe(d)}}
+  var t=document.getElementById('tipDemo');
+  if(t){var dots=t.querySelectorAll('.tip-dot'),li=t.querySelectorAll('.tip-list li'),box=t.querySelector('.tip-box'),auto=true,k=0;
+    function set(n){dots.forEach(function(x,i){x.classList.toggle('on',i==n)});li.forEach(function(x,i){x.classList.toggle('on',i==n)});
+      var dd=dots[n];box.textContent=li[n].querySelector('b').textContent;box.style.left=dd.style.left;box.style.top=dd.style.top;box.classList.add('on')}
+    dots.forEach(function(x,i){x.addEventListener('click',function(e){e.stopPropagation();auto=false;set(i)});x.addEventListener('mouseenter',function(){auto=false;set(i)})});
+    li.forEach(function(x,i){x.addEventListener('click',function(){auto=false;set(i)});x.addEventListener('mouseenter',function(){auto=false;set(i)})});
+    set(0);setInterval(function(){if(auto){k=(k+1)%dots.length;set(k)}},3500)}
+})();
