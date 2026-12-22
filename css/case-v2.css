@@ -2331,3 +2331,5 @@ html,body,#page-content{background:#FFFFFF}
 .tk-wrap .tk3 img{width:76px;height:76px;flex:none}
 .tk-wrap .tk3 b{max-width:none}
 @media(max-width:900px){.tk-wrap{grid-template-columns:1fr}.tk-ph img{aspect-ratio:4/3;flex:none}}
+.tk-wrap{grid-template-columns:1fr minmax(0,380px)}.tk-ph img{transform:rotate(1.5deg)}
+@media(max-width:900px){.tk-wrap{grid-template-columns:1fr}}
