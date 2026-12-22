@@ -164,9 +164,44 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/case-v2.css">
 <meta name="robots" content="noindex">
+<style>
+@view-transition{navigation:auto}.nav-wrap nav{view-transition-name:site-nav}.nav-active{view-transition-name:nav-pill}
+#gate .nav-wrap nav{position:relative!important;top:auto!important;left:auto!important;right:auto!important;width:auto!important;justify-content:flex-start!important}
+#gate{min-height:100vh;box-sizing:border-box;padding:24px 24px 64px;background:radial-gradient(circle at 8% 40%,rgba(185,180,236,.35),transparent 40%),radial-gradient(circle at 95% 15%,rgba(185,180,236,.35),transparent 40%),#F5F4F0;font-family:Inter,system-ui,sans-serif;color:#1C1C1C}
+#gate .g-card{max-width:760px;margin:18vh auto 0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+#gate .g-lock{width:44px;height:44px;border-radius:50%;background:#EFEAFB;display:flex;align-items:center;justify-content:center}
+#gate h1{margin:6px 0 0;font-family:'Fraunces',serif;font-weight:340;font-variation-settings:'SOFT' 100,'WONK' 0;font-size:40px;line-height:1.1;letter-spacing:-.01em;color:#2B2937}
+#gate p{margin:0;font-size:16px;line-height:1.6;color:#4A4A52}
+#gate a.g-mail{color:#3B3BF5;text-decoration:none}#gate a.g-mail:hover{text-decoration:underline}
+#gate form{margin-top:10px;display:flex;gap:8px;width:100%;max-width:440px}
+#gate input{flex:1;min-width:0;padding:13px 16px;border:1px solid #DDDAD2;border-radius:6px;background:#FFFFFF;font:15px Inter,sans-serif;color:#1C1C1C;outline:none;transition:border-color .2s,box-shadow .2s}
+#gate input:focus{border-color:#9B8BE6;box-shadow:0 0 0 4px rgba(155,139,230,.18)}
+#gate button{padding:13px 22px;border:0;border-radius:6px;background:#1C1C1C;color:#FFFFFF;font:500 15px Inter,sans-serif;cursor:pointer}
+#gate button:disabled{opacity:.6;cursor:default}
+#gate .g-err{min-height:20px;font-size:14px;color:#B23A48}
+#gate .shake{animation:gshake .35s}
+@keyframes gshake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#gate .g-more{max-width:760px;margin:56px auto 0}
+#gate .g-more-label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5E5E66;margin:0 0 14px}
+#gate .g-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:4px 0 12px}
+#gate .g-row::-webkit-scrollbar{display:none}
+#gate .g-tile{min-width:0;background:#FFFFFF;border-radius:4px;padding:10px 10px 16px;text-decoration:none;color:#1C1C1C;box-shadow:0 6px 18px rgba(20,20,40,.05);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s ease}
+#gate .g-tile:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(20,20,40,.09)}
+#gate .g-img{aspect-ratio:4/3;border-radius:4px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#gate .g-img img{width:100%;height:100%;object-fit:cover;display:block}
+#gate .g-tile p{margin:12px 6px 0;font-size:12px;color:#6B6B73;line-height:1.3;text-align:left}
+#gate .g-tile h3{margin:4px 6px 0;font-family:'Fraunces',serif;font-weight:400;font-variation-settings:'SOFT' 100,'WONK' 0;font-size:18px;line-height:1.2;color:#2B2937;text-align:left}
+@media (max-width:760px){#gate .g-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0;padding:4px 0 12px}#gate .g-tile{flex:0 0 200px;scroll-snap-align:start}}
+@media (max-width:520px){#gate h1{font-size:32px}#gate form{flex-direction:column}}
+#gate .g-copy{background:none;border:0;padding:0;font:inherit;cursor:pointer;color:#3B3BF5;text-decoration:none}
+#gate .g-copy:hover{text-decoration:underline}
+#gate .g-copied{margin-left:6px;font-size:13px;color:#3E6B37}
+#gate .g-copied:empty{margin:0}
+</style>
 </head>
 <body class="case-page">
-<div class="nav-wrap" style="position: sticky; top: 16px; z-index: 50; display: flex; justify-content: center">
+<div id="gate">
+  <div class="nav-wrap" style="position: sticky; top: 16px; z-index: 50; display: flex; justify-content: center">
     <nav class="pill" style="background: linear-gradient(180deg, rgba(255,255,255,0.62), rgba(255,255,255,0.34)); backdrop-filter: blur(22px) saturate(1.8); -webkit-backdrop-filter: blur(22px) saturate(1.8); border: 1px solid rgba(255,255,255,0.75); border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), inset 0 -1px 0 rgba(255,255,255,0.25), 0 10px 30px rgba(20,20,40,0.08); padding: 8px 10px 8px 14px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center">
       <a href="index.html" aria-label="Simran Gunsi, home" style="display: block; width: 32px; height: 32px; margin-right: 8px; border-radius: 50%; background: radial-gradient(circle at 32% 58%, #E58AA4 0%, transparent 55%), radial-gradient(circle at 50% 40%, #D474BC 0%, transparent 55%), radial-gradient(circle at 76% 48%, #8FC6E8 0%, transparent 55%), radial-gradient(circle at 60% 78%, #B7B2EE 0%, transparent 60%), #F4EEF8; filter: blur(1.5px)"></a>
       <a href="index.html#work" class="nav-active" style="padding: 12px 16px; border-radius: 999px; background: rgba(255,255,255,0.7); font-size: 15px; font-weight: 500; color: #1C1C1C; text-decoration: none">Work</a>
@@ -175,240 +210,62 @@ footer{padding:24px 56px 20px;border-top:1px solid var(--border);display:flex;ju
       <a href="simran-gunsi-resume.pdf" target="_blank" rel="noopener" style="padding: 12px 16px; font-size: 15px; color: #555555; text-decoration: none">Resume ↗</a>
     </nav>
   </div>
-<nav>
-  <a href="index.html" class="nav-logo">Simran Gunsi</a>
-  <ul class="nav-links">
-    <li><a href="index.html#work">Work</a></li>
-    <li><a href="play.html">Play</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="simran-gunsi-resume.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a></li>
-  </ul>
-</nav>
-
-<main class="m6">
-
-<header class="h6" id="top">
-  <div class="c">
-    <div class="h9 big">
-      <div class="h9-text">
-        <div class="h9-top"><p class="brand6"><b>Mode</b><i>|</i>Freemium upsells</p>
-          <div class="tldr tg tg-hero" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div></div>
-        <h1 class="h6-title">Designing Mode's freemium upsell system</h1>
-        <p class="h6-lede">A small visual language that tells free users what's paid, why it matters, and how to get it, without getting in the way of the free product.</p>
-        <dl class="meta6">
-          <div><dt>Role</dt><dd>Product Designer (solo), partnered with a PM</dd></div>
-          <div><dt>Timeline</dt><dd>Spring 2023</dd></div>
-          <div><dt>Team</dt><dd>Product-led growth</dd></div>
-          <div><dt>Scope</dt><dd>Badge · Lock icon · Upsell touch points</dd></div>
-        </dl>
-      </div>
-      <figure class="fm-hero zoomable" data-zoom="images/freemium/menu-mvp.webp" data-cap="A paid action in a Dataset menu, marked with the paid feature badge."><img src="images/freemium/menu-mvp.webp" alt="Mode SQL editor with a dataset menu where Schedule is marked with a purple Paid feature badge"></figure>
+  <main class="g-card">
+    <h1>You found the secret door.</h1>
+    <p>The password is on my resume, or <button type="button" class="g-mail g-copy" data-email="skgunsi@gmail.com" title="Copy skgunsi@gmail.com">email me for access</button><span class="g-copied" role="status" aria-live="polite"></span>.</p>
+    <form id="g-form" autocomplete="off">
+      <label for="g-pw" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Password</label>
+      <input id="g-pw" type="password" placeholder="Password" autofocus>
+      <button id="g-btn" type="submit">Unlock</button>
+    </form>
+    <p class="g-err" id="g-err" role="alert"></p>
+  </main>
+  <section class="g-more" aria-label="Other case studies">
+    <p class="g-more-label">In the meantime:</p>
+    <div class="g-row">
+      <a class="g-tile" href="mode-v2.html"><div class="g-img" style="background:#EEF1FB"><img src="images/redesign/mode-menu.png" alt="" style="object-fit:contain;padding:12px;box-sizing:border-box"></div><p>Mode + ThoughtSpot</p><h3>Rethinking report filters</h3></a>
+      <a class="g-tile" href="playground-ux-v2.html"><div class="g-img" style="background:#EEF0F4"><img src="images/redesign/playground-fleet-ui.webp" alt=""></div><p>Playground Global</p><h3>Robot fleet management</h3></a>
+      <a class="g-tile" href="gratitude-v2.html"><div class="g-img" style="background:#FBF3E6"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#F6DF73"/><circle cx="23" cy="26" r="3.2" fill="#3A3A40"/><circle cx="41" cy="24" r="3.2" fill="#3A3A40"/><path d="M19 38c6 7 18 7 26-2" stroke="#3A3A40" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><p>Gratitude · Tech4Good</p><h3>Social connection platform</h3></a>
+      <a class="g-tile" href="playground-hri-v2.html"><div class="g-img" style="background:#DCE6F8"><img src="images/redesign/hri-cart.webp" alt="" style="object-fit:contain;padding:8px;box-sizing:border-box"></div><p>Playground Global</p><h3>Human-robot interaction</h3></a>
     </div>
-    <div class="nums h9-nums">
-      <div><b><span data-count="10">10</span> PLG tools</b><span>audited to see how others handle upsells</span></div>
-      <div><b><span data-count="5">5</span> touch points</b><span>where free users meet a paid feature or a limit</span></div>
-      <div><b class="wr"><span>Shipped</span></b><span>as Mode Studio's standard freemium experience</span></div>
-    </div>
-  </div>
-</header>
-
-<div class="rail" id="rail" role="navigation" aria-label="Case study sections">
-  <div class="tldr tg" role="group" aria-label="Case study length"><button type="button" data-l="full" aria-pressed="true">Full</button><button type="button" data-l="tldr" aria-pressed="false">TLDR</button></div>
-  <a href="#overview">Overview</a><a href="#audit" class="long">Audit</a><a href="#marker">The marker</a><a href="#product">In the product</a><a href="#edges">Free plan edges</a><a href="#learn">Takeaways</a>
+  </section>
 </div>
+<div id="page-content" hidden></div>
+<script>
+(function(){
+  var SALT='ZG0V/dElk4MvBuS9d7wdqQ==', IV='JTumErjmg5WNnhHr', CT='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', ITER=250000, KEY='unlock:freemium';
+  var b=function(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});};
+  var gate=document.getElementById('gate'), out=document.getElementById('page-content'), form=document.getElementById('g-form'), pw=document.getElementById('g-pw'), btn=document.getElementById('g-btn'), err=document.getElementById('g-err');
+  async function open(p){
+    var base=await crypto.subtle.importKey('raw',new TextEncoder().encode(p),'PBKDF2',false,['deriveKey']);
+    var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b(SALT),iterations:ITER,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    var buf=await crypto.subtle.decrypt({name:'AES-GCM',iv:b(IV)},key,b(CT));
+    return new TextDecoder().decode(buf);
+  }
+  function show(html,p){
+    out.innerHTML=html; out.hidden=false; gate.remove();
+    try{sessionStorage.setItem(KEY,p);}catch(e){}
+    var s=document.createElement('script'); s.src='js/case-v2.js'; document.body.appendChild(s);
+    window.scrollTo(0,0);
+  }
+  var saved=null; try{saved=sessionStorage.getItem(KEY);}catch(e){}
+  if(saved){ open(saved).then(function(h){show(h,saved);}).catch(function(){}); }
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); if(!pw.value) return;
+    btn.disabled=true; btn.textContent='Unlocking…'; err.textContent='';
+    var p=pw.value;
+    open(p).then(function(h){show(h,p);}).catch(function(){
+      err.textContent="That's not it. Try again?"; btn.disabled=false; btn.textContent='Unlock';
+      pw.value=''; form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake'); pw.focus();
+    });
+  });
+})();
+(function(){var b=document.querySelector('#gate .g-copy'),st=document.querySelector('#gate .g-copied');if(!b)return;
+b.addEventListener('click',function(){var e=b.dataset.email;
+function done(){st.textContent='email copied ✓';clearTimeout(b._t);b._t=setTimeout(function(){st.textContent='';},2500);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(e).then(done,function(){st.textContent=e;});}
+else{var t=document.createElement('textarea');t.value=e;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(x){st.textContent=e;}t.remove();}});})();
 
-<section class="s6" id="overview">
-  <div class="c ov6 fm-ov">
-    <div>
-      <p class="lab">Overview</p>
-      <h2 class="h2">A new front door</h2>
-      <p class="p">Mode was moving from a sales-led business to a product-led one. <strong>Mode Studio</strong>, the free tier, was the new front door: anyone could sign up, connect data and start writing SQL without talking to sales.</p>
-      <p class="p">That created a new problem. Free users were bumping into paid features and limits with no clear signal of what was happening.</p>
-      <p class="chips6"><span>Product-led growth</span><span>Monetization</span><span>Design systems</span></p>
-    </div>
-    <ul class="fm-pain rv" aria-label="What free users ran into">
-      <li><span class="fm-x" aria-hidden="true"></span><div><b>Features simply weren't there</b><p>Nothing told users the feature existed on a paid plan.</p></div></li>
-      <li><span class="fm-x" aria-hidden="true"></span><div><b>Some failed quietly</b><p>Actions just didn't work, with no reason given.</p></div></li>
-      <li><span class="fm-x" aria-hidden="true"></span><div><b>Limits were dead ends</b><p>The 5-seat cap surfaced as a wall instead of a next step.</p></div></li>
-    </ul>
-  </div>
-  <div class="c ps6" style="grid-template-columns:1fr 40px 1fr">
-    <div class="card6"><p class="lab"><i class="dot6 red"></i>The problem</p><p>Free users hit paid features and limits with no clear signal of what was happening or what to do next.</p></div>
-    <svg class="ps-arrow" viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10H34M27 4l7 6-7 6" fill="none" stroke="#A09EA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div class="card6 scard" style="padding:28px!important"><p class="lab"><i class="dot6 blue"></i>The goal</p><p>Make paid features visible and understandable inside the free product, so hitting a wall feels like discovering something, not getting blocked.</p></div>
-  </div>
-</section>
-
-<section class="s6 tint6 long" id="audit">
-  <div class="c">
-    <p class="lab">Research</p>
-    <h2 class="h2">What I looked at first</h2>
-    <p class="p wide7">I audited how other product-led tools handle upsells.</p>
-    <p class="chips6 fm-tools"><span>Notion</span><span>Figma</span><span>Loom</span><span>Trello</span><span>Canva</span><span>Grammarly</span><span>Slack</span><span>Zapier</span><span>Miro</span><span>Sigma</span></p>
-    <div class="fm-3 rv">
-      <div class="card6"><span class="n10">01</span><h3>Small, consistent markers</h3><p>A badge or icon works better than one-off modals, because users learn it once.</p></div>
-      <div class="card6"><span class="n10">02</span><h3>Limits land better with context</h3><p>Slack's 10k message limit and Figma's 3-file cap explain what you get, not just what you lost.</p></div>
-      <div class="card6"><span class="n10">03</span><h3>The best upsells show the value</h3><p>A preview of the feature beats a logo or a generic "Upgrade" line.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="s6" id="marker">
-  <div class="c">
-    <p class="lab">Phase 01 · The marker</p>
-    <h2 class="h2">Finding the right marker</h2>
-    <p class="p wide7">The core of the work was one small component: a way to flag "this is paid" that could live anywhere in Mode, from a 16px menu item to a full settings page.</p>
-
-    <h3 class="fm-h3">Icon</h3>
-    <div class="fm-icons rv">
-      <div class="fm-opt out"><div class="fm-glyph"><span class="fm-m">M</span></div><b>Mode logo</b><p>Could read as "this is a Mode thing" rather than "this is paid."</p><span class="fm-tag">Ruled out</span></div>
-      <div class="fm-opt out"><div class="fm-glyph"><svg viewBox="0 0 24 24"><path d="M12 3c3.5 2 5 5.5 5 9.5L15 15H9l-2-2.5C7 8.5 8.5 5 12 3Z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M9 15l-2 4 3.5-1.5M15 15l2 4-3.5-1.5"/></svg></div><b>Rocket</b><p>Would take a lot of iteration, with a steeper learning curve.</p><span class="fm-tag">Ruled out</span></div>
-      <div class="fm-opt win"><div class="fm-glyph"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></div><b>Lock</b><p>Instantly readable at small sizes, and it already means "locked" everywhere else.</p><span class="fm-tag">Chosen</span></div>
-    </div>
-
-    <h3 class="fm-h3">Color</h3>
-    <p class="p wide7">The badge had to stand out from Mode's interface without reading as an error. I tested five colors on light and dark backgrounds.</p>
-    <div class="fm-colors rv">
-      <div class="fm-col"><div class="fm-sw"><div><span class="fm-b g">Paid feature</span></div><div class="dk"><span class="fm-b g">Paid feature</span></div></div><b>Green</b><p>Blended into Mode's brand green.</p></div>
-      <div class="fm-col"><div class="fm-sw"><div><span class="fm-b bl">Paid feature</span></div><div class="dk"><span class="fm-b bl">Paid feature</span></div></div><b>Blue</b><p>Not vibrant enough to catch attention.</p></div>
-      <div class="fm-col"><div class="fm-sw"><div><span class="fm-b y">Paid feature</span></div><div class="dk"><span class="fm-b y">Paid feature</span></div></div><b>Yellow</b><p>Already used for deprecations and warnings.</p></div>
-      <div class="fm-col"><div class="fm-sw"><div><span class="fm-b pk">Paid feature</span></div><div class="dk"><span class="fm-b pk">Paid feature</span></div></div><b>Pink / coral</b><p>Tested on light and dark alongside the others.</p></div>
-      <div class="fm-col win"><div class="fm-sw"><div><span class="fm-b pu">Paid feature</span></div><div class="dk"><span class="fm-b pu">Paid feature</span></div></div><b>Purple <span class="fm-tag">Chosen</span></b><p>Easy to notice, distinct from the brand, no warning baggage.</p></div>
-    </div>
-
-    <h3 class="fm-h3">Badge vs. icon</h3>
-    <div class="split6 rv" style="align-items:center">
-      <div><p class="p">Not every surface has room for a label, so I designed two sizes that work together: the purple <strong>paid feature badge</strong> for headers and roomy spaces, and the <strong>lock icon</strong> on its own for tight spots like nav menus and dropdowns.</p></div>
-      <div class="fm-pair" aria-label="The badge in a settings header and the lock icon in a narrow menu">
-        <div class="fm-mock"><p class="fm-mock-l">Roomy: settings header</p><div class="fm-hd"><b>Scheduled runs</b><span class="fm-b pu">Paid feature</span></div><div class="fm-line"></div><div class="fm-line s"></div></div>
-        <div class="fm-mock"><p class="fm-mock-l">Tight: menu</p><ul class="fm-menu"><li>Rename…</li><li class="lk">Schedule…<svg viewBox="0 0 24 24" aria-label="Paid"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></li><li class="lk">Export…<svg viewBox="0 0 24 24" aria-label="Paid"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></li><li>Delete</li></ul></div>
-      </div>
-    </div>
-
-    <div class="fm-quote rv long">
-      <p class="lab">Brand feedback</p>
-      <p class="fm-q">Swap the logo for visuals of the actual feature, write headlines that answer "what can I do with this?", and make the CTA a bigger primary button.</p>
-      <p class="fm-qs">Mode's brand designer pushed the upsell surfaces further. I folded this into every touch point below.</p>
-    </div>
-  </div>
-</section>
-
-<section class="s6 tint6" id="product">
-  <div class="c">
-    <p class="lab">Phase 02 · In the product</p>
-    <h2 class="h2">Putting it into the product</h2>
-    <p class="p wide7">With the marker settled, I mapped every place a free user could hit a paid feature or a limit and designed an upsell moment for each.</p>
-
-    <div class="fm-row rv">
-      <div class="fm-txt"><span class="n10">01</span><h3>Global nav</h3><p>A plan label in the header, so users always know which plan they're on. During a trial, a Trial badge shows the days left on hover.</p></div>
-      <figure class="frame6 zoomable fm-nav" data-cap="The plan label in Mode Studio's header."><img src="images/freemium/nav-plan.webp" alt="Header reading Mode Studio, Upgrade your account"></figure>
-    </div>
-
-    <div class="fm-row rv">
-      <div class="fm-txt"><span class="n10">02</span><h3>Menus</h3><p>Paid actions like scheduling stay visible with the badge instead of being hidden, so the free product shows what's possible. A later version adds a preview of the feature on hover, following the brand feedback.</p></div>
-      <div class="two6 fm-menus">
-        <figure class="zoomable" data-cap="MVP: the badge on a paid action."><img src="images/freemium/menu-mvp.webp" alt="Menu with Schedule marked Paid feature"><figcaption class="cap6">MVP</figcaption></figure>
-        <figure class="zoomable" data-cap="Future enhancement: hovering the badge previews the feature."><img src="images/freemium/menu-future.webp" alt="Menu with a Try Mode Business popover that lists scheduled runs and refreshing reports"><figcaption class="cap6">Future enhancement</figcaption></figure>
-      </div>
-    </div>
-
-    <div class="fm-row rv">
-      <div class="fm-txt"><span class="n10">03</span><h3>Seat limits</h3><p>A banner on the Members and Sent Invites pages, and a dedicated limit page with two paths: keep using Studio on your own, or book a call.</p></div>
-      <div class="fm-stack">
-        <figure class="frame6 zoomable" data-cap="The seat limit banner."><img src="images/freemium/seat-banner.webp" alt="Banner: You've hit your 5 seat limit. Upgrade to bring your teams on board."></figure>
-        <figure class="zoomable fm-plain" data-cap="The seat limit page."><img src="images/freemium/seat-limit-page.webp" alt="Seat limit page with options to use Mode Studio on your own or book a call"></figure>
-      </div>
-    </div>
-
-    <div class="fm-duo rv">
-      <div class="card6"><span class="n10">04</span><h3>Trial ended</h3><p>A banner on Discover, a popover in report view on run and edit, and a modal on new reports. Each pairs the message with what users get back by upgrading.</p></div>
-      <div class="card6"><span class="n10">05</span><h3>Settings</h3><p>Headings for paid features carry the badge, turning settings pages into a quiet map of what upgrading unlocks.</p><div class="fm-hd fm-hd-sm"><b>Scheduled runs</b><span class="fm-b pu">Paid feature</span></div></div>
-      <div class="card6 long fm-wide"><span class="n10 fm-ex">Exploration</span><h3>AI Assist</h3><p>An upsell inside the SQL editor that explains what AI Assist does, generating SQL from prompts, before asking for the upgrade.</p></div>
-    </div>
-
-    <div class="fm-row fm-full rv long">
-      <div class="fm-txt"><h3>Around the flows</h3><p>I also designed the states around these flows, like Sent Invites before anyone has been invited, so the limit banner had a sensible before and after.</p></div>
-      <div class="fm-3img">
-        <figure class="frame6 zoomable" data-cap="Members, under the limit."><img src="images/freemium/settings-members.webp" alt="Mode Studio settings, Members page with four members"><figcaption class="cap6">Members</figcaption></figure>
-        <figure class="frame6 zoomable" data-cap="Sent Invites, empty."><img src="images/freemium/invites-empty.webp" alt="Sent Invites page reading You haven't invited anyone yet"><figcaption class="cap6">Sent Invites, empty</figcaption></figure>
-        <figure class="frame6 zoomable" data-cap="Sent Invites, at the seat limit."><img src="images/freemium/invites-at-limit.webp" alt="Sent Invites page with the seat limit banner above the invite list"><figcaption class="cap6">At the 5-seat limit</figcaption></figure>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="s6" id="edges">
-  <div class="c">
-    <p class="lab">Phase 03 · The edges</p>
-    <h2 class="h2">The edges of the free plan</h2>
-    <p class="p wide7">The upsell system only works if getting into and out of the free plan is just as clear, so I designed both ends.</p>
-    <div class="fm-edges rv">
-      <div class="card6"><span class="n10">In</span><h3>Plan selection</h3><p>A pricing page that leads with Free ("No credit card required") next to Business and Enterprise, so users can start in Studio without a sales conversation.</p></div>
-      <div class="card6"><span class="n10">Out</span><h3>Trial to free</h3><p>When a trial ends, a modal says the plan has changed to Mode Free and gives two clear options: keep using Free, or book a call. Nobody loses access without knowing why.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="s6 tint6" id="learn">
-  <div class="c tk8 fm-tk">
-    <div class="tk8-txt">
-      <p class="lab">Outcome</p>
-      <h2 class="h2">Shipped as Studio's standard</h2>
-      <p class="p">The purple paid feature badge, lock icon and upsell touch points shipped and became Mode Studio's standard freemium experience. Mode was acquired by ThoughtSpot soon after launch, so I don't have post-launch metrics to share.</p>
-      <p class="lab" style="margin-top:40px">What I'd take forward</p>
-      <ol>
-        <li><span class="n10">01</span><div><b>Small components carry big strategy.</b><p>A 16px icon ended up defining how an entire business model showed up in the product.</p></div></li>
-        <li><span class="n10">02</span><div><b>Limits are onboarding moments.</b><p>The best upsells explain what you'd gain, not just what you've hit.</p></div></li>
-        <li><span class="n10">03</span><div><b>Color has existing meaning.</b><p>Auditing what each color already meant in Mode made the decision fast and defensible.</p></div></li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<div class="zb" id="zb" hidden><div class="zb-card" role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" class="lb-x" aria-label="Close">×</button><img id="zbImg" alt=""><p id="zbCap"></p></div></div>
-
-</main>
-
-
-<div class="next-wrap">
-  <p class="next-label">Next case study</p>
-  <a class="next-card" href="playground-ux-v2.html">
-    <div>
-      <p class="next-card-eyebrow">Playground Global</p>
-      <p class="next-card-title">Warehouse robot fleet UI</p>
-      <p class="next-card-cta">View case study →</p>
-    </div>
-    <img loading="lazy" decoding="async" src="images/redesign/playground-fleet-ui.webp" alt="Playground robot fleet UI" onerror="this.parentElement.style.gridTemplateColumns='1fr'">
-  </a>
-</div>
-
-  <footer class="site-foot">
-    <div class="sf-inner">
-      <div>
-        <p class="sf-name">Simran Gunsi</p>
-        <p class="sf-note">Thanks for stopping by :)</p>
-      </div>
-      <div class="sf-links">
-        <a href="mailto:skgunsi@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://medium.com/@simrxnk" target="_blank" rel="noopener">Medium ↗</a>
-      </div>
-    </div>
-  </footer>
-<footer>
-  <div>
-    <p class="footer-label">Simran Gunsi</p>
-    <a href="mailto:skgunsi@gmail.com?subject=Reaching%20out%20from%20your%20portfolio&body=Hi%20Simran%2C%0A%0AWanted%20to%20reach%20out%20about%3A%0A%E2%80%94%20%5B%20%5D%20Job%20opportunity%0A%E2%80%94%20%5B%20%5D%20Freelance%20/%20collaboration%0A%E2%80%94%20%5B%20%5D%20A%20question%20about%20your%20work%0A%E2%80%94%20%5B%20%5D%20Just%20saying%20hi%0A%E2%80%94%20%5B%20%5D%20Nerd%20out%20about%20books%20or%20Lego%0A%0A" class="footer-email">skgunsi@gmail.com</a>
-  </div>
-  <div class="footer-right">
-    <p class="footer-note">Thanks for checking out my work 😊</p>
-    <div class="footer-social">
-      <a href="https://www.linkedin.com/in/simrangunsi/" target="_blank">LinkedIn ↗</a>
-      <a href="https://medium.com/@simrxnk" target="_blank">Medium ↗</a>
-    </div>
-  </div>
-</footer>
-<script src="js/case-v2.js"></script>
+</script>
 </body>
 </html>
