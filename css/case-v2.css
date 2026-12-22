@@ -2322,3 +2322,12 @@ html,body,#page-content{background:#FFFFFF}
 .tk3 img{width:96px;height:96px;object-fit:contain}
 .tk3 b{font:400 21px/1.3 'Fraunces',serif;color:#1C2230;max-width:260px}
 @media(max-width:900px){.tk3{grid-template-columns:1fr}.tk3 li{flex-direction:row;text-align:left;padding:20px}.tk3 img{width:64px;height:64px}}
+.tk-wrap{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:28px;margin-top:24px;align-items:stretch}
+.tk-ph{margin:0;display:flex;flex-direction:column;gap:10px}
+.tk-ph img{width:100%;flex:1;min-height:0;object-fit:cover;border-radius:18px;display:block;transform:rotate(-1.5deg);box-shadow:0 14px 34px rgba(20,40,80,.12);border:8px solid #fff}
+.tk-ph figcaption{font-size:13px;color:#5b6472;padding-left:6px}
+.tk-wrap .tk3{grid-template-columns:1fr;margin:0;gap:14px;align-content:center}
+.tk-wrap .tk3 li{flex-direction:row;text-align:left;padding:22px 26px;gap:22px}
+.tk-wrap .tk3 img{width:76px;height:76px;flex:none}
+.tk-wrap .tk3 b{max-width:none}
+@media(max-width:900px){.tk-wrap{grid-template-columns:1fr}.tk-ph img{aspect-ratio:4/3;flex:none}}
