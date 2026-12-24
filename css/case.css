@@ -125,3 +125,6 @@ html:has(#gate),body:has(#gate),#gate{background:#F5F4F0!important}
 .ov-sub{font-size:19px!important}
 .chip,.phase-badge{font-size:13px!important}
 @media (max-width:760px){.body-text,.what-body,.display-body,.col-caption{font-size:16px!important}.ps-body,.highlight-body,.card-body,.fc-body,.finding-body{font-size:15px!important}}
+
+/* match homepage fallback so arrows like ↗ render the same everywhere */
+body,.nav-wrap nav a{font-family:Inter,system-ui,sans-serif}
