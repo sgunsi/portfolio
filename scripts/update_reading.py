@@ -7,6 +7,14 @@ OUT = "data/reading.json"
 
 req = urllib.request.Request(PROFILE, headers={"User-Agent": "Mozilla/5.0 (simrangunsi.com reading widget)"})
 page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+print("profile bytes", len(page), "has 'Currently Reading':", "urrently Reading" in page)
+for u in ["https://www.goodreads.com/review/list/127292078?shelf=currently-reading",
+          "https://www.goodreads.com/review/list_rss/127292078?shelf=currently-reading"]:
+    try:
+        t = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read().decode("utf-8", "replace")
+        print("DEBUG", u, len(t), re.findall(r'/book/show/[0-9][^"?#<]*', t)[:3], re.findall(r"<title>([^<]{0,80})", t)[:3])
+    except Exception as e:
+        print("DEBUG", u, "error", e)
 
 data = {}
 i = page.find("is Currently Reading")
